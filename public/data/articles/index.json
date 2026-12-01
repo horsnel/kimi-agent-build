@@ -1,5 +1,26 @@
 [
   {
+    "id": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
+    "type": "news",
+    "title": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St.",
+    "slug": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week, major Dow companies are set to report earnings. According to 24/7 Wall St., Caterpillar Inc. will share its latest quarterly earnings on Monday, with",
+    "excerpt": "This week, major Dow companies are set to report earnings. According to 24/7 Wall St., Caterpillar Inc. will share its latest quarterly earnings on Monday, with consensus estimates calling for $2.99 in earnings per share (EPS) and $14.33 billion in revenue. On Wednesday, Boeing Co. will report its f",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St."
+    },
+    "readingTime": 4
+  },
+  {
     "id": "asian-and-european-stock-markets-show-mixed-performance-today-akashvani-news",
     "type": "news",
     "title": "Asian and European Stock Markets Show Mixed Performance Today | Akashvani News",
@@ -63,6 +84,27 @@
     "readingTime": 3
   },
   {
+    "id": "big-tech-s-big-bills-tech-earnings-and-the-investing-week-ahead-finimize",
+    "type": "news",
+    "title": "Big Tech’s Big Bills: Tech Earnings And The Investing Week Ahead - Finimize",
+    "slug": "big-tech-s-big-bills-tech-earnings-and-the-investing-week-ahead-finimize",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Big tech earnings this week are highly anticipated, with Microsoft and Meta reporting on Wednesday, followed by Amazon and Apple on Thursday. These four firms m",
+    "excerpt": "Big tech earnings this week are highly anticipated, with Microsoft and Meta reporting on Wednesday, followed by Amazon and Apple on Thursday. These four firms make up around 17% of the S&P 500 index, worth a combined total of $11 trillion. Google parent Alphabet’s second-quarter sales reached $119.8",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Big Tech’s Big Bills: Tech Earnings And The Investing Week Ahead - Finimize"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "bitcoin-btc-price-usd-today-news-charts-market-cap-coinbase",
     "type": "news",
     "title": "Bitcoin (BTC) Price USD Today, News, Charts, Market Cap | Coinbase",
@@ -82,6 +124,27 @@
       "alt": "Bitcoin (BTC) Price USD Today, News, Charts, Market Cap | Coinbase"
     },
     "readingTime": 4
+  },
+  {
+    "id": "bitcoin-price-dips-below-20k-ethereum-s-upcoming-network-merge-keeps-ethusd-abov",
+    "type": "news",
+    "title": "Bitcoin Price Dips Below $20K, Ethereum's Upcoming Network Merge Keeps ETHUSD Above $1,500 » The Merkle News",
+    "slug": "bitcoin-price-dips-below-20k-ethereum-s-upcoming-network-merge-keeps-ethusd-abov",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Bitcoin dipped below $20K, while Ethereum's upcoming network merge keeps ETHUSD above $1,500. The sources indicate that Ethereum's transition to a proof-of-stak",
+    "excerpt": "Bitcoin dipped below $20K, while Ethereum's upcoming network merge keeps ETHUSD above $1,500. The sources indicate that Ethereum's transition to a proof-of-stake model is anticipated to boost its price, with traders capitalizing on this shift. Ethereum's network merge is scheduled to go live in roug",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Bitcoin Price Dips Below $20K, Ethereum's Upcoming Network Merge Keeps ETHUSD Above $1,500 » The Merkle News"
+    },
+    "readingTime": 3
   },
   {
     "id": "bitcoin-price-today-analysis-key-levels-and-market-divergence",
@@ -124,6 +187,48 @@
       "alt": "Bitcoin Price Today: Live BTC Price Updates and Market Analysis - Web3Summits"
     },
     "readingTime": 4
+  },
+  {
+    "id": "crypto-news-today",
+    "type": "news",
+    "title": "Crypto News Today",
+    "slug": "crypto-news-today",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The biggest crypto news today is the global market rising 2.6% to hit $2.28 trillion as Bitcoin recovered above $64,600, with several altcoins following with do",
+    "excerpt": "The biggest crypto news today is the global market rising 2.6% to hit $2.28 trillion as Bitcoin recovered above $64,600, with several altcoins following with double-digit weekly gains. Another highlight is the fastest market reversal of 2026, with Bitcoin clearing $76,800 for the first time since Ma",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Crypto News Today"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "current-us-inflation-rate-1948-to-today-updated-monthly-finder",
+    "type": "news",
+    "title": "Current US Inflation Rate: 1948 to Today | [updated monthly] | Finder",
+    "slug": "current-us-inflation-rate-1948-to-today-updated-monthly-finder",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The current US inflation rate is 3.7% for the 12 months ending Sep. 2026, up from 3.4% the previous month. Core inflation, which strips out food and energy, sit",
+    "excerpt": "The current US inflation rate is 3.7% for the 12 months ending Sep. 2026, up from 3.4% the previous month. Core inflation, which strips out food and energy, sits at 2.6%. For the year 2026, the average inflation rate is 3.3%. The sources do not provide a definitive answer for the exact inflation rat",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Current US Inflation Rate: 1948 to Today | [updated monthly] | Finder"
+    },
+    "readingTime": 3
   },
   {
     "id": "dhanraj-pandia-us-stock-market-outlook-today-wall",
@@ -206,6 +311,27 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "ethereum-rotation-latest-news-videos-photos-about-ethereum-rotation-the-economic",
+    "type": "news",
+    "title": "ethereum rotation: Latest News & Videos, Photos about ethereum rotation | The Economic Times - Page 1",
+    "slug": "ethereum-rotation-latest-news-videos-photos-about-ethereum-rotation-the-economic",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Fundstrat’s Tom Lee said the long-anticipated rotation toward Ethereum is beginning to take shape across markets, arguing that the setup has been developing for",
+    "excerpt": "Fundstrat’s Tom Lee said the long-anticipated rotation toward Ethereum is beginning to take shape across markets, arguing that the setup has been developing for nearly a decade. Geoffrey Kendrick from Standard Chartered predicts Ethereum will hit $7,500 by year-end, citing \"aggressive accumulation a",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "ethereum rotation: Latest News & Videos, Photos about ethereum rotation | The Economic Times - Page 1"
     },
     "readingTime": 4
   },
@@ -294,6 +420,69 @@
     "readingTime": 3
   },
   {
+    "id": "financials-q3-earnings-roundup-payment-giants-lead-a-week-of-eps-beats-noticias-",
+    "type": "news",
+    "title": "Financials Q3 earnings roundup: Payment giants lead a week of EPS beats — Noticias de TradingView",
+    "slug": "financials-q3-earnings-roundup-payment-giants-lead-a-week-of-eps-beats-noticias-",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The financial sector delivered solid third-quarter results, with payment giants leading the earnings beat. Mastercard MA reported a non-GAAP EPS of $5.31, beati",
+    "excerpt": "The financial sector delivered solid third-quarter results, with payment giants leading the earnings beat. Mastercard MA reported a non-GAAP EPS of $5.31, beating estimates by $0.15, and revenue of $9.81B exceeding consensus by $150.8M. PayPal PYPL surpassed estimates with a non-GAAP EPS of $1.45 be",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Financials Q3 earnings roundup: Payment giants lead a week of EPS beats — Noticias de TradingView"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "fomc-meeting-summary-wells-fargo-investment-institute",
+    "type": "news",
+    "title": "FOMC Meeting Summary | Wells Fargo Investment Institute",
+    "slug": "fomc-meeting-summary-wells-fargo-investment-institute",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Open Market Committee (FOMC) raised the federal funds target range by 0.25 percentage point to 3.75%–4.00%, marking the first increase since 2023. T",
+    "excerpt": "The Federal Open Market Committee (FOMC) raised the federal funds target range by 0.25 percentage point to 3.75%–4.00%, marking the first increase since 2023. The FOMC noted that economic activity has recently expanded at a solid pace, while inflation remains elevated relative to the Committee’s 2% ",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "FOMC Meeting Summary | Wells Fargo Investment Institute"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "fomc-meeting-when-is-the-fomc-meeting-and-announcement",
+    "type": "news",
+    "title": "FOMC Meeting | When is the FOMC Meeting and Announcement?",
+    "slug": "fomc-meeting-when-is-the-fomc-meeting-and-announcement",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The next FOMC rate decision is Wednesday, December 16, 2026, in 29 days. The announcement is at 2:00pm ET, followed by the Chair's press conference at 2:30pm. T",
+    "excerpt": "The next FOMC rate decision is Wednesday, December 16, 2026, in 29 days. The announcement is at 2:00pm ET, followed by the Chair's press conference at 2:30pm. The Federal Open Market Committee meets eight times a year, roughly every six weeks. Each meeting runs two days; the rate decision is announc",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "FOMC Meeting | When is the FOMC Meeting and Announcement?"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
     "type": "news",
     "title": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub",
@@ -311,6 +500,27 @@
     "image": {
       "src": "/images/article_thumb_5.jpg",
       "alt": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
+    "type": "news",
+    "title": "How the FOMC Conducts Monetary Policy | St. Louis Fed",
+    "slug": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Open Market Committee (FOMC) conducts monetary policy by setting the target range for the federal funds rate. The FOMC usually meets eight times per",
+    "excerpt": "The Federal Open Market Committee (FOMC) conducts monetary policy by setting the target range for the federal funds rate. The FOMC usually meets eight times per year to review economic data, discuss policy, and vote on setting monetary policy, including decisions about adjusting the target range for",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "How the FOMC Conducts Monetary Policy | St. Louis Fed"
     },
     "readingTime": 4
   },
@@ -378,6 +588,27 @@
     "readingTime": 4
   },
   {
+    "id": "key-economic-data-releases-to-watch-this-week-phemex-news",
+    "type": "news",
+    "title": "Key Economic Data Releases to Watch This Week | Phemex News",
+    "slug": "key-economic-data-releases-to-watch-this-week-phemex-news",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week, market participants are closely monitoring the PCE inflation report and the Federal Reserve minutes, following last week's CPI data. January's CPI sh",
+    "excerpt": "This week, market participants are closely monitoring the PCE inflation report and the Federal Reserve minutes, following last week's CPI data. January's CPI showed headline inflation at 2.38% year-on-year and core CPI at 2.5%, the lowest since early 2021, initially boosting stock and crypto markets",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Key Economic Data Releases to Watch This Week | Phemex News"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "latest-news-the-federal-reserve-issues-statement-after-interest-rate-decision-ht",
     "type": "news",
     "title": "LATEST NEWS: The Federal Reserve Issues Statement After Interest Rate Decision! | HTX Insights",
@@ -399,6 +630,27 @@
     "readingTime": 4
   },
   {
+    "id": "mutual-fund-portfolio-allocation-strategy-complete-guide-2026-niyyam",
+    "type": "news",
+    "title": "Mutual Fund Portfolio Allocation Strategy (Complete Guide 2026) | Niyyam™",
+    "slug": "mutual-fund-portfolio-allocation-strategy-complete-guide-2026-niyyam",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Investment Strategies",
+    "tags": [
+      "investment strategies",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources provide a detailed guide on mutual fund portfolio allocation strategies for 2026. For beginners, a portfolio of 60% equity and 40% debt is recommend",
+    "excerpt": "The sources provide a detailed guide on mutual fund portfolio allocation strategies for 2026. For beginners, a portfolio of 60% equity and 40% debt is recommended. Moderate portfolios suggest 70% equity, 20% debt, and 10% hybrid funds. Aggressive portfolios recommend 80–90% equity and 10–20% debt. E",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Mutual Fund Portfolio Allocation Strategy (Complete Guide 2026) | Niyyam™"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "pdf-weekly-economic-update-chart-of-the-week-last-week",
     "type": "news",
     "title": "[PDF] WEEKLY ECONOMIC UPDATE CHART OF THE WEEK LAST WEEK ...",
@@ -416,6 +668,69 @@
     "image": {
       "src": "/images/article_thumb_4.jpg",
       "alt": "[PDF] WEEKLY ECONOMIC UPDATE CHART OF THE WEEK LAST WEEK ..."
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "s-p-500-stock-market-today-s-p-500-slips-as-tech-stocks-decline-while-healthcare",
+    "type": "news",
+    "title": "S&P 500 Stock Market Today: S&P 500 Slips as Tech Stocks Decline While Healthcare and Financial Shares Limit Wall Street Losses | Here's What Investors Should Watch",
+    "slug": "s-p-500-stock-market-today-s-p-500-slips-as-tech-stocks-decline-while-healthcare",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 is trading slightly lower today as high-growth technology stocks decline, but gains in healthcare, financial, and consumer value stocks are limiting",
+    "excerpt": "The S&P 500 is trading slightly lower today as high-growth technology stocks decline, but gains in healthcare, financial, and consumer value stocks are limiting broader market losses. Investors are shifting capital into defensive sectors as they seek stability following recent gains in AI- and tech-",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "S&P 500 Stock Market Today: S&P 500 Slips as Tech Stocks Decline While Healthcare and Financial Shares Limit Wall Street Losses | Here's What Investors Should Watch"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "s-p-500-today-live-s-p-500-index-slightly-up-amid-macro-headwinds-sector-split-c",
+    "type": "news",
+    "title": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More",
+    "slug": "s-p-500-today-live-s-p-500-index-slightly-up-amid-macro-headwinds-sector-split-c",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 Index is trading slightly up today at 7,814.65, registering a minor gain of +0.04%. The index opened at 7,813.04 and has oscillated within a narrow ",
+    "excerpt": "The S&P 500 Index is trading slightly up today at 7,814.65, registering a minor gain of +0.04%. The index opened at 7,813.04 and has oscillated within a narrow day range of 7,802.58 to 7,821.67. The current sector split highlights the danger of tech over-concentration, with a balance between growth ",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",
+    "type": "news",
+    "title": "S&P 500: US Stock Market Surges Today as Oil Plunge Lifts Sentiment | FXEmpire",
+    "slug": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that the S&P 500 experienced gains on a day when oil prices fell, contributing to a risk-on sentiment. Specifically, Yahoo Finance reported",
+    "excerpt": "The sources indicate that the S&P 500 experienced gains on a day when oil prices fell, contributing to a risk-on sentiment. Specifically, Yahoo Finance reported that the S&P 500 gained 1.5% as oil prices retreated below $100 per barrel, amid hopes for resumed diplomatic talks between the US and Iran",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "S&P 500: US Stock Market Surges Today as Oil Plunge Lifts Sentiment | FXEmpire"
     },
     "readingTime": 4
   },
@@ -525,6 +840,27 @@
     "readingTime": 5
   },
   {
+    "id": "top-performing-sectors-this-week-s-market-leaders-stocksbaba",
+    "type": "news",
+    "title": "Top Performing Sectors: This Week’s Market Leaders – Stocksbaba",
+    "slug": "top-performing-sectors-this-week-s-market-leaders-stocksbaba",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Sector Performance",
+    "tags": [
+      "sector performance",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to Stocksbaba, the top performing sectors this week are Technology, Healthcare, and Energy, with Technology showing high growth rate, profitability, a",
+    "excerpt": "According to Stocksbaba, the top performing sectors this week are Technology, Healthcare, and Energy, with Technology showing high growth rate, profitability, and valuation ratios. Tradingkey highlights the tech sector as the top performer in 2025, driven by AI and specialized firms behind the AI bo",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Top Performing Sectors: This Week’s Market Leaders – Stocksbaba"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "u-s-economic-data-indicators-state-rankings-analysis",
     "type": "news",
     "title": "U.S. Economic Data: Indicators, State Rankings & Analysis",
@@ -586,6 +922,48 @@
       "alt": "US Economic Calendar This Week (November 16–22, 2026): Key Data & Fed Events | The Right Trader"
     },
     "readingTime": 5
+  },
+  {
+    "id": "us-inflation-mortgage-rate-and-retail-sales-data-statistics-and-calculators-clar",
+    "type": "news",
+    "title": "US inflation, mortgage rate and retail sales data, statistics and calculators | ClarionBrief",
+    "slug": "us-inflation-mortgage-rate-and-retail-sales-data-statistics-and-calculators-clar",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "In the week to 29 October 2026, the average 30-year fixed mortgage rate in the US was 7.24% and the 15-year rate was 6.60%. For the 12 months ending in July 202",
+    "excerpt": "In the week to 29 October 2026, the average 30-year fixed mortgage rate in the US was 7.24% and the 15-year rate was 6.60%. For the 12 months ending in July 2026, the headline CPI rose 0.1% on the month and 3.4% over the year, with core CPI rising 0.2% on the month and 2.5% over the year. Total reta",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "US inflation, mortgage rate and retail sales data, statistics and calculators | ClarionBrief"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
+    "type": "news",
+    "title": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study",
+    "slug": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "As of today, the latest data show a 3.4% annual headline inflation rate, with core inflation standing at 2.4%. The next CPI report is scheduled for October 14. ",
+    "excerpt": "As of today, the latest data show a 3.4% annual headline inflation rate, with core inflation standing at 2.4%. The next CPI report is scheduled for October 14. The annual rate has been easing from 3.5% to 3.4% since the July report, continuing a gradual cooling from the 2022 peak. Core CPI rose 2.5%",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study"
+    },
+    "readingTime": 4
   },
   {
     "id": "us-stocks-today-why-are-us-stock-market-futures-down-today-and-will-dow-s-p-500-",
@@ -1155,27 +1533,6 @@
     "readingTime": 5
   },
   {
-    "id": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
-    "type": "news",
-    "title": "How the FOMC Conducts Monetary Policy | St. Louis Fed",
-    "slug": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
-    "date": "2026-11-09",
-    "displayDate": "November 9, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Federal Open Market Committee (FOMC) conducts national monetary policy in the United States by adjusting the target range for the federal funds rate. After ",
-    "excerpt": "The Federal Open Market Committee (FOMC) conducts national monetary policy in the United States by adjusting the target range for the federal funds rate. After each FOMC meeting, the committee announces its decision to either leave the federal funds rate target range unchanged, decrease the federal ",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "How the FOMC Conducts Monetary Policy | St. Louis Fed"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "inflation-consumer-prices-for-the-united-states-fpcpitotlzgusa-fred-st-louis-fed",
     "type": "news",
     "title": "Inflation, consumer prices for the United States (FPCPITOTLZGUSA) | FRED | St. Louis Fed",
@@ -1531,27 +1888,6 @@
       "alt": "United States Inflation Rate"
     },
     "readingTime": 5
-  },
-  {
-    "id": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
-    "type": "news",
-    "title": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study",
-    "slug": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
-    "date": "2026-11-09",
-    "displayDate": "November 9, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The latest data show a 3.4% annual headline inflation rate as of August 2026, with core inflation at 2.4%. However, the September 2026 CPI report, released on O",
-    "excerpt": "The latest data show a 3.4% annual headline inflation rate as of August 2026, with core inflation at 2.4%. However, the September 2026 CPI report, released on October 14, 2026, indicates an increase to 3.7% for the year, driven by higher energy prices. Specifically, gasoline prices rose 34.2% year-o",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study"
-    },
-    "readingTime": 4
   },
   {
     "id": "why-is-the-s-p-500-down-today-market-analysis-news-smart-dhgate-trusted-buying-g",
