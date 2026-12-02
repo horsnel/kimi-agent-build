@@ -63,6 +63,27 @@
     "readingTime": 4
   },
   {
+    "id": "big-tech-pulls-off-a-very-big-earnings-week-the-daily-upside",
+    "type": "news",
+    "title": "Big Tech Pulls Off a Very Big Earnings Week - The Daily Upside",
+    "slug": "big-tech-pulls-off-a-very-big-earnings-week-the-daily-upside",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week brought big earnings reports for Big Tech, with each company beating Wall Street’s revenue expectations for the quarter. Amazon led with $167 billion,",
+    "excerpt": "This week brought big earnings reports for Big Tech, with each company beating Wall Street’s revenue expectations for the quarter. Amazon led with $167 billion, followed by Apple’s $94 billion, Microsoft’s $76 billion, and Meta’s $47.5 billion. Profitability soared, with Meta’s net income increasing",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Big Tech Pulls Off a Very Big Earnings Week - The Daily Upside"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "bitcoin-price-dips-below-20k-ethereum-s-upcoming-network-merge-keeps-ethusd-abov",
     "type": "news",
     "title": "Bitcoin Price Dips Below $20K, Ethereum's Upcoming Network Merge Keeps ETHUSD Above $1,500 » The Merkle News",
@@ -124,6 +145,27 @@
       "alt": "Earnings Preview - News, Articles, Biography, Photos - WSJ.com"
     },
     "readingTime": 4
+  },
+  {
+    "id": "earnings-scoreboard-83-of-reporting-firms-beat-eps-estimates-79-post-y-y-earning",
+    "type": "news",
+    "title": "Earnings Scoreboard: 83% of reporting firms beat EPS estimates, 79% post Y/Y earnings growth — Noticias de TradingView",
+    "slug": "earnings-scoreboard-83-of-reporting-firms-beat-eps-estimates-79-post-y-y-earning",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to the sources, 83% of reporting firms beat EPS estimates and 79% posted year-over-year earnings growth. Specific examples include Altria Group, which",
+    "excerpt": "According to the sources, 83% of reporting firms beat EPS estimates and 79% posted year-over-year earnings growth. Specific examples include Altria Group, which rose 1.7% after delivering a Q3 double beat with revenue rising 3.4% Y/Y to $5.44B and adjusted EPS reaching $1.52; PayPal Holdings, which ",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Earnings Scoreboard: 83% of reporting firms beat EPS estimates, 79% post Y/Y earnings growth — Noticias de TradingView"
+    },
+    "readingTime": 3
   },
   {
     "id": "earnings-today-major-companies-report-q2-2026-results",
@@ -294,6 +336,27 @@
     "readingTime": 3
   },
   {
+    "id": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
+    "type": "news",
+    "title": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates",
+    "slug": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that this week will see several key economic data releases and decisions. On Thursday, the U.S. market will await the Fed’s interest rate d",
+    "excerpt": "The sources indicate that this week will see several key economic data releases and decisions. On Thursday, the U.S. market will await the Fed’s interest rate decision, the Fed’s press conference, and several economic data sets including the initial jobless claims report, the July final S&P Global m",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "latest-ethereum-eth-news-today-ethereum-crypto-news",
     "type": "news",
     "title": "Latest Ethereum (ETH) News Today | Ethereum crypto news",
@@ -357,6 +420,27 @@
     "readingTime": 4
   },
   {
+    "id": "not-all-of-big-tech-posted-magnificent-results-for-q4-investing-com-za",
+    "type": "news",
+    "title": "Not All of Big Tech Posted Magnificent Results for Q4 | Investing.com ZA",
+    "slug": "not-all-of-big-tech-posted-magnificent-results-for-q4-investing-com-za",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that not all big tech companies posted magnificent results for Q4. While Alphabet and Microsoft surpassed expectations, weak advertising re",
+    "excerpt": "The sources indicate that not all big tech companies posted magnificent results for Q4. While Alphabet and Microsoft surpassed expectations, weak advertising revenues for Alphabet and light guidance from Microsoft led to stock price declines. In contrast, Meta and Amazon were standout performers, wi",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Not All of Big Tech Posted Magnificent Results for Q4 | Investing.com ZA"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
     "type": "news",
     "title": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts",
@@ -374,6 +458,27 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "pdf-weekly-economic-update-chart-of-the-week-last-week",
+    "type": "news",
+    "title": "[PDF] WEEKLY ECONOMIC UPDATE CHART OF THE WEEK LAST WEEK ...",
+    "slug": "pdf-weekly-economic-update-chart-of-the-week-last-week",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that the U.S. field production of crude oil reached a record high in February 2018, surpassing the previous record set in November 1970. Th",
+    "excerpt": "The sources indicate that the U.S. field production of crude oil reached a record high in February 2018, surpassing the previous record set in November 1970. This marks a significant turnaround from a decade ago when production had fallen to its lowest since the 1940s. The weekly economic update als",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "[PDF] WEEKLY ECONOMIC UPDATE CHART OF THE WEEK LAST WEEK ..."
     },
     "readingTime": 4
   },
@@ -418,6 +523,27 @@
       "alt": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More"
     },
     "readingTime": 3
+  },
+  {
+    "id": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",
+    "type": "news",
+    "title": "S&P 500: US Stock Market Surges Today as Oil Plunge Lifts Sentiment | FXEmpire",
+    "slug": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that the U.S. stock market experienced a significant surge today, driven by a sharp drop in oil prices. The Dow Jones Industrial Average ju",
+    "excerpt": "The sources indicate that the U.S. stock market experienced a significant surge today, driven by a sharp drop in oil prices. The Dow Jones Industrial Average jumped 2.15% to 52,395.25 points, the S&P 500 gained 2.35% to 7,549.94 points, and the Nasdaq Composite advanced 2.74% to 25,253.14 points. Se",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "S&P 500: US Stock Market Surges Today as Oil Plunge Lifts Sentiment | FXEmpire"
+    },
+    "readingTime": 4
   },
   {
     "id": "s-p-technical-analysis-investinglive",
@@ -504,6 +630,27 @@
     "readingTime": 5
   },
   {
+    "id": "the-biggest-tech-news-stories-this-week",
+    "type": "news",
+    "title": "The Biggest Tech News Stories This Week",
+    "slug": "the-biggest-tech-news-stories-this-week",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week's biggest tech news stories include Nvidia's largest acquisition ever, paying roughly $12.9 billion for Hugging Face, signaling its push to control mo",
+    "excerpt": "This week's biggest tech news stories include Nvidia's largest acquisition ever, paying roughly $12.9 billion for Hugging Face, signaling its push to control more of the AI development stack. Anthropic secured $35 billion of compute capacity backed by Nvidia in Texas, and Mistral raised $3.5 billion",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "The Biggest Tech News Stories This Week"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "the-federal-reserve-just-announced-its-latest-decision",
     "type": "news",
     "title": "The Federal Reserve Just Announced Its Latest Decision",
@@ -521,6 +668,27 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "The Federal Reserve Just Announced Its Latest Decision"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "the-week-big-tech-went-crazy-6-3b-crypto-hack-google-crash-apple-surprise",
+    "type": "news",
+    "title": "The Week Big Tech Went CRAZY: $6.3B Crypto Hack, Google Crash & Apple Surprise",
+    "slug": "the-week-big-tech-went-crazy-6-3b-crypto-hack-google-crash-apple-surprise",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "In a tumultuous week for Big Tech, Binance, the world's largest crypto exchange, experienced the biggest crypto heist in history, with hackers stealing approxim",
+    "excerpt": "In a tumultuous week for Big Tech, Binance, the world's largest crypto exchange, experienced the biggest crypto heist in history, with hackers stealing approximately $6.3 billion. The incident forced Binance to temporarily suspend customer deposits and withdrawals. The cryptocurrency industry faced ",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "The Week Big Tech Went CRAZY: $6.3B Crypto Hack, Google Crash & Apple Surprise"
     },
     "readingTime": 4
   },
@@ -630,6 +798,27 @@
     "readingTime": 4
   },
   {
+    "id": "us-economic-calendar-this-week-november-16-22-2026-key-data-fed-events-the-right",
+    "type": "news",
+    "title": "US Economic Calendar This Week (November 16–22, 2026): Key Data & Fed Events | The Right Trader",
+    "slug": "us-economic-calendar-this-week-november-16-22-2026-key-data-fed-events-the-right",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The most important economic release this week is Retail Sales, due Tuesday, November 17 at 8:30 AM ET. The next Federal Reserve (FOMC) rate decision is schedule",
+    "excerpt": "The most important economic release this week is Retail Sales, due Tuesday, November 17 at 8:30 AM ET. The next Federal Reserve (FOMC) rate decision is scheduled for Wednesday, December 9, 2026, at 2:00 PM ET. The next jobs report (nonfarm payrolls) is set for Friday, December 4, 2026. The next Fed ",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "US Economic Calendar This Week (November 16–22, 2026): Key Data & Fed Events | The Right Trader"
+    },
+    "readingTime": 5
+  },
+  {
     "id": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
     "type": "news",
     "title": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St.",
@@ -670,27 +859,6 @@
       "alt": "Big Tech Bets, New Deals, And Corporate Shakeups Lead The Week - Finimize"
     },
     "readingTime": 4
-  },
-  {
-    "id": "big-tech-pulls-off-a-very-big-earnings-week-the-daily-upside",
-    "type": "news",
-    "title": "Big Tech Pulls Off a Very Big Earnings Week - The Daily Upside",
-    "slug": "big-tech-pulls-off-a-very-big-earnings-week-the-daily-upside",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "category": "Company News",
-    "tags": [
-      "company news",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Big Tech had a significant earnings week, with Apple adding $100 billion to its American investment plans, on top of the $500 billion already announced earlier ",
-    "excerpt": "Big Tech had a significant earnings week, with Apple adding $100 billion to its American investment plans, on top of the $500 billion already announced earlier this year. Despite a slight rally, the five largest tech companies saw a combined loss of nearly $800 billion last week, with Amazon's Q4 re",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "Big Tech Pulls Off a Very Big Earnings Week - The Daily Upside"
-    },
-    "readingTime": 3
   },
   {
     "id": "big-tech-s-big-bills-tech-earnings-and-the-investing-week-ahead-finimize",
@@ -987,27 +1155,6 @@
     "readingTime": 3
   },
   {
-    "id": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
-    "type": "news",
-    "title": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates",
-    "slug": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "category": "Economic Indicators",
-    "tags": [
-      "economic indicators",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The sources indicate that this week's key economic data releases and decisions include the Fed’s interest rate decision and press conference, the July final S&P",
-    "excerpt": "The sources indicate that this week's key economic data releases and decisions include the Fed’s interest rate decision and press conference, the July final S&P Global and ISM manufacturing PMI, and Europe’s GDP growth reports. On Wednesday, Japan will release the June monthly industrial production ",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "key-economic-data-releases-to-watch-this-week-phemex-news",
     "type": "news",
     "title": "Key Economic Data Releases to Watch This Week | Phemex News",
@@ -1025,48 +1172,6 @@
     "image": {
       "src": "/images/article_thumb_3.jpg",
       "alt": "Key Economic Data Releases to Watch This Week | Phemex News"
-    },
-    "readingTime": 4
-  },
-  {
-    "id": "pdf-weekly-economic-update-chart-of-the-week-last-week",
-    "type": "news",
-    "title": "[PDF] WEEKLY ECONOMIC UPDATE CHART OF THE WEEK LAST WEEK ...",
-    "slug": "pdf-weekly-economic-update-chart-of-the-week-last-week",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "category": "Economic Indicators",
-    "tags": [
-      "economic indicators",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The sources indicate that the U.S. field production of crude oil reached a record high in February 2018, surpassing the previous record set in November 1970, ma",
-    "excerpt": "The sources indicate that the U.S. field production of crude oil reached a record high in February 2018, surpassing the previous record set in November 1970, marking a significant turnaround from a decade ago when production had fallen to its lowest since the 1940s. Additionally, the Council of Econ",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "[PDF] WEEKLY ECONOMIC UPDATE CHART OF THE WEEK LAST WEEK ..."
-    },
-    "readingTime": 4
-  },
-  {
-    "id": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",
-    "type": "news",
-    "title": "S&P 500: US Stock Market Surges Today as Oil Plunge Lifts Sentiment | FXEmpire",
-    "slug": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "category": "Market Analysis",
-    "tags": [
-      "market analysis",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The sources indicate that the S&P 500 experienced gains on a day when oil prices fell, contributing to a risk-on sentiment. Specifically, Yahoo Finance reported",
-    "excerpt": "The sources indicate that the S&P 500 experienced gains on a day when oil prices fell, contributing to a risk-on sentiment. Specifically, Yahoo Finance reported that the S&P 500 gained 1.5% as oil prices retreated below $100 per barrel, amid hopes for resumed diplomatic talks between the US and Iran",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "S&P 500: US Stock Market Surges Today as Oil Plunge Lifts Sentiment | FXEmpire"
     },
     "readingTime": 4
   },
@@ -1134,27 +1239,6 @@
     "readingTime": 4
   },
   {
-    "id": "the-biggest-tech-news-stories-this-week",
-    "type": "news",
-    "title": "The Biggest Tech News Stories This Week",
-    "slug": "the-biggest-tech-news-stories-this-week",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "category": "Company News",
-    "tags": [
-      "company news",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The biggest tech news stories this week include Nvidia's largest acquisition ever, paying $12.9 billion for Hugging Face, signaling its push to control more of ",
-    "excerpt": "The biggest tech news stories this week include Nvidia's largest acquisition ever, paying $12.9 billion for Hugging Face, signaling its push to control more of the AI development stack. Anthropic secured $35 billion of compute capacity backed by Nvidia in Texas, and Mistral raised $3.5 billion to st",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "The Biggest Tech News Stories This Week"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "this-week-s-best-performing-stocks-sectors-industries-rankings-csimarket",
     "type": "news",
     "title": "This Week's Best Performing Stocks, Sectors, Industries Rankings - CSIMarket",
@@ -1216,27 +1300,6 @@
       "alt": "Ultimate Guide to Future-Proofing Your Portfolio in 2026_ Strategic Asset Allocation, Risk Mitigation, and Megatrend Positioning - Indie Hackers"
     },
     "readingTime": 3
-  },
-  {
-    "id": "us-economic-calendar-this-week-november-16-22-2026-key-data-fed-events-the-right",
-    "type": "news",
-    "title": "US Economic Calendar This Week (November 16–22, 2026): Key Data & Fed Events | The Right Trader",
-    "slug": "us-economic-calendar-this-week-november-16-22-2026-key-data-fed-events-the-right",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "category": "Economic Indicators",
-    "tags": [
-      "economic indicators",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "For the week of November 16–22, 2026, the most important economic release is Retail Sales, due on Tuesday, November 17 at 8:30 AM ET. Other notable releases inc",
-    "excerpt": "For the week of November 16–22, 2026, the most important economic release is Retail Sales, due on Tuesday, November 17 at 8:30 AM ET. Other notable releases include Personal Income & Outlays, PCE price index, Durable Goods Orders, Housing Starts & Permits, and Initial Jobless Claims. The next Federa",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "US Economic Calendar This Week (November 16–22, 2026): Key Data & Fed Events | The Right Trader"
-    },
-    "readingTime": 5
   },
   {
     "id": "us-inflation-mortgage-rate-and-retail-sales-data-statistics-and-calculators-clar",
