@@ -3,8 +3,8 @@
   "type": "news",
   "title": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts",
   "slug": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
-  "date": "2026-12-02",
-  "displayDate": "December 2, 2026",
+  "date": "2026-12-03",
+  "displayDate": "December 3, 2026",
   "author": "Sigma Capital",
   "category": "Economic Data",
   "tags": [
@@ -12,41 +12,41 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "According to OpenEcon, the U.S. inflation rate for September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds rate w",
-  "excerpt": "According to OpenEcon, the U.S. inflation rate for September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds rate was 3.75%, the 10-year Treasury yield was 5.00%, and real GDP growth was 2.2%. The data is sourced from FRED®, the economic database run by t",
+  "metaDescription": "OpenEcon provides data on U.S. inflation, jobs, rates, and housing, sourced from FRED® run by the Federal Reserve Bank of St. Louis, including indicators like t",
+  "excerpt": "OpenEcon provides data on U.S. inflation, jobs, rates, and housing, sourced from FRED® run by the Federal Reserve Bank of St. Louis, including indicators like the 12-month change in CPI inflation at 3.4% in Aug 2026, an unemployment rate of 4.2% in Sep 2026, nonfarm payrolls of 159,044K, a Fed funds",
   "content": {
-    "introduction": "According to OpenEcon, the U.S. inflation rate for September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds rate was 3.75%, the 10-year Treasury yield was 5.00%, and real GDP growth was 2.2%. The data is sourced from FRED®, the economic database run by the Federal Reserve Bank of St. Louis, and each series is credited to the agency that originally publishes it.",
+    "introduction": "OpenEcon provides data on U.S. inflation, jobs, rates, and housing, sourced from FRED® run by the Federal Reserve Bank of St. Louis, including indicators like the 12-month change in CPI inflation at 3.4% in Aug 2026, an unemployment rate of 4.2% in Sep 2026, nonfarm payrolls of 159,044K, a Fed funds rate of 3.75% in Sep 2026, a 10-year Treasury yield of 5.00% in Oct 2026, and real GDP growth at 2.2%. The Federal Reserve influences long-term rates through the Federal Funds rate, which markets adjust based on future expectations.",
     "body": [
       "10 indicators, including Average hourly earnings, Average hourly earnings: production and nonsupervisory, Average weekly earnings.\n\nSee wages & productivity data →### Interest rates\n\n17 indicators, including Fed funds rate, Fed target rate (upper), Prime rate.\n\nSee interest rates data →### Housing\n\n18 indicators, including Housing starts, Building permits, New home sales.\n\nSee housing data →### GDP & growth\n\n15 indicators, including Real GDP growth, GDP (nominal), Real GDP. [...] Where does OpenEcon get its data?\n:   Every chart uses data retrieved from FRED®, the economic database run by the Federal Reserve Bank of St. Louis. Each series is credited to the agency that originally publishes it, such as the U.S. Bureau of Labor Statistics for the CPI and the unemployment rate. We only use series that FRED marks as public domain. [...] ## Key indicators\n\nCPI inflation\n\n12-month change\n\n336.298 Sep 2026 · was 3.4% in Aug 2026\n\nView chart →Unemployment rate\n\n4.2%\n\nPercent\n\n+0.1 pt Sep 2026 vs. Aug 2026\n\nView chart →Nonfarm payrolls\n\n159,044K\n\nThousands of persons\n\n+29K Sep 2026 vs. Aug 2026\n\nView chart →Fed funds rate\n\n3.75%\n\nPercent\n\n+0.12 pt Sep 2026 vs. Aug 2026\n\nView chart →10-year Treasury yield\n\n5.00%\n\nPercent\n\n+0.04 pt Oct 23, 2026 vs. Oct 22, 2026\n\nView chart →Real GDP growth\n\n2.2%\n\nPercent change at annual rate",
       "### \"US inflation rate history\" Historical US inflation measured by CPI FRED### \"Compare inflation US UK Japan Germany\" Multi-country inflation comparison IMF### \"Canada CPI inflation monthly\" Canadian Consumer Price Index data Statistics Canada### \"Eurozone inflation rate\" Inflation across the Euro area Eurostat\n\n## Employment & Labor Market\n\nUnemployment rates, labor force participation, and employment statistics. [...] ### \"US housing starts monthly\" New residential construction data FRED### \"Canada house price index\" Canadian residential property prices Statistics Canada### \"US median home price history\" Historical US home prices FRED### \"Mortgage rates 30 year fixed\" US mortgage rate trends FRED\n\n## Ready to explore economic data?\n\nQuery data from FRED, World Bank, IMF, UN Comtrade, and 6 more sources using natural language.\n\nStart Querying Free\n\n© 2026 OpenEcon.ai. Query economic data with AI. [...] ### \"US GDP growth rate last 10 years\" Track US economic growth over the past decade FRED### \"China GDP growth vs India GDP growth\" Compare economic growth between major emerging economies World Bank### \"G7 countries GDP comparison\" Compare GDP across the seven largest advanced economies IMF### \"EU GDP per capita by country\" GDP per capita across European Union member states Eurostat\n\n## Inflation & Consumer Prices\n\nConsumer Price Index (CPI), inflation rates, and price level data.",
-      "OpenEcon.aiOpenEcon.ai\n\n10+ Official Data Sources\n\n# Query economic data across providers instantly.\n\nAccess FRED, World Bank, IMF, BIS, UN Comtrade, and more with natural language. Auto-join datasets, align frequencies, and get publication-ready charts.\n\nLive app: data.openecon.ai/chat\n\n Cross-provider queries\n Automatic data joins\n Export to CSV/JSON\n Full provenance tracking\n\nUS Labor & Prices• 6 observations• FRED\n\n Unemployment\n Inflation [...] Unemployment spiked to 8.1% in 2020, while inflation surged to 8% in 2022.\n\nIndicators indexed\n\n10+\n\nData providers\n\n200+\n\nCountries covered\n\n< 5s\n\nAvg. query time\n\n## OpenEcon tools\n\nStart with the live data assistant, then use open-source skills and curated resources to build repeatable workflows.\n\n### OpenEcon Data\n\nLive app\n\nQuery economic data in plain English, chart results instantly, and export CSV/JSON with source provenance.\n\nOpen### Econ Writing Skill\n\nOpen source [...] Open source\n\nReusable writing workflows for economists with prompt patterns, structure templates, and analysis guardrails.\n\nOpen### Awesome AI for Economists\n\nResource list\n\nCurated tools, papers, and references to help economists apply AI in research, writing, and production work.\n\nOpen\n\n## Automated API integration from trusted sources\n\nView documentation\n\nFRED\n\nMacro\n\n90,000+ US economic series — GDP, CPI, employment, rates.\n\nWorld Bank\n\nWDI"
+      "While the Federal Reserve doesn't directly set long-term rates, like mortgage rates, it does set the short-term Federal Funds rate. If financial markets believe the federal funds rate will remain elevated in the future, they'll apply upward pressure to long-term rates. That's exactly what financial markets did this year as the Fed flipped into inflation-fighting mode."
     ],
     "keyTakeaways": [
-      "According to OpenEcon, the U.S",
+      "OpenEcon provides data on U.S",
       "10 indicators, including Average hourly earnings, Average hourly earnings: production and nonsupervisory, Average weekly",
       "### \"US inflation rate history\" Historical US inflation measured by CPI FRED### \"Compare inflation US UK Japan Germany\" "
     ],
     "source": "econ.openblog.com",
     "sourceUrl": "https://econ.openblog.com"
   },
-  "readingTime": 4,
-  "updatedAt": "2026-12-02T00:59:05.321Z",
+  "readingTime": 3,
+  "updatedAt": "2026-12-03T14:43:53.317Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_1.jpg",
+      "src": "/images/article_thumb_2.jpg",
       "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
     },
     "hero": {
-      "src": "/images/article_thumb_3.jpg",
+      "src": "/images/article_thumb_2.jpg",
       "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
     },
     "mid": {
-      "src": "/images/article_thumb_4.jpg",
+      "src": "/images/article_thumb_3.jpg",
       "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
     }
   },
   "image": {
-    "src": "/images/article_thumb_1.jpg",
+    "src": "/images/article_thumb_2.jpg",
     "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
   }
 }
