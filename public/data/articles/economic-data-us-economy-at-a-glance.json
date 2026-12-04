@@ -1,0 +1,52 @@
+{
+  "id": "economic-data-us-economy-at-a-glance",
+  "type": "news",
+  "title": "Economic Data — US Economy at a Glance",
+  "slug": "economic-data-us-economy-at-a-glance",
+  "date": "2026-12-04",
+  "displayDate": "December 4, 2026",
+  "author": "Sigma Capital",
+  "category": "Economic Data",
+  "tags": [
+    "economic data",
+    "financial news",
+    "market update"
+  ],
+  "metaDescription": "The sources indicate that the US Economy at a Glance is compiled from various Bureau of Labor Statistics (BLS) programs, including the Current Population Survey",
+  "excerpt": "The sources indicate that the US Economy at a Glance is compiled from various Bureau of Labor Statistics (BLS) programs, including the Current Population Survey, Current Employment Statistics, Consumer Price Index, Producer Price Indexes, International Price Indexes, Employment Cost Index, and Major",
+  "content": {
+    "introduction": "The sources indicate that the US Economy at a Glance is compiled from various Bureau of Labor Statistics (BLS) programs, including the Current Population Survey, Current Employment Statistics, Consumer Price Index, Producer Price Indexes, International Price Indexes, Employment Cost Index, and Major Sector Productivity. The data is updated 7-9 times per month. Additionally, a Power BI dashboard provides a one-page overview of key economic indicators such as inflation, unemployment rate, Fed funds rate, mortgage rate, 10-year Treasury yield, gas prices, and real GDP growth, sourced from the Federal Reserve Economic Data (FRED) service.",
+    "body": [
+      "The seven BLS programs that produce Principal Federal Economic Indicators all publish  national US data. These programs are: Current Population Survey, Current Employment Statistics, Consumer Price Index, Producer Price Indexes, International Price Indexes, Employment Cost Index, and Major Sector Productivity. All seven programs are represented in the US Economy at a Glance.\n\n#### For the Economy at a Glance pages at the sub-national level: [...] # About the Data\n\nThe Bureau of Labor Statistics (BLS) produces Economy at a Glance pages at the national, regional, state, and metropolitan area levels. The data displayed in these pages are assembled from different surveys and programs conducted by BLS. The Economy at a Glance pages are refreshed with current data every time any of the source programs releases new statistics. This typically occurs 7-9 times per month. [...] | Survey | National | Regional | State | Metropolitan  Area |\n ---  --- \n| Current Population Survey | Seasonally  Adjusted |  |  |  |\n| Current Employment Statistics | Seasonally  Adjusted |  | Seasonally  Adjusted | Not  Seasonally  Adjusted |\n| Local Area Unemployment Statistics |  | Seasonally  Adjusted | Seasonally  Adjusted | Not  Seasonally  Adjusted |\n| Consumer Price Indexes | Seasonally  Adjusted | Not  Seasonally  Adjusted |  | Not  Seasonally  Adjusted |",
+      "This document provides an overview of key economic indicators for the United States including gross domestic product, personal income, government finances, inventories, and balance of payments. It contains data on production, prices, income, and other metrics for 2016 through the third quarter of 2019. The data is drawn from the Bureau of Economic Analysis' economic accounts to give a snapshot of the recent performance of the US economy.\n\n0 ratings0% found this document useful (0 votes) [...] Open navigation menu\n\nUpload\n\n0 ratings0% found this document useful (0 votes)\n\n61 views1 page\n\nU.S. Economy at A Glance Table: Production\n\nThis document provides an overview of key economic indicators for the United States including gross domestic product, personal income, government finances, inventories, and balance of paymen…\n\n## Uploaded by\n\nMaia Zambrano\n\n0 ratings0% found this document useful (0 votes)\n\n61 views1 page\n\n# U.S. Economy at A Glance Table: Production [...] 61 views1 page\n\nU.S. Economy at A Glance Table: Production\n\nThis document provides an overview of key economic indicators for the United States including gross domestic product, personal income, government finances, inventories, and balance of paymen…\n\n## Uploaded by\n\nMaia Zambrano\n\nYou are on page 1\n\n1\n\n## Share this document\n\n Share on Facebook, opens a new window\n Share on LinkedIn, opens a new window\n Share with Email, opens mail client",
+      "# Hi everyone,\n\n# I built a one-page Power BI dashboard that puts seven key US economic indicators side by side, using data from the Federal Reserve Economic Data (FRED) service.\n\n## What’s on the page\n\n1.   Inflation (CPI, year over year)\n2.   Unemployment rate\n3.   Fed funds rate (effective)\n4.   30-year mortgage rate\n5.   10-year Treasury yield, with a 10Y–2Y yield curve spread chart that shows inversions\n6.   Average regular gas price\n7.   Real GDP growth (annualized, by quarter) [...] ## Design notes\n\n   Each KPI card has a trend line and a comparison that matches how often the data updates (vs prior day, last week, last month or prior quarter).\n   A 1Y / 3Y / 5Y / Max filter changes the range across the whole page.\n   The series refresh on their own schedules: daily (Fed funds, 10-year yield, spread), weekly (mortgage rate, gas price), monthly (CPI, unemployment) and quarterly (GDP).\n   The data comes straight from the FRED API, so no manual downloads are needed."
+    ],
+    "keyTakeaways": [
+      "The sources indicate that the US Economy at a Glance is compiled from various Bureau of Labor Statistics (BLS) programs,",
+      "The seven BLS programs that produce Principal Federal Economic Indicators all publish  national US data. These programs ",
+      "This document provides an overview of key economic indicators for the United States including gross domestic product, pe"
+    ],
+    "source": "makarios.io",
+    "sourceUrl": "https://www.makarios.io/economic-data"
+  },
+  "readingTime": 4,
+  "updatedAt": "2026-12-04T20:30:09.085Z",
+  "images": {
+    "thumbnail": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Economic Data — US Economy at a Glance"
+    },
+    "hero": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Economic Data — US Economy at a Glance"
+    },
+    "mid": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Economic Data — US Economy at a Glance"
+    }
+  },
+  "image": {
+    "src": "/images/article_thumb_2.jpg",
+    "alt": "Economic Data — US Economy at a Glance"
+  }
+}
