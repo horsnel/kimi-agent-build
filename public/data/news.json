@@ -24,7 +24,7 @@
   {
     "id": 2,
     "headline": "Stock Market Today: S&P 500 Holds Near Record High as Dow Slips on Weak Retail Sales | Business | CryptoRank.io",
-    "excerpt": "Market breadth remained relatively healthy Friday morning, with advancing stocks outnumbering decliners on both the NYSE and Nasdaq. Energy stocks led the S&P 500 with a roughly 1.6% gain, while communication services benefited from strength in Meta ",
+    "excerpt": "Share news:\n\nThe S&P 500 stayed close to record highs Friday while the Dow Jones Industrial Average edged lower, as investors balanced weaker U.S. consumer data against easing fears of another Federal Reserve rate increase. Under the calm surface, ho",
     "date": "2026-12-05",
     "category": "Market Analysis",
     "featured": false,
@@ -57,7 +57,7 @@
   {
     "id": 5,
     "headline": "The Week Big Tech Went CRAZY: $6.3B Crypto Hack, Google Crash & Apple Surprise",
-    "excerpt": "[3:23] Google Cloud more than doubling, up 103%. But revenue and profit both missed expectations. Search growth slowed to\n[3:31] 12% and capital spending hit 51.4 $4 billion in a single quarter, more than double a year ago. CEO Sundar Pichai\n[3:41] p",
+    "excerpt": "[3:57] erased roughly half a trillion dollars in market value. Amazon was next. Its cloud business, AWS, grew 39%, the\n[4:06] fastest in almost 5 years. But Amazon spent $77.3 billion on capital projects in 3 months, more than double last year,\n[4:15",
     "date": "2026-12-05",
     "category": "Company News",
     "featured": false,
@@ -78,17 +78,6 @@
   },
   {
     "id": 7,
-    "headline": "When is the next US CPI data released? | Equals Money",
-    "excerpt": "## What is the CPI in the US now?\n\nThe latest US CPI report, released on June 11, 2025, shows that the all items index (headline inflation) rose by 2.4% YoY in May (before seasonal adjustment). However, on a monthly basis, prices increased by a modes",
-    "date": "2026-12-05",
-    "category": "Economic Indicators",
-    "featured": false,
-    "source": "equalsmoney.com",
-    "articleSlug": "when-is-the-next-us-cpi-data-released-equals-money",
-    "thumbnail": ""
-  },
-  {
-    "id": 8,
     "headline": "United States US: Consumer Price Index (CPI): % Change | Economic Indicators | CEIC",
     "excerpt": "| Nominal GDP Growth (%) | 5.868 Sep 2026 | quarterly | Mar 1948 - Sep 2026 |\n| Private Consumption Expenditure (USD mn) | 5,578,206.250 Sep 2026 | quarterly | Mar 1947 - Sep 2026 |\n| Private Consumption: % of GDP (%) | 67.3 Sep 2026 | quarterly | Ma",
     "date": "2026-12-05",
@@ -96,6 +85,17 @@
     "featured": false,
     "source": "ceicdata.com",
     "articleSlug": "united-states-us-consumer-price-index-cpi-change-economic-indicators-ceic",
+    "thumbnail": ""
+  },
+  {
+    "id": 8,
+    "headline": "Economic Indicators Dashboard: Latest GDP, CPI, Unemployment Data - TipRanks.com",
+    "excerpt": "## Inflation Rate\n\nThe inflation rate measures the average change over time in the prices paid by consumers for a market basket of goods and services. The Consumer Price Index (CPI) is a key indicator used to calculate inflation and indicates the cos",
+    "date": "2026-12-05",
+    "category": "Economic Indicators",
+    "featured": false,
+    "source": "tipranks.com",
+    "articleSlug": "economic-indicators-dashboard-latest-gdp-cpi-unemployment-data-tipranks-com",
     "thumbnail": ""
   },
   {
@@ -254,46 +254,46 @@
   },
   {
     "id": 23,
-    "headline": "Earnings Preview: Major US Companies Set to Report in Week Ahead",
-    "excerpt": "Major U.S. companies are set to release their quarterly earnings reports in the week ahead, with ABM Industries, Baker Hughes, and PulteGroup among those expected to provide updates on their financial performance. These reports will offer insights in",
+    "headline": "Earnings scorecard: 20 out of 21 technology companies beat EPS estimates this week — TradingView News",
+    "excerpt": "On the revenue front, all 21 tickers beat Wall Street's expectations and also posted year-over-year revenue growth.\n\nBelow are the latest quarterly reports from some key players that reported results this week:\n\nApple AAPLreported fiscal fourth-quart",
     "date": "2026-12-05",
     "category": "Earnings",
     "featured": false,
-    "source": "ainvest.com",
-    "articleSlug": "earnings-preview-major-us-companies-set-to-report-in-week-ahead",
+    "source": "tradingview.com",
+    "articleSlug": "earnings-scorecard-20-out-of-21-technology-companies-beat-eps-estimates-this-wee",
     "thumbnail": ""
   },
   {
     "id": 24,
-    "headline": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study",
-    "excerpt": "The latest U.S. inflation figures show that consumer prices continued to rise in August 2026. According to the U.S. Bureau of Labor Statistics, the Consumer Price Index (CPI) increased 0.4% in August on a seasonally adjusted basis. Over the 12 months",
+    "headline": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub",
+    "excerpt": "\"latest\": { \"year\": \"2023\", \"value\": 27360935000000.0, \"country\": \"United States\", \"country_code\": \"USA\" } }, \"unemployment\": { \"series_id\": \"LNS14000000\", \"series_name\": \"Unemployment Rate\", \"unit\": \"Percent\", \"latest\": { \"year\": \"2025\", \"period\": \"",
     "date": "2026-12-05",
     "category": "Economic Data",
     "featured": false,
-    "source": "fralongdistancerailstudy.org",
-    "articleSlug": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
+    "source": "github.com",
+    "articleSlug": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
     "thumbnail": ""
   },
   {
     "id": 25,
-    "headline": "Consumer prices: 6 categories cheaper today than before pandemic",
-    "excerpt": "And while inflation has indeed pulled back from that 2022 peak — now down to 3%, according to the most recent consumer price index from the U.S. Bureau of Labor Statistics — prices are still about 20% higher than they were pre-pandemic.\n\nThere are a ",
+    "headline": "Economic Data This Week: CPI, Unemployment Claims, and Industrial Production | Daniel Israel posted on the topic | LinkedIn",
+    "excerpt": "📊 US Inflation Drops to 2.7%: What Professionals Need to Know The Bureau of Labor Statistics released encouraging data Thursday: November's Consumer Price Index came in at 2.7%, significantly below the 3.1% forecast and down from September's 3%. Thi",
     "date": "2026-12-05",
     "category": "Economic Data",
     "featured": false,
-    "source": "cnbc.com",
-    "articleSlug": "consumer-prices-6-categories-cheaper-today-than-before-pandemic",
+    "source": "linkedin.com",
+    "articleSlug": "economic-data-this-week-cpi-unemployment-claims-and-industrial-production-daniel",
     "thumbnail": ""
   },
   {
     "id": 26,
-    "headline": "Inflation report today: Consumer prices rose 6.5% last month compared to a year ago, bolstering hopes US can avoid recession - ABC7 Chicago",
-    "excerpt": "Consumer prices rose 6.5% last month compared to a year ago, extending a monthslong slowdown of price hikes and bolstering hopes that the U.S. can avert a recession.\n\nYear-over-year inflation has fallen for six consecutive months since it reached a p",
+    "headline": "CPI — All Items — Economic Data",
+    "excerpt": "# CPI — All Items\n\nThe headline inflation number. Measures price changes for a basket of everyday goods and services.\n\nLatest Value 337.5\n\nLatest Date Oct 2026\n\nYoY Change 4.08 %\n\nMoM Change 0.35 %\n\nData Range Jan 2023 — Oct 2026\n\nObservations 45\n\n##",
     "date": "2026-12-05",
     "category": "Economic Data",
     "featured": false,
-    "source": "abc7chicago.com",
-    "articleSlug": "inflation-report-today-consumer-prices-rose-6-5-last-month-compared-to-a-year-ag",
+    "source": "makarios.io",
+    "articleSlug": "cpi-all-items-economic-data",
     "thumbnail": ""
   },
   {
@@ -309,6 +309,17 @@
   },
   {
     "id": 28,
+    "headline": "Bitcoin Price Analysis Today: Key Resistance at $113.6K Looms",
+    "excerpt": "- Current price: $113,170 (August 28, 2025)\n- 24-hour change: +1.62%\n- Weekly recovery: +4.1% from $108.8K lows\n- Market dominance: 58.26% (-0.06%)\n- ETF holdings: ~1.29 million BTC ($146+ billion AUM)\n\nThe cryptocurrency has recovered approximately ",
+    "date": "2026-12-05",
+    "category": "Crypto",
+    "featured": false,
+    "source": "financemagnates.com",
+    "articleSlug": "bitcoin-price-analysis-today-key-resistance-at-113-6k-looms",
+    "thumbnail": ""
+  },
+  {
+    "id": 29,
     "headline": "Crypto Market Today: Bitcoin Holds Near $83,000 as Zcash Leads the Gains- What’s Next? | Analysis | CryptoRank.io",
     "excerpt": "The crypto market is trying to stabilise after the recent volatility, while buying interest remains capped. Bitcoin reclaims levels above $82,800, showing strength that is reflected in some altcoins. While Ethereum remains stuck at $2,440, Pyth Netwo",
     "date": "2026-12-05",
@@ -316,17 +327,6 @@
     "featured": false,
     "source": "cryptorank.io",
     "articleSlug": "crypto-market-today-bitcoin-holds-near-83-000-as-zcash-leads-the-gains-what-s-ne",
-    "thumbnail": ""
-  },
-  {
-    "id": 29,
-    "headline": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC",
-    "excerpt": "The drop below $77K after a pump to $79K shows that traders are still selling into strength. It also confirms that $80K remains a major psychological and technical barrier.\n\nFor now, the crypto market is stuck between two forces. On one side, institu",
-    "date": "2026-12-05",
-    "category": "Crypto",
-    "featured": false,
-    "source": "cryptoticker.io",
-    "articleSlug": "crypto-news-today-bitcoin-price-today-bitcoin-dropped-below-77k-bitcoin-79k-pump",
     "thumbnail": ""
   }
 ]
