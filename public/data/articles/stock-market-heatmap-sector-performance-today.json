@@ -3,8 +3,8 @@
   "type": "news",
   "title": "Stock Market Heatmap – Sector Performance Today",
   "slug": "stock-market-heatmap-sector-performance-today",
-  "date": "2026-12-04",
-  "displayDate": "December 4, 2026",
+  "date": "2026-12-05",
+  "displayDate": "December 5, 2026",
   "author": "Sigma Capital",
   "category": "Sector Performance",
   "tags": [
@@ -12,28 +12,28 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "Consumer Durables is the strongest sector over the last 24 hours at +3.45%, and Utilities is the weakest at +0.10%, each weighted by market cap. Technology led ",
-  "excerpt": "Consumer Durables is the strongest sector over the last 24 hours at +3.45%, and Utilities is the weakest at +0.10%, each weighted by market cap. Technology led at +1.71% and Health Care lagged at -1.47%. The biggest gain was Bloom Energy Corporation (BE) at +18.09%, and the biggest drop was Cardinal",
+  "metaDescription": "Today's stock market heatmap shows mixed sector performance. Technology sector had NVDA flat (-0.02%), AVGO -1.50%, AMD +1.01%, MU +0.87%, MSFT -0.44%, ORCL -3.",
+  "excerpt": "Today's stock market heatmap shows mixed sector performance. Technology sector had NVDA flat (-0.02%), AVGO -1.50%, AMD +1.01%, MU +0.87%, MSFT -0.44%, ORCL -3.69%, and AAPL -1.09%. Communication Services had GOOGL -3.84%, META +0.71%, and NFLX -1.97%. Consumer Discretionary had AMZN -2.09% and TSLA",
   "content": {
-    "introduction": "Consumer Durables is the strongest sector over the last 24 hours at +3.45%, and Utilities is the weakest at +0.10%, each weighted by market cap. Technology led at +1.71% and Health Care lagged at -1.47%. The biggest gain was Bloom Energy Corporation (BE) at +18.09%, and the biggest drop was Cardinal Health Inc. (CAH) at -5.53%.",
+    "introduction": "Today's stock market heatmap shows mixed sector performance. Technology sector had NVDA flat (-0.02%), AVGO -1.50%, AMD +1.01%, MU +0.87%, MSFT -0.44%, ORCL -3.69%, and AAPL -1.09%. Communication Services had GOOGL -3.84%, META +0.71%, and NFLX -1.97%. Consumer Discretionary had AMZN -2.09% and TSLA +0.58%. Financials had JPM +0.63%, BRK.B -2.46%, V +0.42%. Healthcare had LLY -1.37% and ABBV +0.85%. The sources also provide a sector-based heatmap showing Healthcare up +1.57%, Real Estate up +1.03%, Consumer Defensive up +0.81%, Basic Materials up +0.49%, Energy up +0.15%, and Utilities down -0.55%.",
     "body": [
-      "Over the last 24 hours, 92 of the 100 largest US-listed stocks rose and 8 fell, a move of +1.51% weighted by market cap. The weighted move counts each company by its size, so a large company moves it more than a small one.\n\n### Which sector is performing best today?\n\nConsumer Durables is the strongest sector over the last 24 hours at +3.45%, and Utilities is the weakest at +0.10%, each weighted by market cap. The Performance by sector panel ranks the ten largest sectors for any timeframe.",
-      "|  | Visa Inc. | +1.26 | +0.3% | Financial Services | Credit Services | 407.9 |\n|  | Microsoft Corporation | +1.06 | +0.2% | Technology | Software - Infrastructure | 533.0 |\n|  | Walt Disney Company (The) | +0.16 | +0.1% | Communication Services | Entertainment | 111.8 |\n|  | JP Morgan Chase & Co. | -0.07 | -0.0% | Financial Services | Banks - Diversified | 335.2 |\n|  | Walmart Inc. | -0.05 | -0.0% | Consumer Defensive | Discount Stores | 117.8 | [...] |  | 3M Company | +3.38 | +2.0% | Industrials | Conglomerates | 174.7 |\n|  | American Express Company | +5.28 | +1.7% | Financial Services | Credit Services | 323.6 |\n|  | Apple Inc. | +4.48 | +1.3% | Technology | Consumer Electronics | 344.0 |\n|  | Merck & Company, Inc. | +1.59 | +1.1% | Healthcare | Drug Manufacturers - General | 149.9 |\n|  | Boeing Company (The) | +1.81 | +1.0% | Industrials | Aerospace & Defense | 192.3 | [...] | Symbol | Name | Sector | Signal | Return % | Last price |\n| AAPL | Apple Inc. | Technology | N | 1.32 | 343.99 |\n| AMGN | Amgen Inc. | Healthcare | N | -0.14 | 438.34 |\n| AMZN | Amazon.com, Inc. | Consumer Cyclical | S2 | -0.1 | 262.37 |\n| AXP | American Express Company | Financial Services | S2 | 1.66 | 323.61 |\n| BA | Boeing Company (The) | Industrials | S2 | 0.95 | 192.28 |\n| CAT | Caterpillar, Inc. | Industrials | S2 | 2.06 | 740.21 |",
-      "| Sector | Day | Week | Month | Quarter | YTD | Year |\n---------\n| Technology74 | +1.71% | +1.0% | -8.3% | -9.9% | +11.4% | +10.8% |\n| Industrials83 | +1.71% | +4.5% | +1.4% | -1.1% | +11.5% | +12.3% |\n| Communication Services19 | +1.55% | +6.7% | +7.6% | -4.3% | -6.3% | -7.0% |\n| Energy21 | +1.44% | +5.3% | -10.4% | -2.8% | +38.2% | +38.3% |\n| Consumer Discretionary47 | +1.21% | +4.2% | +6.3% | +6.5% | +3.0% | +4.2% |\n| Utilities31 | +0.74% | +1.3% | +0.6% | +3.0% | +2.0% | -3.4% | [...] | Financials76 | -0.10% | +2.1% | +0.5% | -0.5% | +3.4% | +6.3% |\n| Real Estate30 | -0.17% | +1.5% | +0.9% | -1.1% | +9.2% | +6.1% |\n| Materials25 | -0.22% | +3.3% | -1.8% | -1.3% | +11.5% | +13.9% |\n| Consumer Staples32 | -1.16% | -0.6% | +1.2% | +9.5% | +17.2% | +15.4% |\n| Health Care60 | -1.47% | +0.7% | -2.4% | +5.8% | +17.0% | +15.1% |\n| All 498 companies | +0.82% | +2.4% | -2.1% | -2.7% | +8.7% | +8.6% |\n| SPYETF | +0.84% | +2.3% | -2.2% | -3.0% | +8.4% | +8.1% | [...] Markets · heatmap\n\n# S&P 500 heatmap\n\nOn Tuesday, December 1, 2026, the 498 S&P 500 companies on this map rose 0.82% weighted by market cap, with 252 closing higher and 246 closing lower.\n\n6 of 11 sectors finished up. Technology led at +1.71% and Health Care lagged at -1.47%.\n\nThe biggest gain was Bloom Energy Corporation (BE) at +18.09%, and the biggest drop was Cardinal Health Inc. (CAH) at -5.53%.\n\nOfficial close of Tuesday, December 1, 2026\n\n## Sector performance\n\nCompare all sectors"
+      "mega-cap tech and growth names, while some semiconductors and individual stocks posted gains. Breadth appears mixed rather than broadly risk-on or risk-off. NOT FINANCIAL ADVICE. DYOR. Heatmaps like this help visualize where capital is flowing (or leaving) on a given day. Mega-cap underperformance can weigh on major indices even if other areas hold up. Watch for any continuation or reversal in the coming sessions, especially in the big tech names that saw larger declines. Which sectors or [...] Stock Market Heatmap Snapshot – Mixed Trading Day Here’s a quick look at today’s sector and stock performance: Technology: NVDA flat (-0.02%) AVGO -1.50% AMD +1.01%, MU +0.87% MSFT -0.44%, ORCL -3.69% AAPL -1.09% Communication Services: GOOGL -3.84% META +0.71% NFLX -1.97% Consumer Discretionary: AMZN -2.09% TSLA +0.58% Financials: JPM +0.63% BRK.B -2.46% V +0.42%, MA slightly lower Healthcare: LLY -1.37% ABBV +0.85% Overall Tone: The session showed selective weakness in several mega-cap tech [...] Which sectors or stocks are you watching most closely right now? Share your thoughts below #StockMarket #Heatmap #Tech #Markets",
+      "| Sector | Today | 1 week | Up / down | Best | Worst |\n---------|\n| Healthcare | +1.57% | +0.89% | 57 / 3 | MRNA +4.47% | ILMN -3.58% |\n| Real Estate | +1.03% | +0.84% | 24 / 6 | SBAC +4.28% | EQR -3.50% |\n| Consumer Defensive | +0.81% | -1.06% | 27 / 7 | KR +3.74% | BG -1.60% |\n| Basic Materials | +0.49% | +1.71% | 16 / 9 | NUE +3.93% | JCI -2.26% |\n| Energy | +0.15% | +2.00% | 11 / 11 | TRGP +2.75% | FSLR -2.86% |\n| Utilities | -0.55% | +1.61% | 11 / 20 | AWK +1.41% | CEG -5.88% |",
+      "| AXP | American Express Company | -4.01 | -1.3% | Financial Services | Credit Services | 309.0 |\n| CRM | Salesforce, Inc. | -2.65 | -1.5% | Technology | Software - Application | 180.2 |\n| IBM | International Business Machines | -4.07 | -1.5% | Technology | Information Technology Services | 270.6 |\n| CAT | Caterpillar, Inc. | -9.66 | -1.6% | Industrials | Farm & Heavy Construction Machinery | 586.4 |\n| AMZN | Amazon.com, Inc. | -4.27 | -1.7% | Consumer Cyclical | Internet Retail | 254.5 | [...] | HON | Honeywell International Inc. | -4.58 | -1.9% | Industrials | Conglomerates | 232.7 |\n| BA | Boeing Company (The) | -4.08 | -2.4% | Industrials | Aerospace & Defense | 169.5 |\n| GS | Goldman Sachs Group, Inc. (The) | -23.09 | -2.7% | Financial Services | Capital Markets | 819.5 |\n| MSFT | Microsoft Corporation | -17.10 | -3.7% | Technology | Software - Infrastructure | 450.0 |\n| NKE | Nike, Inc. | -1.33 | -3.7% | Consumer Cyclical | Footwear & Accessories | 34.7 | [...] | MCD | McDonald's Corporation | +3.65 | +1.3% | Consumer Cyclical | Restaurants | 284.6 |\n| MRK | Merck & Company, Inc. | +1.81 | +1.3% | Healthcare | Drug Manufacturers - General | 144.6 |\n| KO | Coca-Cola Company (The) | +0.87 | +0.9% | Consumer Defensive | Beverages - Non-Alcoholic | 95.7 |\n| WMT | Walmart Inc. | +0.72 | +0.6% | Consumer Defensive | Discount Stores | 126.8 |\n| MMM | 3M Company | +1.07 | +0.6% | Industrials | Conglomerates | 192.0 |"
     ],
     "keyTakeaways": [
-      "Consumer Durables is the strongest sector over the last 24 hours at +3.45%, and Utilities is the weakest at +0",
-      "Over the last 24 hours, 92 of the 100 largest US-listed stocks rose and 8 fell, a move of +1.51% weighted by market cap",
-      "|  | Visa Inc. | +1"
+      "Today's stock market heatmap shows mixed sector performance. Technology sector had NVDA flat (-0",
+      "mega-cap tech and growth names, while some semiconductors and individual stocks posted gains. Breadth appears mixed rath",
+      "| Sector | Today | 1 week | Up / down | Best | Worst |\n---------|\n| Healthcare | +1.57% | +0"
     ],
     "source": "odin500.com",
     "sourceUrl": "https://www.odin500.com/heatmap"
   },
   "readingTime": 4,
-  "updatedAt": "2026-12-04T14:13:58.789Z",
+  "updatedAt": "2026-12-05T23:54:06.877Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_5.jpg",
+      "src": "/images/article_thumb_6.jpg",
       "alt": "Stock Market Heatmap – Sector Performance Today"
     },
     "hero": {
