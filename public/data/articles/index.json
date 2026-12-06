@@ -1,5 +1,635 @@
 [
   {
+    "id": "5-key-economic-indicators-compared",
+    "type": "news",
+    "title": "5 Key Economic Indicators Compared",
+    "slug": "5-key-economic-indicators-compared",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources mention five key economic indicators: GDP, unemployment rate, CPI, interest rates, and consumer confidence. GDP growth suggests economic expansion, ",
+    "excerpt": "The sources mention five key economic indicators: GDP, unemployment rate, CPI, interest rates, and consumer confidence. GDP growth suggests economic expansion, a low unemployment rate indicates strong demand for workers, rising CPI above 2% signals inflation, increasing interest rates show the Fed t",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "5 Key Economic Indicators Compared"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
+    "type": "news",
+    "title": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St.",
+    "slug": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that this week will see significant earnings reports from major companies including Apple, Boeing, Caterpillar, and Microsoft. According to",
+    "excerpt": "The sources indicate that this week will see significant earnings reports from major companies including Apple, Boeing, Caterpillar, and Microsoft. According to CNBC, over 90 companies in the S&P 500 are scheduled to report, with Apple and Caterpillar leading the way. The 24/7 Wall St. sources list ",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St."
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "apple-earnings-big-tech-layoffs-and-google-on-trial-this-week-in-tech",
+    "type": "news",
+    "title": "Apple earnings, Big Tech layoffs, and Google on trial: This week in tech",
+    "slug": "apple-earnings-big-tech-layoffs-and-google-on-trial-this-week-in-tech",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Apple reported second-quarter earnings that beat expectations despite weaker iPhone sales, and its stock surged following the approval of its largest-ever $110 ",
+    "excerpt": "Apple reported second-quarter earnings that beat expectations despite weaker iPhone sales, and its stock surged following the approval of its largest-ever $110 billion stock buybacks. Meanwhile, Google laid off at least 200 staffers on its “Core” team in California, with some jobs relocating to Indi",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Apple earnings, Big Tech layoffs, and Google on trial: This week in tech"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "big-tech-earnings-20t-in-market-cap-reports-this-week-dealroom-co",
+    "type": "news",
+    "title": "Big Tech earnings: $20T in market cap reports this week | Dealroom.co",
+    "slug": "big-tech-earnings-20t-in-market-cap-reports-this-week-dealroom-co",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week, seven Big Tech companies with combined market caps exceeding $20 trillion are reporting earnings, each facing distinct challenges in the AI era. Meta",
+    "excerpt": "This week, seven Big Tech companies with combined market caps exceeding $20 trillion are reporting earnings, each facing distinct challenges in the AI era. Meta reports today, with investors scrutinizing AI spending despite the lack of a cloud business to monetize it. Microsoft follows, with focus o",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Big Tech earnings: $20T in market cap reports this week | Dealroom.co"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "cpi-chart-u-s-cpi-today-3-7-inflation-september-2026-charts-data",
+    "type": "news",
+    "title": "CPI Chart — U.S. CPI Today: 3.7% Inflation (September 2026), Charts & Data",
+    "slug": "cpi-chart-u-s-cpi-today-3-7-inflation-september-2026-charts-data",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Consumer Price Index for All Urban Consumers (CPI-U) rose 3.7% over the 12 months ending September 2026, and 0.6% from the prior month (seasonally adjusted)",
+    "excerpt": "The Consumer Price Index for All Urban Consumers (CPI-U) rose 3.7% over the 12 months ending September 2026, and 0.6% from the prior month (seasonally adjusted). Core CPI, which excludes food and energy, rose 2.6% year over year. Energy prices were +20.4% from a year earlier. The next report, coveri",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "CPI Chart — U.S. CPI Today: 3.7% Inflation (September 2026), Charts & Data"
+    },
+    "readingTime": 5
+  },
+  {
+    "id": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
+    "type": "news",
+    "title": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts",
+    "slug": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to the sources, today's CPI inflation report shows consumer prices rising by 2.6%, snapping a cooling streak. Shelter prices were a significant factor",
+    "excerpt": "According to the sources, today's CPI inflation report shows consumer prices rising by 2.6%, snapping a cooling streak. Shelter prices were a significant factor, with a 0.4% month-over-month gain. The overall gains in services prices slowed to 0.3% from 0.4% in September, while goods prices remained",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "crypto-news-today-bitcoin-and-ethereum-bounce-back",
+    "type": "news",
+    "title": "Crypto News Today: Bitcoin and Ethereum Bounce Back",
+    "slug": "crypto-news-today-bitcoin-and-ethereum-bounce-back",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to The Economic Times, Bitcoin is trading near $113,582 and Ethereum at $4,167, showing early signs of recovery after recent corrections. Crypto News ",
+    "excerpt": "According to The Economic Times, Bitcoin is trading near $113,582 and Ethereum at $4,167, showing early signs of recovery after recent corrections. Crypto News Today reports Bitcoin climbed back above $60,000 over the weekend after touching a low near $55,250, and Ethereum also gained ground after s",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Crypto News Today: Bitcoin and Ethereum Bounce Back"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "cryptocurrency-news-today-bitcoin-ethereum-maintaining-bullish-run-newsweek",
+    "type": "news",
+    "title": "Cryptocurrency News Today: Bitcoin, Ethereum Maintaining Bullish Run - Newsweek",
+    "slug": "cryptocurrency-news-today-bitcoin-ethereum-maintaining-bullish-run-newsweek",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Ethereum prices hit a multi-month high and traded above $3,300 for the first time since Feb 9th, hitting an intraday high of $3,341 and currently trading around",
+    "excerpt": "Ethereum prices hit a multi-month high and traded above $3,300 for the first time since Feb 9th, hitting an intraday high of $3,341 and currently trading around $3,320. Bitcoin is consolidating, with Ethereum continuing its bullish run. Bitcoin is currently trading around $40,769, with immediate res",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Cryptocurrency News Today: Bitcoin, Ethereum Maintaining Bullish Run - Newsweek"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "earnings-playbook-investor-guide-to-the-big-reports-ahead-this-week",
+    "type": "news",
+    "title": "Earnings playbook: Investor guide to the big reports ahead this week",
+    "slug": "earnings-playbook-investor-guide-to-the-big-reports-ahead-this-week",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week, several major tech companies are set to report earnings, including Facebook, Twitter, Alphabet, Amazon, and Apple. Microsoft is also expected to prov",
+    "excerpt": "This week, several major tech companies are set to report earnings, including Facebook, Twitter, Alphabet, Amazon, and Apple. Microsoft is also expected to provide updates on its public cloud growth, the pending acquisition of Nuance Communications, and cybersecurity revenue. Intel will be scrutiniz",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Earnings playbook: Investor guide to the big reports ahead this week"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "economic-data-for-usd-eur-jpy-and-cad-official-releases",
+    "type": "news",
+    "title": "Economic Data for USD, EUR, JPY and CAD: Official Releases",
+    "slug": "economic-data-for-usd-eur-jpy-and-cad-official-releases",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "For today's economic data releases, the sources indicate that the Euro Area Inflation (HICP) is at 4.0% year-over-year as of October 2026, and the Euro Area GDP",
+    "excerpt": "For today's economic data releases, the sources indicate that the Euro Area Inflation (HICP) is at 4.0% year-over-year as of October 2026, and the Euro Area GDP grew by 0.4% quarter-over-quarter in Q3 2026. The US CPI (Consumer Price Index) stands at 3.7% year-over-year for September 2026, and the U",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "ethereum-news-today-ethereum-surges-1-867-since-2020-outpacing-bitcoin-and-major",
+    "type": "news",
+    "title": "Ethereum News Today: Ethereum Surges 1,867% Since 2020 Outpacing Bitcoin and Major Indices",
+    "slug": "ethereum-news-today-ethereum-surges-1-867-since-2020-outpacing-bitcoin-and-major",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to the sources, Ethereum has surged by 1,867% since 2020, outpacing Bitcoin's 1,407% gain and significantly outperforming major indices and commoditie",
+    "excerpt": "According to the sources, Ethereum has surged by 1,867% since 2020, outpacing Bitcoin's 1,407% gain and significantly outperforming major indices and commodities. Ethereum's growth is attributed to the rise of decentralized finance (DeFi), non-fungible tokens (NFTs), and blockchain adoption. Institu",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Ethereum News Today: Ethereum Surges 1,867% Since 2020 Outpacing Bitcoin and Major Indices"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "fomc-meeting-schedule-when-does-the-fed-meet",
+    "type": "news",
+    "title": "FOMC Meeting Schedule: When Does the Fed Meet?",
+    "slug": "fomc-meeting-schedule-when-does-the-fed-meet",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The FOMC meets eight times a year, typically across two days, with meetings spaced roughly six to seven weeks apart from late January through early December. Th",
+    "excerpt": "The FOMC meets eight times a year, typically across two days, with meetings spaced roughly six to seven weeks apart from late January through early December. The specific dates for 2023 are July 29-30, September 16-17, October 28-29, December 9-10, January 27-28, March 17-18, April 28-29, and June 1",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "FOMC Meeting Schedule: When Does the Fed Meet?"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "fomc-meeting-summary-wells-fargo-investment-institute",
+    "type": "news",
+    "title": "FOMC Meeting Summary | Wells Fargo Investment Institute",
+    "slug": "fomc-meeting-summary-wells-fargo-investment-institute",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Open Market Committee (FOMC) raised the federal funds target range by 0.25 percentage point to 3.75%–4.00%, marking the first increase since 2023. T",
+    "excerpt": "The Federal Open Market Committee (FOMC) raised the federal funds target range by 0.25 percentage point to 3.75%–4.00%, marking the first increase since 2023. The FOMC noted that economic activity has recently expanded at a solid pace, while inflation remains elevated relative to the Committee’s 2% ",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "FOMC Meeting Summary | Wells Fargo Investment Institute"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
+    "type": "news",
+    "title": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News",
+    "slug": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Global markets today saw equities in the US and Europe slip, with the Dow Jones, S&P 500, and Nasdaq Composite all dropping. The MSCI global stock gauge and eme",
+    "excerpt": "Global markets today saw equities in the US and Europe slip, with the Dow Jones, S&P 500, and Nasdaq Composite all dropping. The MSCI global stock gauge and emerging market stocks also declined. Oil prices rallied, with Brent crude increasing 1.8% to $82.87 per barrel and U.S. benchmark crude jumpin",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "here-are-the-major-company-earnings-reports-coming-out-this-week",
+    "type": "news",
+    "title": "Here Are the Major Company Earnings Reports Coming Out This Week",
+    "slug": "here-are-the-major-company-earnings-reports-coming-out-this-week",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that major company earnings reports are scheduled for the week of October 19-23, 2026. On Monday, October 19, Fifth Third Bancorp, Zions Ba",
+    "excerpt": "The sources indicate that major company earnings reports are scheduled for the week of October 19-23, 2026. On Monday, October 19, Fifth Third Bancorp, Zions Bancorporation, Steel Dynamics Inc., and Cleveland-Cliffs Inc. are reporting. On Tuesday, October 20, General Motors Co., GE Aerospace, RTX Co",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Here Are the Major Company Earnings Reports Coming Out This Week"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "how-did-international-stocks-do-today",
+    "type": "news",
+    "title": "how did international stocks do today",
+    "slug": "how-did-international-stocks-do-today",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to the sources, international stocks have experienced mixed performance recently. While international stocks have generally outperformed U.S. stocks i",
+    "excerpt": "According to the sources, international stocks have experienced mixed performance recently. While international stocks have generally outperformed U.S. stocks in 2025, with European stocks seeing strong returns and Chinese tech stocks driving a rally in Hong Kong, the situation has changed due to ge",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "how did international stocks do today"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "international-stocks-archives-evaluator-funds",
+    "type": "news",
+    "title": "international stocks Archives - Evaluator Funds",
+    "slug": "international-stocks-archives-evaluator-funds",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to Evaluator Funds, international stocks have been outperforming the S&P 500 in 2025, with European stocks showing the strongest monthly returns again",
+    "excerpt": "According to Evaluator Funds, international stocks have been outperforming the S&P 500 in 2025, with European stocks showing the strongest monthly returns against the S&P 500 in January in a decade. The sources also highlight the risks involved with investing in international stocks, including poten",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "international stocks Archives - Evaluator Funds"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "investment-strategy-2026-portfolio-moves-for-a-changing-market",
+    "type": "news",
+    "title": "Investment Strategy 2026 Portfolio Moves for a Changing Market",
+    "slug": "investment-strategy-2026-portfolio-moves-for-a-changing-market",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Investment Strategies",
+    "tags": [
+      "investment strategies",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "For a 2026 investment strategy, the sources recommend using thematic ETFs to spread company-specific risk and capture diversified exposure across themes like fu",
+    "excerpt": "For a 2026 investment strategy, the sources recommend using thematic ETFs to spread company-specific risk and capture diversified exposure across themes like future tech or infrastructure. The portfolio should focus on maximizing long-term capital growth with high risk tolerances, allocating 99% to ",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Investment Strategy 2026 Portfolio Moves for a Changing Market"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "mutual-fund-portfolio-allocation-strategy-complete-guide-2026-niyyam",
+    "type": "news",
+    "title": "Mutual Fund Portfolio Allocation Strategy (Complete Guide 2026) | Niyyam™",
+    "slug": "mutual-fund-portfolio-allocation-strategy-complete-guide-2026-niyyam",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Investment Strategies",
+    "tags": [
+      "investment strategies",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources provide a detailed guide on mutual fund portfolio allocation strategies. For beginners, a portfolio should consist of 60% equity and 40% debt. Moder",
+    "excerpt": "The sources provide a detailed guide on mutual fund portfolio allocation strategies. For beginners, a portfolio should consist of 60% equity and 40% debt. Moderate portfolios should allocate 70% equity, 20% debt, and 10% hybrid funds. Aggressive portfolios should allocate 80–90% equity and 10–20% de",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Mutual Fund Portfolio Allocation Strategy (Complete Guide 2026) | Niyyam™"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "s-p-500-today-is-the-us-stock-market-rally-still-intact",
+    "type": "news",
+    "title": "S&P 500 Today: Is the US Stock Market Rally Still Intact?",
+    "slug": "s-p-500-today-is-the-us-stock-market-rally-still-intact",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 today remains a closely watched benchmark for US and global equity sentiment, with the rally's intact status debated among investors. The index's pe",
+    "excerpt": "The S&P 500 today remains a closely watched benchmark for US and global equity sentiment, with the rally's intact status debated among investors. The index's performance hinges on earnings momentum, breadth, and macroeconomic stability, with mega-cap concentration driving recent gains. Federal Reser",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "S&P 500 Today: Is the US Stock Market Rally Still Intact?"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
+    "type": "news",
+    "title": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |",
+    "slug": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "As of mid-February 2026, the S&P 500 remains slightly positive year-to-date but has declined around 1–2% in recent weeks, qualifying as a minor correction rathe",
+    "excerpt": "As of mid-February 2026, the S&P 500 remains slightly positive year-to-date but has declined around 1–2% in recent weeks, qualifying as a minor correction rather than a structural breakdown. Analysts are forecasting S&P 500 earnings to grow by 15% in 2026, which is bullish, but the market is trading",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "stock-market-today-s-p-500-holds-near-record-high-as-dow-slips-on-weak-retail-sa",
+    "type": "news",
+    "title": "Stock Market Today: S&P 500 Holds Near Record High as Dow Slips on Weak Retail Sales | Business | CryptoRank.io",
+    "slug": "stock-market-today-s-p-500-holds-near-record-high-as-dow-slips-on-weak-retail-sa",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 stayed close to record highs Friday while the Dow Jones Industrial Average edged lower, as investors balanced weaker U.S. consumer data against easi",
+    "excerpt": "The S&P 500 stayed close to record highs Friday while the Dow Jones Industrial Average edged lower, as investors balanced weaker U.S. consumer data against easing fears of another Federal Reserve rate increase. The Dow Jones rose 35.7 points, or 0.07%, to 54,072.66, while the S&P 500 slipped 0.08% t",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Stock Market Today: S&P 500 Holds Near Record High as Dow Slips on Weak Retail Sales | Business | CryptoRank.io"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "the-best-and-worst-performing-shares-this-week-money-magazine",
+    "type": "news",
+    "title": "The best and worst performing shares this week | Money magazine",
+    "slug": "the-best-and-worst-performing-shares-this-week-money-magazine",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Sector Performance",
+    "tags": [
+      "sector performance",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The best-performing sectors this week include Financials, up over 3%, followed by Real Estate and Consumer Staples, up over 2.5%. The worst-performing sectors i",
+    "excerpt": "The best-performing sectors this week include Financials, up over 3%, followed by Real Estate and Consumer Staples, up over 2.5%. The worst-performing sectors include Energy, down just under 2%, followed by Materials, down over 1%, and Information Technology, down over half a per cent. The best-perf",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "The best and worst performing shares this week | Money magazine"
+    },
+    "readingTime": 5
+  },
+  {
+    "id": "the-best-and-worst-performing-stocks-of-the-week-money-magazine",
+    "type": "news",
+    "title": "The best and worst performing stocks of the week | Money magazine",
+    "slug": "the-best-and-worst-performing-stocks-of-the-week-money-magazine",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Sector Performance",
+    "tags": [
+      "sector performance",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The best-performing stocks in the ASX top 100 include IGO Limited, up more than 34%, followed by Pilbara Minerals, up more than 29%, and Mineral Resources, up m",
+    "excerpt": "The best-performing stocks in the ASX top 100 include IGO Limited, up more than 34%, followed by Pilbara Minerals, up more than 29%, and Mineral Resources, up more than 19%. The worst-performing stocks include Life360, down more than 14%, followed by Bendigo and Adelaide Bank, down more than 12%, an",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "The best and worst performing stocks of the week | Money magazine"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "the-biggest-tech-news-stories-this-week",
+    "type": "news",
+    "title": "The Biggest Tech News Stories This Week",
+    "slug": "the-biggest-tech-news-stories-this-week",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week's biggest tech stories include significant developments in AI and hardware. Nvidia made its largest acquisition ever by paying $12.9 billion for Huggi",
+    "excerpt": "This week's biggest tech stories include significant developments in AI and hardware. Nvidia made its largest acquisition ever by paying $12.9 billion for Hugging Face, signaling its push to control more of the AI development stack. Anthropic secured $35 billion in compute capacity backed by Nvidia ",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "The Biggest Tech News Stories This Week"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "this-week-s-best-performing-stocks-sectors-industries-rankings-csimarket",
+    "type": "news",
+    "title": "This Week's Best Performing Stocks, Sectors, Industries Rankings - CSIMarket",
+    "slug": "this-week-s-best-performing-stocks-sectors-industries-rankings-csimarket",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Sector Performance",
+    "tags": [
+      "sector performance",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Today's best performing sectors on CSIMarket are Financial with 1.12% and Healthcare with 0.89%. The top-performing industry is Diversified with 10.90%. This mo",
+    "excerpt": "Today's best performing sectors on CSIMarket are Financial with 1.12% and Healthcare with 0.89%. The top-performing industry is Diversified with 10.90%. This month's best performing sector is Healthcare with 3.01%, and the top industry is Diversified with 11.57%. This quarter's best performing secto",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "This Week's Best Performing Stocks, Sectors, Industries Rankings - CSIMarket"
+    },
+    "readingTime": 5
+  },
+  {
+    "id": "ultimate-guide-to-future-proofing-your-portfolio-in-2026-strategic-asset-allocat",
+    "type": "news",
+    "title": "Ultimate Guide to Future-Proofing Your Portfolio in 2026_ Strategic Asset Allocation, Risk Mitigation, and Megatrend Positioning - Indie Hackers",
+    "slug": "ultimate-guide-to-future-proofing-your-portfolio-in-2026-strategic-asset-allocat",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Investment Strategies",
+    "tags": [
+      "investment strategies",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "To future-proof an investment portfolio in 2026, investors should balance participation in the ongoing artificial intelligence capital expenditure cycle with st",
+    "excerpt": "To future-proof an investment portfolio in 2026, investors should balance participation in the ongoing artificial intelligence capital expenditure cycle with strict concentration risk management, renewed fixed-income stabilization, and targeted allocations to real assets and private market alternati",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Ultimate Guide to Future-Proofing Your Portfolio in 2026_ Strategic Asset Allocation, Risk Mitigation, and Megatrend Positioning - Indie Hackers"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "us-economic-indicators-fred-data-gov-transparency",
+    "type": "news",
+    "title": "US Economic Indicators & FRED Data | Gov Transparency",
+    "slug": "us-economic-indicators-fred-data-gov-transparency",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The latest US economic indicators as of December 6, 2026, show a quarterly, annualized real GDP growth of 3.4%, an inflation rate of 4.1% year-over-year, and an",
+    "excerpt": "The latest US economic indicators as of December 6, 2026, show a quarterly, annualized real GDP growth of 3.4%, an inflation rate of 4.1% year-over-year, and an unemployment rate of 4.1% (U-3). The 10-year Treasury yield stands at 5.10%, the Fed Funds Rate is 3.88%, and the federal deficit for the m",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "US Economic Indicators & FRED Data | Gov Transparency"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "us-fomc-meeting-begins",
+    "type": "news",
+    "title": "US: FOMC Meeting Begins",
+    "slug": "us-fomc-meeting-begins",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Open Market Committee (FOMC) meeting begins on June 16–17, 2026, with Kevin Warsh presiding over his first meeting as Chair of the Federal Reserve. ",
+    "excerpt": "The Federal Open Market Committee (FOMC) meeting begins on June 16–17, 2026, with Kevin Warsh presiding over his first meeting as Chair of the Federal Reserve. The FOMC is currently experiencing its highest level of internal division in over 30 years, with some members pushing for cuts while others ",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "US: FOMC Meeting Begins"
+    },
+    "readingTime": 5
+  },
+  {
+    "id": "us-inflation-rate-today-live-cpi-tracker-history-us-fiscal-clock",
+    "type": "news",
+    "title": "US Inflation Rate Today — Live CPI Tracker & History | US Fiscal Clock",
+    "slug": "us-inflation-rate-today-live-cpi-tracker-history-us-fiscal-clock",
+    "date": "2026-12-06",
+    "displayDate": "December 6, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "US inflation is 3.9% over the 12 months to Oct 2026, measured by the Consumer Price Index for All Urban Consumers (CPI-U), according to the US Fiscal Clock. The",
+    "excerpt": "US inflation is 3.9% over the 12 months to Oct 2026, measured by the Consumer Price Index for All Urban Consumers (CPI-U), according to the US Fiscal Clock. The latest reading from Influx shows the CPI at 3.91% for October 2026, down from 4.00% in September 2026. CPI Monitor reports the inflation ra",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "US Inflation Rate Today — Live CPI Tracker & History | US Fiscal Clock"
+    },
+    "readingTime": 5
+  },
+  {
     "id": "15-proven-investment-strategies-to-outperform-the-market-a-definitive-guide-for-",
     "type": "news",
     "title": "15 Proven Investment Strategies to Outperform the Market: A Definitive Guide for Smart Investors – Gov Capital Investor Blog",
@@ -42,27 +672,6 @@
     "readingTime": 3
   },
   {
-    "id": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
-    "type": "news",
-    "title": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St.",
-    "slug": "apple-boeing-caterpillar-microsoft-and-more-major-dow-earnings-coming-this-week-",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Earnings",
-    "tags": [
-      "earnings",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The sources indicate that major Dow companies, including Apple, Boeing, Caterpillar, and Microsoft, are set to report earnings this week. Specifically, Apple is",
-    "excerpt": "The sources indicate that major Dow companies, including Apple, Boeing, Caterpillar, and Microsoft, are set to report earnings this week. Specifically, Apple is expected to report its latest quarterly earnings after Wednesday’s closing bell with consensus estimates of $1.40 in EPS and $102.76 billio",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "Apple, Boeing, Caterpillar, Microsoft and More Major Dow Earnings Coming This Week - 24/7 Wall St."
-    },
-    "readingTime": 4
-  },
-  {
     "id": "asian-and-european-stock-markets-show-mixed-performance-today-akashvani-news",
     "type": "news",
     "title": "Asian and European Stock Markets Show Mixed Performance Today | Akashvani News",
@@ -101,27 +710,6 @@
     "image": {
       "src": "/images/article_thumb_3.jpg",
       "alt": "Asian Markets Dip, European Indices Trade Higher; Taiwan’s Taiex Bucks the Trend - market sustain"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "big-tech-earnings-20t-in-market-cap-reports-this-week-dealroom-co",
-    "type": "news",
-    "title": "Big Tech earnings: $20T in market cap reports this week | Dealroom.co",
-    "slug": "big-tech-earnings-20t-in-market-cap-reports-this-week-dealroom-co",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Company News",
-    "tags": [
-      "company news",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Seven Big Tech companies with combined market caps exceeding $20 trillion are reporting earnings this week, each facing distinct challenges in the AI era. Meta ",
-    "excerpt": "Seven Big Tech companies with combined market caps exceeding $20 trillion are reporting earnings this week, each facing distinct challenges in the AI era. Meta reports today, with investors scrutinizing AI spending despite the lack of a cloud business to monetize it. Microsoft follows, with focus on",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "Big Tech earnings: $20T in market cap reports this week | Dealroom.co"
     },
     "readingTime": 3
   },
@@ -210,27 +798,6 @@
     "readingTime": 5
   },
   {
-    "id": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
-    "type": "news",
-    "title": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts",
-    "slug": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to the sources, the October CPI report showed a rise in consumer prices by 2.6%, snapping the cooling streak. Sonu Varghese, global macro strategist a",
-    "excerpt": "According to the sources, the October CPI report showed a rise in consumer prices by 2.6%, snapping the cooling streak. Sonu Varghese, global macro strategist at Carson Group, noted that there were no surprises in the data, suggesting that inflation continues to normalize. Shelter prices were a sign",
-    "image": {
-      "src": "/images/article_thumb_6.jpg",
-      "alt": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "crypto-market-today-bitcoin-holds-near-83-000-as-zcash-leads-the-gains-what-s-ne",
     "type": "news",
     "title": "Crypto Market Today: Bitcoin Holds Near $83,000 as Zcash Leads the Gains- What’s Next? | Analysis | CryptoRank.io",
@@ -252,27 +819,6 @@
     "readingTime": 4
   },
   {
-    "id": "crypto-news-today-bitcoin-and-ethereum-bounce-back",
-    "type": "news",
-    "title": "Crypto News Today: Bitcoin and Ethereum Bounce Back",
-    "slug": "crypto-news-today-bitcoin-and-ethereum-bounce-back",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Crypto",
-    "tags": [
-      "crypto",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Bitcoin and Ethereum are bouncing back after a brutal selloff, with Bitcoin climbing back above $60,000 over the weekend after touching a low near $55,250, and ",
-    "excerpt": "Bitcoin and Ethereum are bouncing back after a brutal selloff, with Bitcoin climbing back above $60,000 over the weekend after touching a low near $55,250, and Ethereum gaining ground after several days of relentless selling. The cryptocurrency market is showing signs of life after a period of sharp",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "Crypto News Today: Bitcoin and Ethereum Bounce Back"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "crypto-news-today-bitcoin-price-today-bitcoin-dropped-below-77k-bitcoin-79k-pump",
     "type": "news",
     "title": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC",
@@ -292,27 +838,6 @@
       "alt": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC"
     },
     "readingTime": 4
-  },
-  {
-    "id": "cryptocurrency-news-today-bitcoin-ethereum-maintaining-bullish-run-newsweek",
-    "type": "news",
-    "title": "Cryptocurrency News Today: Bitcoin, Ethereum Maintaining Bullish Run - Newsweek",
-    "slug": "cryptocurrency-news-today-bitcoin-ethereum-maintaining-bullish-run-newsweek",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Crypto",
-    "tags": [
-      "crypto",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Bitcoin is trading near $105,885, showing stability as ETF inflows and long-term accumulation support a bullish long-term outlook. Ethereum prices hit a multi-m",
-    "excerpt": "Bitcoin is trading near $105,885, showing stability as ETF inflows and long-term accumulation support a bullish long-term outlook. Ethereum prices hit a multi-month high and traded above $3,300 for the first time since Feb 9th, hitting an intraday high of $3,341 and is currently trading around $3,32",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "Cryptocurrency News Today: Bitcoin, Ethereum Maintaining Bullish Run - Newsweek"
-    },
-    "readingTime": 3
   },
   {
     "id": "cryptocurrency-news-today-bitcoin-ethereum-outlook-remains-bullish-newsweek",
@@ -355,27 +880,6 @@
       "alt": "Cryptocurrency News Today: Bitcoin, Ethereum Stall After Recent Gains"
     },
     "readingTime": 3
-  },
-  {
-    "id": "earnings-playbook-investor-guide-to-the-big-reports-ahead-this-week",
-    "type": "news",
-    "title": "Earnings playbook: Investor guide to the big reports ahead this week",
-    "slug": "earnings-playbook-investor-guide-to-the-big-reports-ahead-this-week",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Earnings",
-    "tags": [
-      "earnings",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "This week, several major tech companies are set to report earnings, including Facebook, Twitter, Alphabet, Amazon, and Apple. Microsoft is also expected to prov",
-    "excerpt": "This week, several major tech companies are set to report earnings, including Facebook, Twitter, Alphabet, Amazon, and Apple. Microsoft is also expected to provide updates on its public cloud growth and the pending acquisition of Nuance Communications. Additionally, Restaurant Brands International, ",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "Earnings playbook: Investor guide to the big reports ahead this week"
-    },
-    "readingTime": 4
   },
   {
     "id": "earnings-preview-major-us-companies-set-to-report-in-week-ahead",
@@ -546,27 +1050,6 @@
     "readingTime": 4
   },
   {
-    "id": "ethereum-news-today-ethereum-surges-1-867-since-2020-outpacing-bitcoin-and-major",
-    "type": "news",
-    "title": "Ethereum News Today: Ethereum Surges 1,867% Since 2020 Outpacing Bitcoin and Major Indices",
-    "slug": "ethereum-news-today-ethereum-surges-1-867-since-2020-outpacing-bitcoin-and-major",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Crypto",
-    "tags": [
-      "crypto",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to the sources, Ethereum has surged by 1,867% since 2020, outpacing Bitcoin's 1,407% gain and significantly outperforming major indices and commoditie",
-    "excerpt": "According to the sources, Ethereum has surged by 1,867% since 2020, outpacing Bitcoin's 1,407% gain and significantly outperforming major indices and commodities. Ethereum's growth is attributed to the rise of decentralized finance, non-fungible tokens, and blockchain adoption, with institutional in",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "Ethereum News Today: Ethereum Surges 1,867% Since 2020 Outpacing Bitcoin and Major Indices"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "european-and-asian-stock-markets-rise-eurasia-business-news",
     "type": "news",
     "title": "European and Asian Stock Markets Rise – Eurasia Business News",
@@ -651,48 +1134,6 @@
     "readingTime": 3
   },
   {
-    "id": "fomc-meeting-schedule-when-does-the-fed-meet",
-    "type": "news",
-    "title": "FOMC Meeting Schedule: When Does the Fed Meet?",
-    "slug": "fomc-meeting-schedule-when-does-the-fed-meet",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The FOMC meets eight times a year, typically across two days, with four meetings releasing economic projections. The scheduled dates for 2023 are January 27-28,",
-    "excerpt": "The FOMC meets eight times a year, typically across two days, with four meetings releasing economic projections. The scheduled dates for 2023 are January 27-28, March 17-18, June 16-17, July 29-30, September 16-17, October 28-29, December 9-10, and April 28-29. The Fed releases its policy statement,",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "FOMC Meeting Schedule: When Does the Fed Meet?"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "fomc-meeting-summary-wells-fargo-investment-institute",
-    "type": "news",
-    "title": "FOMC Meeting Summary | Wells Fargo Investment Institute",
-    "slug": "fomc-meeting-summary-wells-fargo-investment-institute",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Federal Open Market Committee (FOMC) raised the federal funds target range by 0.25 percentage point to 3.75%–4.00%, marking the first increase since 2023. T",
-    "excerpt": "The Federal Open Market Committee (FOMC) raised the federal funds target range by 0.25 percentage point to 3.75%–4.00%, marking the first increase since 2023. The FOMC noted that economic activity has recently expanded at a solid pace, while inflation remains elevated relative to the Committee’s 2% ",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "FOMC Meeting Summary | Wells Fargo Investment Institute"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "gdp-price-index-u-s-bureau-of-economic-analysis-bea",
     "type": "news",
     "title": "GDP Price Index | U.S. Bureau of Economic Analysis (BEA)",
@@ -735,27 +1176,6 @@
     "readingTime": 4
   },
   {
-    "id": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
-    "type": "news",
-    "title": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News",
-    "slug": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Global markets experienced declines in equities in the US and Europe, with the Dow Jones Industrial Average falling 217.4 points, the S&P 500 losing 44 points, ",
-    "excerpt": "Global markets experienced declines in equities in the US and Europe, with the Dow Jones Industrial Average falling 217.4 points, the S&P 500 losing 44 points, and the Nasdaq Composite dropping 169.70 points. The pan-European STOXX 600 index was down 1.1%, Britain’s FTSE 100 edged down 1.1%, Germany",
-    "image": {
-      "src": "/images/article_thumb_6.jpg",
-      "alt": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "healthcare-and-technology-lead-tuesday-sector-performance-as-xlv-and-xlk-advance",
     "type": "news",
     "title": "Healthcare and Technology Lead Tuesday Sector Performance as XLV and XLK Advance",
@@ -773,27 +1193,6 @@
     "image": {
       "src": "/images/article_thumb_2.jpg",
       "alt": "Healthcare and Technology Lead Tuesday Sector Performance as XLV and XLK Advance"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "how-did-international-stocks-do-today",
-    "type": "news",
-    "title": "how did international stocks do today",
-    "slug": "how-did-international-stocks-do-today",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to Evaluator Funds, international stocks have been outperforming the S&P 500 in 2025, with global equities returning 7.2% compared to the S&P 500's 4.",
-    "excerpt": "According to Evaluator Funds, international stocks have been outperforming the S&P 500 in 2025, with global equities returning 7.2% compared to the S&P 500's 4.5% as of February 19. The Wall Street Journal reports that international stocks have suffered losses since the start of the Iran war in late",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "how did international stocks do today"
     },
     "readingTime": 3
   },
@@ -819,27 +1218,6 @@
     "readingTime": 5
   },
   {
-    "id": "international-stocks-archives-evaluator-funds",
-    "type": "news",
-    "title": "international stocks Archives - Evaluator Funds",
-    "slug": "international-stocks-archives-evaluator-funds",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to Evaluator Funds, international stocks are outperforming the S&P 500 in 2025, with European stocks seeing the strongest monthly returns against the ",
-    "excerpt": "According to Evaluator Funds, international stocks are outperforming the S&P 500 in 2025, with European stocks seeing the strongest monthly returns against the S&P 500 in January in a decade. Meanwhile, Pacer ETFs notes that while US equities have outperformed international stocks for the last 15 ye",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "international stocks Archives - Evaluator Funds"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "investment-strategies-for-different-market-conditions-a-comprehensive-overview",
     "type": "news",
     "title": "Investment Strategies for Different Market Conditions: A Comprehensive Overview",
@@ -857,27 +1235,6 @@
     "image": {
       "src": "/images/article_thumb_3.jpg",
       "alt": "Investment Strategies for Different Market Conditions: A Comprehensive Overview"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "investment-strategy-2026-portfolio-moves-for-a-changing-market",
-    "type": "news",
-    "title": "Investment Strategy 2026 Portfolio Moves for a Changing Market",
-    "slug": "investment-strategy-2026-portfolio-moves-for-a-changing-market",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Investment Strategies",
-    "tags": [
-      "investment strategies",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "For investment strategy in 2026, the sources suggest using thematic ETFs to spread risk and capture diversified exposure, with BlackRock's listing demonstrating",
-    "excerpt": "For investment strategy in 2026, the sources suggest using thematic ETFs to spread risk and capture diversified exposure, with BlackRock's listing demonstrating this approach. A well-constructed portfolio may blend long-term discipline, selective global diversification, and a duration stance adapted",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "Investment Strategy 2026 Portfolio Moves for a Changing Market"
     },
     "readingTime": 3
   },
@@ -1029,27 +1386,6 @@
     "readingTime": 4
   },
   {
-    "id": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
-    "type": "news",
-    "title": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |",
-    "slug": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Market Analysis",
-    "tags": [
-      "market analysis",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The sources indicate that while there are concerns about a potential market correction, a confirmed stock market crash is not yet evident. The S&P 500 is tradin",
-    "excerpt": "The sources indicate that while there are concerns about a potential market correction, a confirmed stock market crash is not yet evident. The S&P 500 is trading around 6,861, down about 0.7% from Friday's close and around 1.28% from the previous month, but still 14.7% higher than a year ago. Analys",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "stock-market-heatmap-sector-performance-today",
     "type": "news",
     "title": "Stock Market Heatmap – Sector Performance Today",
@@ -1113,27 +1449,6 @@
     "readingTime": 4
   },
   {
-    "id": "stock-market-today-s-p-500-holds-near-record-high-as-dow-slips-on-weak-retail-sa",
-    "type": "news",
-    "title": "Stock Market Today: S&P 500 Holds Near Record High as Dow Slips on Weak Retail Sales | Business | CryptoRank.io",
-    "slug": "stock-market-today-s-p-500-holds-near-record-high-as-dow-slips-on-weak-retail-sa",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Market Analysis",
-    "tags": [
-      "market analysis",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The S&P 500 stayed close to record highs Friday while the Dow Jones Industrial Average edged lower, as investors balanced weaker U.S. consumer data against easi",
-    "excerpt": "The S&P 500 stayed close to record highs Friday while the Dow Jones Industrial Average edged lower, as investors balanced weaker U.S. consumer data against easing fears of another Federal Reserve rate increase. The S&P 500 held near its latest record high, but the Dow faced challenges near 54,744. T",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "Stock Market Today: S&P 500 Holds Near Record High as Dow Slips on Weak Retail Sales | Business | CryptoRank.io"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "tech-stocks-rally-while-healthcare-drags-today-s-market-highlights",
     "type": "news",
     "title": "Tech stocks rally while healthcare drags: Today's market highlights",
@@ -1172,27 +1487,6 @@
     "image": {
       "src": "/images/article_thumb_2.jpg",
       "alt": "Technology and Healthcare Lead Thursday Sector Performance as Broader Market Softens"
-    },
-    "readingTime": 4
-  },
-  {
-    "id": "the-best-and-worst-performing-shares-this-week-money-magazine",
-    "type": "news",
-    "title": "The best and worst performing shares this week | Money magazine",
-    "slug": "the-best-and-worst-performing-shares-this-week-money-magazine",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Sector Performance",
-    "tags": [
-      "sector performance",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The best-performing sectors include Financials, up over 3%, followed by Real Estate and Consumer Staples, up over 2.5%. The worst-performing sectors include Ene",
-    "excerpt": "The best-performing sectors include Financials, up over 3%, followed by Real Estate and Consumer Staples, up over 2.5%. The worst-performing sectors include Energy, down just under 2%, followed by Materials, down over 1%, and Information Technology, down over half a per cent. The best-performing sto",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "The best and worst performing shares this week | Money magazine"
     },
     "readingTime": 4
   },
@@ -1239,27 +1533,6 @@
     "readingTime": 3
   },
   {
-    "id": "the-biggest-tech-news-stories-this-week",
-    "type": "news",
-    "title": "The Biggest Tech News Stories This Week",
-    "slug": "the-biggest-tech-news-stories-this-week",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Company News",
-    "tags": [
-      "company news",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "This week's biggest tech news stories include significant developments in AI and hardware. Nvidia made its largest acquisition ever by paying $12.9 billion for ",
-    "excerpt": "This week's biggest tech news stories include significant developments in AI and hardware. Nvidia made its largest acquisition ever by paying $12.9 billion for Hugging Face, signaling its push to control more of the AI development stack. Meta announced plans to raise up to $95 billion to fund its ar",
-    "image": {
-      "src": "/images/article_thumb_6.jpg",
-      "alt": "The Biggest Tech News Stories This Week"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "the-week-big-tech-went-crazy-6-3b-crypto-hack-google-crash-apple-surprise",
     "type": "news",
     "title": "The Week Big Tech Went CRAZY: $6.3B Crypto Hack, Google Crash & Apple Surprise",
@@ -1279,27 +1552,6 @@
       "alt": "The Week Big Tech Went CRAZY: $6.3B Crypto Hack, Google Crash & Apple Surprise"
     },
     "readingTime": 3
-  },
-  {
-    "id": "this-week-s-best-performing-stocks-sectors-industries-rankings-csimarket",
-    "type": "news",
-    "title": "This Week's Best Performing Stocks, Sectors, Industries Rankings - CSIMarket",
-    "slug": "this-week-s-best-performing-stocks-sectors-industries-rankings-csimarket",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Sector Performance",
-    "tags": [
-      "sector performance",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "This week's best performing sectors on CSIMarket are Conglomerates with 3.64%, followed by Healthcare at 2.56%, Utilities at 2.35%, and Basic Materials at 2.23%",
-    "excerpt": "This week's best performing sectors on CSIMarket are Conglomerates with 3.64%, followed by Healthcare at 2.56%, Utilities at 2.35%, and Basic Materials at 2.23%. The top-ranking industries are Computer Networks with 14.12%, Computer Peripherals & Office Equipment at 11.19%, Diversified at 10.28%, an",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "This Week's Best Performing Stocks, Sectors, Industries Rankings - CSIMarket"
-    },
-    "readingTime": 5
   },
   {
     "id": "top-10-tech-business-news-what-mattered-this-week-kennedy-danny-chimaimba",
@@ -1342,27 +1594,6 @@
       "alt": "U.S. Core CPI Inflation, GDP Growth and Unemployment – Currency Thoughts"
     },
     "readingTime": 5
-  },
-  {
-    "id": "ultimate-guide-to-future-proofing-your-portfolio-in-2026-strategic-asset-allocat",
-    "type": "news",
-    "title": "Ultimate Guide to Future-Proofing Your Portfolio in 2026_ Strategic Asset Allocation, Risk Mitigation, and Megatrend Positioning - Indie Hackers",
-    "slug": "ultimate-guide-to-future-proofing-your-portfolio-in-2026-strategic-asset-allocat",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Investment Strategies",
-    "tags": [
-      "investment strategies",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "To future-proof an investment portfolio in 2026, investors should balance participation in the ongoing artificial intelligence capital expenditure cycle with st",
-    "excerpt": "To future-proof an investment portfolio in 2026, investors should balance participation in the ongoing artificial intelligence capital expenditure cycle with strict concentration risk management, renewed fixed-income stabilization, and targeted allocations to real assets and private market alternati",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "Ultimate Guide to Future-Proofing Your Portfolio in 2026_ Strategic Asset Allocation, Risk Mitigation, and Megatrend Positioning - Indie Hackers"
-    },
-    "readingTime": 3
   },
   {
     "id": "united-states-consumer-price-index-cpi",
@@ -1445,27 +1676,6 @@
     "image": {
       "src": "/images/article_thumb_3.jpg",
       "alt": "US Consumer Prices Rise 0.65% in September, Core Inflation Accelerates to 3.4% | Preston Caldwell posted on the topic | LinkedIn"
-    },
-    "readingTime": 5
-  },
-  {
-    "id": "us-fomc-meeting-begins",
-    "type": "news",
-    "title": "US: FOMC Meeting Begins",
-    "slug": "us-fomc-meeting-begins",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The FOMC meeting begins on June 16–17, 2026, with Kevin Warsh presiding over his first meeting as Chair of the Federal Reserve, succeeding Jerome Powell who had",
-    "excerpt": "The FOMC meeting begins on June 16–17, 2026, with Kevin Warsh presiding over his first meeting as Chair of the Federal Reserve, succeeding Jerome Powell who had been in office since May 22, 2026. The meeting marks a highly anticipated debut for Warsh leading the U.S. central bank. The FOMC is experi",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "US: FOMC Meeting Begins"
     },
     "readingTime": 5
   },
@@ -1890,27 +2100,6 @@
     "readingTime": 4
   },
   {
-    "id": "mutual-fund-portfolio-allocation-strategy-complete-guide-2026-niyyam",
-    "type": "news",
-    "title": "Mutual Fund Portfolio Allocation Strategy (Complete Guide 2026) | Niyyam™",
-    "slug": "mutual-fund-portfolio-allocation-strategy-complete-guide-2026-niyyam",
-    "date": "2026-12-04",
-    "displayDate": "December 4, 2026",
-    "category": "Investment Strategies",
-    "tags": [
-      "investment strategies",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The sources provide a detailed guide on mutual fund portfolio allocation strategies for 2026. For beginners, a portfolio of 60% equity and 40% debt is recommend",
-    "excerpt": "The sources provide a detailed guide on mutual fund portfolio allocation strategies for 2026. For beginners, a portfolio of 60% equity and 40% debt is recommended. Moderate portfolios suggest 70% equity, 20% debt, and 10% hybrid funds. Aggressive portfolios recommend 80–90% equity and 10–20% debt. E",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "Mutual Fund Portfolio Allocation Strategy (Complete Guide 2026) | Niyyam™"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "us-stock-market-today-wall-street-outlook-for-june-26-vittarthi",
     "type": "news",
     "title": "US Stock Market Today: Wall Street Outlook for June 26 | Vittarthi",
@@ -2203,27 +2392,6 @@
       "alt": "Earnings Reports 2 January 2026 - 3 January 2026"
     },
     "readingTime": 3
-  },
-  {
-    "id": "economic-data-for-usd-eur-jpy-and-cad-official-releases",
-    "type": "news",
-    "title": "Economic Data for USD, EUR, JPY and CAD: Official Releases",
-    "slug": "economic-data-for-usd-eur-jpy-and-cad-official-releases",
-    "date": "2026-12-03",
-    "displayDate": "December 3, 2026",
-    "category": "Economic Indicators",
-    "tags": [
-      "economic indicators",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "For USD, the latest values include a US CPI of 3.7% y/y for Sep 2026, US Nonfarm Payrolls of +165K for Oct 2026, US GDP at 3.4% q/q for Q3 2026, and US PCE Pric",
-    "excerpt": "For USD, the latest values include a US CPI of 3.7% y/y for Sep 2026, US Nonfarm Payrolls of +165K for Oct 2026, US GDP at 3.4% q/q for Q3 2026, and US PCE Price Index at 3.8% y/y for Oct 2026. For EUR, the latest values are Euro Area Inflation at 4.0% y/y for Oct 2026, Euro Area GDP at 0.4% q/q for",
-    "image": {
-      "src": "/images/article_thumb_6.jpg",
-      "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
-    },
-    "readingTime": 4
   },
   {
     "id": "european-and-asian-stock-markets-ai-gains-offset-by-oil-and-inflation-risks-bren",

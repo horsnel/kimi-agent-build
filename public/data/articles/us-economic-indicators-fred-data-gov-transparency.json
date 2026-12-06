@@ -1,0 +1,52 @@
+{
+  "id": "us-economic-indicators-fred-data-gov-transparency",
+  "type": "news",
+  "title": "US Economic Indicators & FRED Data | Gov Transparency",
+  "slug": "us-economic-indicators-fred-data-gov-transparency",
+  "date": "2026-12-06",
+  "displayDate": "December 6, 2026",
+  "author": "Sigma Capital",
+  "category": "Economic Indicators",
+  "tags": [
+    "economic indicators",
+    "financial news",
+    "market update"
+  ],
+  "metaDescription": "The latest US economic indicators as of December 6, 2026, show a quarterly, annualized real GDP growth of 3.4%, an inflation rate of 4.1% year-over-year, and an",
+  "excerpt": "The latest US economic indicators as of December 6, 2026, show a quarterly, annualized real GDP growth of 3.4%, an inflation rate of 4.1% year-over-year, and an unemployment rate of 4.1% (U-3). The 10-year Treasury yield stands at 5.10%, the Fed Funds Rate is 3.88%, and the federal deficit for the m",
+  "content": {
+    "introduction": "The latest US economic indicators as of December 6, 2026, show a quarterly, annualized real GDP growth of 3.4%, an inflation rate of 4.1% year-over-year, and an unemployment rate of 4.1% (U-3). The 10-year Treasury yield stands at 5.10%, the Fed Funds Rate is 3.88%, and the federal deficit for the most recent fiscal year ending September 30, 2026, is $1.99 trillion. These figures are sourced from the Federal Reserve Bank of St. Louis, Bureau of Labor Statistics, Bureau of Economic Analysis, and U.S. Treasury.",
+    "body": [
+      "| Tracked economic indicators and their FRED series (source: Federal Reserve Bank of St. Louis) |  |  |  |\n------|\n| Indicator | Latest | FRED series | Source agency |\n| Real GDP growth (QoQ, annualized) | 3.4% | A191RL1Q225SBEA | Bureau of Economic Analysis |\n| Inflation — CPI (year-over-year) | 4.1% | CPIAUCSL | Bureau of Labor Statistics |\n| Unemployment rate (U-3) | 4.1% | UNRATE | Bureau of Labor Statistics |\n| 10-year Treasury yield | 5.10% | DGS10 | U.S. Treasury / Federal Reserve | [...] - ### GDP & growth\n  \n  Quarterly real GDP growth from the Bureau of Economic Analysis — tracking expansions, contractions, and the pace of the recovery.\n- ### Inflation & prices\n  \n  Headline and core CPI tracked year-over-year against the Federal Reserve's 2% target, using Bureau of Labor Statistics price data.\n- ### Labor market\n  \n  The U-3 unemployment rate over 20 years, with recession bands and a full-employment reference — from the BLS household survey.\n- ### Interest rates [...] - Real GDP growth\n  \n  3.4%\n  \n  Quarterly, annualized · 2026-07-01\n- Inflation (CPI)\n  \n  4.1%\n  \n  Year-over-year · 2026-10-01\n- Unemployment\n  \n  4.1%\n  \n  U-3 rate · 2026-10-01\n- 10-Yr Treasury\n  \n  5.10%\n  \n  Constant maturity · 2026-11-12\n- Fed Funds Rate\n  \n  3.88%\n  \n  Effective · 2026-10-01\n- Federal Deficit\n  \n  $1.99T\n  \n  Most recent fiscal year · FY ending 2026-09-30\n\n### How to read these numbers",
+      "- Real GDP growth: 3.4% (Quarterly, annualized · 2026-07-01)\n- Inflation (CPI): 4.1% (Year-over-year · 2026-10-01)\n- Unemployment: 4.1% (U-3 rate · 2026-10-01)\n- 10-Yr Treasury: 5.10% (Constant maturity · 2026-11-12)\n- Fed Funds Rate: 3.88% (Effective · 2026-10-01)\n- Federal Deficit: $1.99T (Most recent fiscal year · FY ending 2026-09-30)\n\nCache last updated 2026-11-15 · Source: FRED, Federal Reserve Bank of St. Louis\n\n## FRED series we track [...] | U.S. federal economic series tracked by the Gov Transparency Project, with the most recent cached value. |  |  |  |\n------|\n| FRED series ID | Description | Latest value | As of |\n| `GFDEGDQ188S` | Federal debt as a percent of GDP (quarterly) | — | — |\n| `FYFSD` | Federal surplus or deficit, fiscal year (millions $) | — | — |\n| `FYFSGDA188S` | Federal surplus/deficit as a percent of GDP | — | — |\n| `FYOIGDA188S` | Federal interest outlays as a percent of GDP | — | — | [...] - FRED — Federal Reserve Bank of St. Louis economic database (the primary source for every series above).\n- U.S. Treasury Fiscal Data — the national debt and fiscal-year deficit figures.\n- Bureau of Labor Statistics — the underlying CPI and labor-market data carried in FRED.\n- Bureau of Economic Analysis — GDP and PCE source data.\n\n## Refresh cadence",
+      "The major data collecting agency of the Federal Government. Using the Census Bureau alphabetical listing will often lead you to relevant data. Data.gov This link opens in a new window Data.gov is primarily a federal open government data site. However, state, local, and tribal governments can also syndicate metadata describing their open data resources on Data.gov for greater discoverability. Data.gov does not host data directly, but rather aggregates metadata about open data resources in one [...] required to be made available in open, machine-readable formats, while continuing to ensure privacy and security. State and Local Government on the Net This link opens in a new window U.S. Department of Commerce This link opens in a new window The United States Department of Commerce (DOC) gathers economic and demographic data for business and government decision-making, issues patents and trademarks, and helps to set industrial standards. U.S. Macroeconomic and Regional Data This link opens in"
+    ],
+    "keyTakeaways": [
+      "The latest US economic indicators as of December 6, 2026, show a quarterly, annualized real GDP growth of 3.4%, an infla",
+      "| Tracked economic indicators and their FRED series (source: Federal Reserve Bank of St. Louis) |  |  |  |\n------|\n| Ind",
+      "- Real GDP growth: 3.4% (Quarterly, annualized · 2026-07-01)\n- Inflation (CPI): 4"
+    ],
+    "source": "govtransparencyproject.org",
+    "sourceUrl": "https://govtransparencyproject.org/economic-data"
+  },
+  "readingTime": 4,
+  "updatedAt": "2026-12-06T06:36:21.027Z",
+  "images": {
+    "thumbnail": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "US Economic Indicators & FRED Data | Gov Transparency"
+    },
+    "hero": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "US Economic Indicators & FRED Data | Gov Transparency"
+    },
+    "mid": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "US Economic Indicators & FRED Data | Gov Transparency"
+    }
+  },
+  "image": {
+    "src": "/images/article_thumb_4.jpg",
+    "alt": "US Economic Indicators & FRED Data | Gov Transparency"
+  }
+}

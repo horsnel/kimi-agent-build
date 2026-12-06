@@ -3,8 +3,8 @@
   "type": "news",
   "title": "Economic Data for USD, EUR, JPY and CAD: Official Releases",
   "slug": "economic-data-for-usd-eur-jpy-and-cad-official-releases",
-  "date": "2026-12-03",
-  "displayDate": "December 3, 2026",
+  "date": "2026-12-06",
+  "displayDate": "December 6, 2026",
   "author": "Sigma Capital",
   "category": "Economic Indicators",
   "tags": [
@@ -12,28 +12,28 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "For USD, the latest values include a US CPI of 3.7% y/y for Sep 2026, US Nonfarm Payrolls of +165K for Oct 2026, US GDP at 3.4% q/q for Q3 2026, and US PCE Pric",
-  "excerpt": "For USD, the latest values include a US CPI of 3.7% y/y for Sep 2026, US Nonfarm Payrolls of +165K for Oct 2026, US GDP at 3.4% q/q for Q3 2026, and US PCE Price Index at 3.8% y/y for Oct 2026. For EUR, the latest values are Euro Area Inflation at 4.0% y/y for Oct 2026, Euro Area GDP at 0.4% q/q for",
+  "metaDescription": "For today's economic data releases, the sources indicate that the Euro Area Inflation (HICP) is at 4.0% year-over-year as of October 2026, and the Euro Area GDP",
+  "excerpt": "For today's economic data releases, the sources indicate that the Euro Area Inflation (HICP) is at 4.0% year-over-year as of October 2026, and the Euro Area GDP grew by 0.4% quarter-over-quarter in Q3 2026. The US CPI (Consumer Price Index) stands at 3.7% year-over-year for September 2026, and the U",
   "content": {
-    "introduction": "For USD, the latest values include a US CPI of 3.7% y/y for Sep 2026, US Nonfarm Payrolls of +165K for Oct 2026, US GDP at 3.4% q/q for Q3 2026, and US PCE Price Index at 3.8% y/y for Oct 2026. For EUR, the latest values are Euro Area Inflation at 4.0% y/y for Oct 2026, Euro Area GDP at 0.4% q/q for Q3 2026, and Euro Area Unemployment Rate at 6.5% for Sep 2026. For JPY, Japan CPI is 2.3% y/y for Oct 2026, and Japan GDP is 0.0% q/q for Q3 2026. For CAD, the sources do not provide specific economic data.",
+    "introduction": "For today's economic data releases, the sources indicate that the Euro Area Inflation (HICP) is at 4.0% year-over-year as of October 2026, and the Euro Area GDP grew by 0.4% quarter-over-quarter in Q3 2026. The US CPI (Consumer Price Index) stands at 3.7% year-over-year for September 2026, and the US Nonfarm Payrolls increased by +165K in October 2026. The Japan CPI (Consumer Price Index) is at 2.3% year-over-year for October 2026, and Japan GDP remained flat quarter-over-quarter in Q3 2026. The sources do not provide specific data for the Canadian dollar (CAD) indicators for today.",
     "body": [
       "## USD\n\n| USD indicators: latest value, reference period and publication date |  |  |  |\n------|\n| Indicator | Latest | Reference period | Published |\n| US CPI (Consumer Price Index) | 3.7% · CPI, y/y | Sep 2026 |  |\n| US Nonfarm Payrolls | +165K · Nonfarm payrolls, monthly change | Oct 2026 |  |\n| US GDP (Real Gross Domestic Product) | 3.4% · Real GDP, q/q annualized | Q3 2026 |  |\n| US PCE Price Index (Personal Consumption Expenditures) | 3.8% · PCE price index, y/y | Oct 2026 |  |\n\n## EUR [...] ## EUR\n\n| EUR indicators: latest value, reference period and publication date |  |  |  |\n------|\n| Indicator | Latest | Reference period | Published |\n| Euro Area Inflation (HICP) | 4.0% · HICP, y/y | Oct 2026 |  |\n| Euro Area GDP (Real Gross Domestic Product) | 0.4% · Real GDP, q/q | Q3 2026 |  |\n| Euro Area Unemployment Rate (Eurostat Release) | 6.5% · Unemployment rate | Sep 2026 |  |\n\n## JPY [...] ## JPY\n\n| JPY indicators: latest value, reference period and publication date |  |  |  |\n------|\n| Indicator | Latest | Reference period | Published |\n| Japan CPI (Consumer Price Index) | 2.3% · CPI, y/y | Oct 2026 |  |\n| Japan GDP (Real Gross Domestic Product) | 0.0% · Real GDP, q/q | Q3 2026 |  |\n\n## CAD",
-      "| Economic Indicator | Primary Currency | Reporting Agency | Release Frequency | Release Time (GMT) | 30-Min Volatility | Key Currency Pairs Impacted |\n---------\n| US Non-Farm Payrolls (NFP) | USD | Bureau of Labor Statistics | Monthly (1st Friday) | 12:30 / 13:30 | 50 to 90 pips | EUR/USD, USD/JPY, GBP/USD, Gold |\n| US Consumer Price Index (CPI) | USD | Bureau of Labor Statistics | Monthly (Mid-Month) | 12:30 / 13:30 | 45 to 85 pips | EUR/USD, USD/JPY, All Major USD Pairs | [...] | Bank of England Rate Decision | GBP | Bank of England | 8x per year | 11:00 / 12:00 | 45 to 85 pips | GBP/USD, EUR/GBP, GBP/JPY |\n| US Retail Sales (Control Group) | USD | US Census Bureau | Monthly (Mid-Month) | 12:30 / 13:30 | 30 to 55 pips | EUR/USD, USD/JPY |\n| Canada Employment & CPI | CAD | Statistics Canada | Monthly (Early Month) | 12:30 / 13:30 | 40 to 75 pips | USD/CAD, CAD/JPY, EUR/CAD |",
-      "| Code | Currency | Area | Central bank | CPI publisher |\n------\n| USD | US Dollar | United States | Federal Reserve | BLS |\n| EUR | Euro | Eurozone | European Central Bank | ECB / Eurostat |\n| GBP | British Pound | United Kingdom | Bank of England | ONS |\n| JPY | Japanese Yen | Japan | Bank of Japan | Statistics Bureau |\n| AUD | Australian Dollar | Australia | Reserve Bank of Australia | ABS |\n| CAD | Canadian Dollar | Canada | Bank of Canada | Statistics Canada | [...] Inflation covers 36 of the 62 production currencies (USD, EUR, GBP, JPY, AUD, CAD, CHF, NZD, ALL, ARS, BDT, BRL, CLP, CNH, CNY, COP, CZK, DKK, HUF, ILS, INR, KRW, MXN, NOK, PHP, PKR, PLN, SAR, SEK, THB, TRY, UAH, UYU, VND, ZAR, ZMW), with history from 1914-01-31. CPI, core inflation, trimmed means, PPI, PCE, and inflation-expectation releases where published. [...] Central bank policy covers 39 of the 62 production currencies (USD, EUR, GBP, JPY, AUD, CAD, CHF, NZD, ALL, BDT, BRL, CNH, CNY, COP, CZK, DKK, HUF, IDR, ILS, INR, KRW, KZT, MXN, NGN, NOK, PHP, PKR, PLN, SAR, SEK, THB, TRY, TWD, TZS, UAH, UYU, VND, ZAR, ZMW), with history from 1975-01-02. Policy rates, risk-free rates, deposit rates, liquidity settings, and official balance-sheet releases."
+      "High-impact releases, central-bank rate decisions and speeches by the Fed, ECB, BoJ and BoC heads, for USD, EUR, JPY and CAD. Times are yours (New York time until your browser takes over); days follow the New York date.\n\nFull calendar with a free account →\n\nMon 30BUSY\n\n08:00 · EURGermany CPI flash\n\n08:30 · CADCanada GDP by industry (Sep)-0.3% m/m · prev 0.0% m/m\n\n08:30 · CADCanada GDP (Q3)0.5% q/q\n\n+3 more\n\nTue 1\n\n05:00 · EUREuro-area HICP flash (Nov)3.7% y/y · prev 4.0% y/y\n\nWed 2 [...] Next high-impact release--:--:--Euro-area GDP · Q3 2026 data · due Dec 7 · EUR\n\nUnusual moves · 24h2across Gold and USD\n\nOfficial releases today108 high impact · 9 out so far\n\nCentral-bank speeches today1ECB, key points ready\n\n## Notable moves in the last 24 hours [...] JPYJapanese yen · BoJ  \n\\\n30-day #2  \n\\\nInflationFirming  \n\\\nJobsMixed  \n\\\nGrowthSlowed  \n\\\nPolicyRate held  \n\\\nNext: Japan GDP (second estimate) · Mon 7 Dec  \n\\\nJPY data page →\n\nCADCanadian dollar · BoC  \n\\\n30-day #3  \n\\\nInflationMixed  \n\\\nJobsStrengthening  \n\\\nGrowthSlowed  \n\\\nPolicyRate raised  \n\\\nNext: Bank of Canada Policy Rate Decision · Wed 9 Dec  \n\\\nCAD data page →\n\n## The week ahead: high-impact releases",
+      "| Economic Indicator | Primary Currency | Reporting Agency | Release Frequency | Release Time (GMT) | 30-Min Volatility | Key Currency Pairs Impacted |\n---------\n| US Non-Farm Payrolls (NFP) | USD | Bureau of Labor Statistics | Monthly (1st Friday) | 12:30 / 13:30 | 50 to 90 pips | EUR/USD, USD/JPY, GBP/USD, Gold |\n| US Consumer Price Index (CPI) | USD | Bureau of Labor Statistics | Monthly (Mid-Month) | 12:30 / 13:30 | 45 to 85 pips | EUR/USD, USD/JPY, All Major USD Pairs | [...] | Bank of England Rate Decision | GBP | Bank of England | 8x per year | 11:00 / 12:00 | 45 to 85 pips | GBP/USD, EUR/GBP, GBP/JPY |\n| US Retail Sales (Control Group) | USD | US Census Bureau | Monthly (Mid-Month) | 12:30 / 13:30 | 30 to 55 pips | EUR/USD, USD/JPY |\n| Canada Employment & CPI | CAD | Statistics Canada | Monthly (Early Month) | 12:30 / 13:30 | 40 to 75 pips | USD/CAD, CAD/JPY, EUR/CAD |"
     ],
     "keyTakeaways": [
-      "For USD, the latest values include a US CPI of 3.7% y/y for Sep 2026, US Nonfarm Payrolls of +165K for Oct 2026, US GDP ",
+      "For today's economic data releases, the sources indicate that the Euro Area Inflation (HICP) is at 4.0% year-over-year a",
       "## USD\n\n| USD indicators: latest value, reference period and publication date |  |  |  |\n------|\n| Indicator | Latest | ",
-      "| Economic Indicator | Primary Currency | Reporting Agency | Release Frequency | Release Time (GMT) | 30-Min Volatility "
+      "High-impact releases, central-bank rate decisions and speeches by the Fed, ECB, BoJ and BoC heads, for USD, EUR, JPY and"
     ],
     "source": "ctrlpip.com",
     "sourceUrl": "https://ctrlpip.com/en/data"
   },
   "readingTime": 4,
-  "updatedAt": "2026-12-03T14:43:53.317Z",
+  "updatedAt": "2026-12-06T06:36:21.027Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_6.jpg",
+      "src": "/images/article_thumb_1.jpg",
       "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
     },
     "hero": {
@@ -41,12 +41,12 @@
       "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
     },
     "mid": {
-      "src": "/images/article_thumb_2.jpg",
+      "src": "/images/article_thumb_3.jpg",
       "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
     }
   },
   "image": {
-    "src": "/images/article_thumb_6.jpg",
+    "src": "/images/article_thumb_3.jpg",
     "alt": "Economic Data for USD, EUR, JPY and CAD: Official Releases"
   }
 }
