@@ -3,8 +3,8 @@
   "type": "news",
   "title": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts",
   "slug": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
-  "date": "2026-12-03",
-  "displayDate": "December 3, 2026",
+  "date": "2026-12-06",
+  "displayDate": "December 6, 2026",
   "author": "Sigma Capital",
   "category": "Economic Data",
   "tags": [
@@ -12,32 +12,32 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "OpenEcon provides data on U.S. inflation, jobs, rates, and housing, sourced from FRED® run by the Federal Reserve Bank of St. Louis, including indicators like t",
-  "excerpt": "OpenEcon provides data on U.S. inflation, jobs, rates, and housing, sourced from FRED® run by the Federal Reserve Bank of St. Louis, including indicators like the 12-month change in CPI inflation at 3.4% in Aug 2026, an unemployment rate of 4.2% in Sep 2026, nonfarm payrolls of 159,044K, a Fed funds",
+  "metaDescription": "According to OpenEcon, the U.S. inflation rate (CPI) in September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds r",
+  "excerpt": "According to OpenEcon, the U.S. inflation rate (CPI) in September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds rate was 3.75%, the 10-year Treasury yield was 5.00%, and real GDP growth was 2.2%. The sources also mention that OpenEcon retrieves its data",
   "content": {
-    "introduction": "OpenEcon provides data on U.S. inflation, jobs, rates, and housing, sourced from FRED® run by the Federal Reserve Bank of St. Louis, including indicators like the 12-month change in CPI inflation at 3.4% in Aug 2026, an unemployment rate of 4.2% in Sep 2026, nonfarm payrolls of 159,044K, a Fed funds rate of 3.75% in Sep 2026, a 10-year Treasury yield of 5.00% in Oct 2026, and real GDP growth at 2.2%. The Federal Reserve influences long-term rates through the Federal Funds rate, which markets adjust based on future expectations.",
+    "introduction": "According to OpenEcon, the U.S. inflation rate (CPI) in September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds rate was 3.75%, the 10-year Treasury yield was 5.00%, and real GDP growth was 2.2%. The sources also mention that OpenEcon retrieves its data from FRED®, the economic database run by the Federal Reserve Bank of St. Louis, and credits the original agencies such as the U.S. Bureau of Labor Statistics. The Yahoo Finance article highlights the significant increase in mortgage rates, noting that the average 30-year fixed mortgage rate reached 7.14% in December 2026, the highest since 2002.",
     "body": [
       "10 indicators, including Average hourly earnings, Average hourly earnings: production and nonsupervisory, Average weekly earnings.\n\nSee wages & productivity data →### Interest rates\n\n17 indicators, including Fed funds rate, Fed target rate (upper), Prime rate.\n\nSee interest rates data →### Housing\n\n18 indicators, including Housing starts, Building permits, New home sales.\n\nSee housing data →### GDP & growth\n\n15 indicators, including Real GDP growth, GDP (nominal), Real GDP. [...] Where does OpenEcon get its data?\n:   Every chart uses data retrieved from FRED®, the economic database run by the Federal Reserve Bank of St. Louis. Each series is credited to the agency that originally publishes it, such as the U.S. Bureau of Labor Statistics for the CPI and the unemployment rate. We only use series that FRED marks as public domain. [...] ## Key indicators\n\nCPI inflation\n\n12-month change\n\n336.298 Sep 2026 · was 3.4% in Aug 2026\n\nView chart →Unemployment rate\n\n4.2%\n\nPercent\n\n+0.1 pt Sep 2026 vs. Aug 2026\n\nView chart →Nonfarm payrolls\n\n159,044K\n\nThousands of persons\n\n+29K Sep 2026 vs. Aug 2026\n\nView chart →Fed funds rate\n\n3.75%\n\nPercent\n\n+0.12 pt Sep 2026 vs. Aug 2026\n\nView chart →10-year Treasury yield\n\n5.00%\n\nPercent\n\n+0.04 pt Oct 23, 2026 vs. Oct 22, 2026\n\nView chart →Real GDP growth\n\n2.2%\n\nPercent change at annual rate",
-      "### \"US inflation rate history\" Historical US inflation measured by CPI FRED### \"Compare inflation US UK Japan Germany\" Multi-country inflation comparison IMF### \"Canada CPI inflation monthly\" Canadian Consumer Price Index data Statistics Canada### \"Eurozone inflation rate\" Inflation across the Euro area Eurostat\n\n## Employment & Labor Market\n\nUnemployment rates, labor force participation, and employment statistics. [...] ### \"US housing starts monthly\" New residential construction data FRED### \"Canada house price index\" Canadian residential property prices Statistics Canada### \"US median home price history\" Historical US home prices FRED### \"Mortgage rates 30 year fixed\" US mortgage rate trends FRED\n\n## Ready to explore economic data?\n\nQuery data from FRED, World Bank, IMF, UN Comtrade, and 6 more sources using natural language.\n\nStart Querying Free\n\n© 2026 OpenEcon.ai. Query economic data with AI. [...] ### \"US GDP growth rate last 10 years\" Track US economic growth over the past decade FRED### \"China GDP growth vs India GDP growth\" Compare economic growth between major emerging economies World Bank### \"G7 countries GDP comparison\" Compare GDP across the seven largest advanced economies IMF### \"EU GDP per capita by country\" GDP per capita across European Union member states Eurostat\n\n## Inflation & Consumer Prices\n\nConsumer Price Index (CPI), inflation rates, and price level data.",
-      "While the Federal Reserve doesn't directly set long-term rates, like mortgage rates, it does set the short-term Federal Funds rate. If financial markets believe the federal funds rate will remain elevated in the future, they'll apply upward pressure to long-term rates. That's exactly what financial markets did this year as the Fed flipped into inflation-fighting mode."
+      "GDP per capita across European Union member states\n\n## Inflation & Consumer Prices\n\nConsumer Price Index (CPI), inflation rates, and price level data.\n\n## Employment & Labor Market\n\nUnemployment rates, labor force participation, and employment statistics.\n\nFRED\n\n### \"US unemployment rate last 20 years\"\n\nLong-term US unemployment trends\n\nOECD\n\n### \"OECD unemployment rates by country\"\n\nCompare jobless rates across developed nations\n\nStatistics Canada\n\n### \"Canada employment rate\" [...] ExchangeRate-API\n\n### \"British Pound vs Euro\"\n\nGBP/EUR exchange rate comparison\n\nExchangeRate-API\n\n### \"Emerging market currency rates\"\n\nExchange rates for developing economies\n\n## Cryptocurrency\n\nBitcoin, Ethereum, and other cryptocurrency prices and market data.\n\n## Housing & Real Estate\n\nHousing prices, starts, and real estate market indicators. [...] UN Comtrade\n\n### \"Top 10 US trading partners\"\n\nCountries with highest trade volume with US\n\n## Interest Rates & Monetary Policy\n\nCentral bank rates, treasury yields, and monetary policy indicators.\n\n## Currency & Exchange Rates\n\nForeign exchange rates and currency data.\n\nExchangeRate-API\n\n### \"EUR to USD exchange rate last year\"\n\nEuro to US Dollar historical rates\n\nExchangeRate-API\n\n### \"Japanese Yen exchange rate history\"\n\nJPY exchange rate trends\n\nExchangeRate-API",
+      "While the Federal Reserve doesn't directly set long-term rates, like mortgage rates, it does set the short-term Federal Funds rate. If financial markets believe the federal funds rate will remain elevated in the future, they'll apply upward pressure to long-term rates. That's exactly what financial markets did this year as the Fed flipped into inflation-fighting mode. [...] Of course, affordability has continued to worsen since this spring. As of Tuesday, the average 30-year fixed mortgage rate sits at 7.14%. That marks both the highest mortgage rate since 2002 and the biggest 12-month jump (see chart below) since 1981. In January, a borrower who took out a $500,000 mortgage at a 3.2% rate would be on the hook for a $2,162 monthly principal and interest payment over the course of the 30-year loan. Now, at a 7.14% rate, that monthly payment would be $3,374. [...] To understand just how pressurized housing affordability has become, let's take a look at the data.\n\nView this interactive chart on Fortune.com\n\nBack in March, when Fortune reported that \"an economic shock just hit the housing market,\" the spike in mortgage rates from 3.2% to 4.2% in the span of just three months were predicted to push the U.S. housing market into slowdown mode. That is just what happened."
     ],
     "keyTakeaways": [
-      "OpenEcon provides data on U.S",
+      "According to OpenEcon, the U.S",
       "10 indicators, including Average hourly earnings, Average hourly earnings: production and nonsupervisory, Average weekly",
-      "### \"US inflation rate history\" Historical US inflation measured by CPI FRED### \"Compare inflation US UK Japan Germany\" "
+      "GDP per capita across European Union member states\n\n## Inflation & Consumer Prices\n\nConsumer Price Index (CPI), inflatio"
     ],
     "source": "econ.openblog.com",
     "sourceUrl": "https://econ.openblog.com"
   },
-  "readingTime": 3,
-  "updatedAt": "2026-12-03T14:43:53.317Z",
+  "readingTime": 4,
+  "updatedAt": "2026-12-06T15:05:39.615Z",
   "images": {
     "thumbnail": {
       "src": "/images/article_thumb_2.jpg",
       "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
     },
     "hero": {
-      "src": "/images/article_thumb_2.jpg",
+      "src": "/images/article_thumb_1.jpg",
       "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
     },
     "mid": {
@@ -46,7 +46,7 @@
     }
   },
   "image": {
-    "src": "/images/article_thumb_2.jpg",
+    "src": "/images/article_thumb_1.jpg",
     "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
   }
 }

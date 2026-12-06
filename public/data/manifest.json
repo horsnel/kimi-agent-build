@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-06T06:36:49.506Z",
+  "lastUpdated": "2026-12-06T15:06:02.267Z",
   "scrapers": {
     "indices": {
       "status": "success",
-      "timestamp": "2026-12-06T06:36:49.506Z",
+      "timestamp": "2026-12-06T15:06:02.267Z",
       "duration": "5s"
     },
     "news": {
       "status": "success",
-      "timestamp": "2026-12-06T06:36:49.506Z",
+      "timestamp": "2026-12-06T15:06:02.267Z",
       "duration": "30s"
     },
     "crypto": {
       "status": "success",
-      "timestamp": "2026-12-06T06:36:49.506Z",
+      "timestamp": "2026-12-06T15:06:02.267Z",
       "duration": "15s"
     }
   },
