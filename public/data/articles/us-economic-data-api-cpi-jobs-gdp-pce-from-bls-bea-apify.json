@@ -1,0 +1,52 @@
+{
+  "id": "us-economic-data-api-cpi-jobs-gdp-pce-from-bls-bea-apify",
+  "type": "news",
+  "title": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify",
+  "slug": "us-economic-data-api-cpi-jobs-gdp-pce-from-bls-bea-apify",
+  "date": "2026-12-07",
+  "displayDate": "December 7, 2026",
+  "author": "Sigma Capital",
+  "category": "Economic Indicators",
+  "tags": [
+    "economic indicators",
+    "financial news",
+    "market update"
+  ],
+  "metaDescription": "The sources indicate that the Bureau of Labor Statistics (BLS) releases Consumer Price Index (CPI) data, including CPI-U all items, CPI-U less food and energy, ",
+  "excerpt": "The sources indicate that the Bureau of Labor Statistics (BLS) releases Consumer Price Index (CPI) data, including CPI-U all items, CPI-U less food and energy, and CPI-U food and energy, with the CPI-U less food and energy, SA, recorded at 338.896 in September 2026. The Bureau of Economic Analysis (",
+  "content": {
+    "introduction": "The sources indicate that the Bureau of Labor Statistics (BLS) releases Consumer Price Index (CPI) data, including CPI-U all items, CPI-U less food and energy, and CPI-U food and energy, with the CPI-U less food and energy, SA, recorded at 338.896 in September 2026. The Bureau of Economic Analysis (BEA) releases data on Gross Domestic Product (GDP) and Personal Consumption Expenditures (PCE) price index. The sources do not provide specific figures for GDP or PCE for December 7, 2026, but they do mention the release schedules and sources for these economic indicators.",
+    "body": [
+      "| Agency (`agency`) | Releases | Official source used |\n---\n| BLS | CPI, PPI, jobs report, JOLTS, ECI, import prices, productivity, plus every other BLS release | bls.gov monthly release schedules (iCalendar feed as fallback) |\n| BEA | GDP (advance/second/third), PCE / personal income & outlays, trade balance | bea.gov release calendar feed |\n| Census | Retail sales, durable goods, housing starts, new home sales, construction spending | census.gov economic indicator calendar | [...] official source has them: BLS releases (CPI, jobs report, PPI, JOLTS...), weekly jobless claims, FOMC decisions and Treasury auction results need no key. GDP, PCE, retail sales and the other BEA and Census figures need your own free FRED key (see Actual values). [...] | `maxRecords` | integer | all | Stop after this many rows (earliest first) |\n| `fredApiKey` | secret string | none | Your free FRED key. Adds actuals for GDP, PCE, retail sales, housing, durable goods, trade and industrial production, and fills jobless-claims weeks DOL's database has not caught up on. Not needed for the FOMC target range |\n| `blsApiKey` | secret string | none | Your free BLS key. Raises the BLS data limit from 25 to 500 requests a day |",
+      "| key | indicator | source series | release |\n------|\n| `cpi` | CPI-U all items, SA | BLS `CUSR0000SA0` | CPI |\n| `cpi_core` | CPI-U less food and energy, SA | BLS `CUSR0000SA0L1E` | CPI |\n| `cpi_nsa` | CPI-U all items, NSA | BLS `CUUR0000SA0` | CPI |\n| `cpi_core_nsa` | CPI-U less food and energy, NSA | BLS `CUUR0000SA0L1E` | CPI |\n| `cpi_food` | CPI-U food, SA | BLS `CUSR0000SAF1` | CPI |\n| `cpi_energy` | CPI-U energy, SA | BLS `CUSR0000SA0E` | CPI | [...] | `jolts_hires` | JOLTS hires, total nonfarm, SA | BLS `JTS000000000000000HIL` | JOLTS |\n| `gdp_growth` | Real GDP, % change at annual rate, SA | BEA `A191RL` | GDP |\n| `gdp_real` | Real GDP, chained 2017 dollars, SAAR | BEA `A191RX` | GDP |\n| `pce_price` | PCE price index | BEA `DPCERG` | Personal Income and Outlays |\n| `pce_core_price` | Core PCE price index (ex food and energy) | BEA `DPCCRG` | Personal Income and Outlays | [...] ```\n{\"indicator\": \"cpi_core\", \"label\": \"CPI-U less food and energy, SA\", \"agency\": \"BLS\", \"seriesId\": \"CUSR0000SA0L1E\", \"release\": \"CPI\", \"frequency\": \"monthly\", \"period\": \"2026-09\", \"periodStart\": \"2026-09-01\", \"value\": 338.896, \"units\": \"index 1982-84=100\", \"change\": 1.131, \"pctChange\": 0.335, \"pctChangeYoY\": 3.1, \"releasedAt\": \"2026-10-14T12:30:00Z\", \"sourceUpdatedAt\": \"2026-10-14T12:30:00Z\", \"isLatest\": true}\n```",
+      "| Agency | Releases |\n---|\n| BLS (Bureau of Labor Statistics) | Employment Situation (NFP), CPI, PPI, JOLTS, Employment Cost Index, import/export prices, productivity |\n| BEA (Bureau of Economic Analysis) | GDP (advance, second, third estimates), Personal Income and Outlays (PCE inflation), international trade |\n| Census Bureau | Advance retail sales, housing starts and permits, new home sales, durable goods, construction spending | [...] - High: Employment Situation (NFP), CPI, GDP, Personal Income and Outlays (PCE), advance retail sales, FOMC decisions.\n- Medium: PPI, JOLTS, Employment Cost Index, import/export prices, productivity, international trade, housing starts, new home sales, durable goods, Treasury note and bond auctions.\n- Low: everything else, such as regional employment, wholesale inventories and Treasury bill auctions.\n\nFilter on `impactLevels` to keep only what you trade around."
+    ],
+    "keyTakeaways": [
+      "The sources indicate that the Bureau of Labor Statistics (BLS) releases Consumer Price Index (CPI) data, including CPI-U",
+      "| Agency (`agency`) | Releases | Official source used |\n---\n| BLS | CPI, PPI, jobs report, JOLTS, ECI, import prices, pr",
+      "| key | indicator | source series | release |\n------|\n| `cpi` | CPI-U all items, SA | BLS `CUSR0000SA0` | CPI |\n| `cpi_c"
+    ],
+    "source": "apify.com",
+    "sourceUrl": "https://apify.com/pushbuild/us-economic-releases"
+  },
+  "readingTime": 4,
+  "updatedAt": "2026-12-07T07:05:35.305Z",
+  "images": {
+    "thumbnail": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
+    },
+    "hero": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
+    },
+    "mid": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
+    }
+  },
+  "image": {
+    "src": "/images/article_thumb_1.jpg",
+    "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
+  }
+}
