@@ -1,5 +1,68 @@
 [
   {
+    "id": "asian-and-european-stock-markets-show-mixed-performance-today-akashvani-news",
+    "type": "news",
+    "title": "Asian and European Stock Markets Show Mixed Performance Today | Akashvani News",
+    "slug": "asian-and-european-stock-markets-show-mixed-performance-today-akashvani-news",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Key Asian stocks showed mixed performance today. Japan’s Nikkei-225 gained 1.23 percent, Singapore’s Straits Times index jumped 0.32 percent, South Korea’s Kosp",
+    "excerpt": "Key Asian stocks showed mixed performance today. Japan’s Nikkei-225 gained 1.23 percent, Singapore’s Straits Times index jumped 0.32 percent, South Korea’s Kospi rose 0.17 percent, and Hong Kong’s Hang Seng Index soared 0.09 percent. However, China’s Shanghai Composite index fell 0.26 percent. Major",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Asian and European Stock Markets Show Mixed Performance Today | Akashvani News"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "asian-markets-dip-european-indices-trade-higher-taiwan-s-taiex-bucks-the-trend-m",
+    "type": "news",
+    "title": "Asian Markets Dip, European Indices Trade Higher; Taiwan’s Taiex Bucks the Trend - market sustain",
+    "slug": "asian-markets-dip-european-indices-trade-higher-taiwan-s-taiex-bucks-the-trend-m",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Most Asian equity markets closed lower in the latest reported session, with China’s Shanghai Composite Index dropping 0.9%, while Taiwan’s Taiex index climbed 0",
+    "excerpt": "Most Asian equity markets closed lower in the latest reported session, with China’s Shanghai Composite Index dropping 0.9%, while Taiwan’s Taiex index climbed 0.6%, bucking the regional trend. In contrast, major European indices turned positive. However, there is conflicting information regarding So",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Asian Markets Dip, European Indices Trade Higher; Taiwan’s Taiex Bucks the Trend - market sustain"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "astronics-atro-earnings-record-sales-stock-down-11-after-hours-first-look-nov-10",
+    "type": "news",
+    "title": "Astronics (ATRO) Earnings: Record Sales, Stock Down 11% After Hours | First Look (Nov 10, 2026)",
+    "slug": "astronics-atro-earnings-record-sales-stock-down-11-after-hours-first-look-nov-10",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Astronics (ATRO) reported record Q3 revenue of $271.7 million, up 28.5% year-on-year, beating estimates; EPS of $1.08 topped consensus by 50%, but shares fell 1",
+    "excerpt": "Astronics (ATRO) reported record Q3 revenue of $271.7 million, up 28.5% year-on-year, beating estimates; EPS of $1.08 topped consensus by 50%, but shares fell 11.29% after hours. The company maintained 2026 revenue guidance at $1.02B-$1.04B but projected Q4 revenue of $255M-$275M, below Q3 record, c",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Astronics (ATRO) Earnings: Record Sales, Stock Down 11% After Hours | First Look (Nov 10, 2026)"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "best-asset-allocation-strategy-2026-build-a-balanced-portfolio-usa-guide-best-as",
     "type": "news",
     "title": "Best Asset Allocation Strategy 2026: Build a Balanced Portfolio (USA Guide)Best Asset Allocation Strategy 2026: Build a Balanced Portfolio - Finance Investment",
@@ -63,6 +126,27 @@
     "readingTime": 4
   },
   {
+    "id": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
+    "type": "news",
+    "title": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts",
+    "slug": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Consumer Price Index (CPI) report for October 2026 shows a 2.6% rise in consumer prices, snapping a cooling streak, according to Barron's. Shelter prices we",
+    "excerpt": "The Consumer Price Index (CPI) report for October 2026 shows a 2.6% rise in consumer prices, snapping a cooling streak, according to Barron's. Shelter prices were a significant driver, rising 0.4% month-over-month, while overall gains in services prices slowed to 0.3% from 0.4% in September. Goods p",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "crypto-market-today-bitcoin-holds-near-83-000-as-zcash-leads-the-gains-what-s-ne",
     "type": "news",
     "title": "Crypto Market Today: Bitcoin Holds Near $83,000 as Zcash Leads the Gains- What’s Next? | Analysis | CryptoRank.io",
@@ -80,6 +164,27 @@
     "image": {
       "src": "/images/article_thumb_4.jpg",
       "alt": "Crypto Market Today: Bitcoin Holds Near $83,000 as Zcash Leads the Gains- What’s Next? | Analysis | CryptoRank.io"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "crypto-news-today-bitcoin-price-today-bitcoin-dropped-below-77k-bitcoin-79k-pump",
+    "type": "news",
+    "title": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC",
+    "slug": "crypto-news-today-bitcoin-price-today-bitcoin-dropped-below-77k-bitcoin-79k-pump",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Bitcoin dropped below $77K after a pump to $79K, showing that traders are still selling into strength and $80K remains a major barrier. The market is stuck betw",
+    "excerpt": "Bitcoin dropped below $77K after a pump to $79K, showing that traders are still selling into strength and $80K remains a major barrier. The market is stuck between institutional accumulation and short-term pressure from weak altcoins and liquidations. The recent dip is also influenced by rising oil ",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC"
     },
     "readingTime": 4
   },
@@ -147,6 +252,27 @@
     "readingTime": 3
   },
   {
+    "id": "earnings-today-major-companies-report-q2-2026-results",
+    "type": "news",
+    "title": "Earnings today: Major companies report Q2 2026 results",
+    "slug": "earnings-today-major-companies-report-q2-2026-results",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Major U.S. corporations report Q2 2026 earnings today, with Enbridge, Chevron, Exxon Mobil, AbbVie, Cboe, Moderna, and AngloGold Ashanti scheduled to announce r",
+    "excerpt": "Major U.S. corporations report Q2 2026 earnings today, with Enbridge, Chevron, Exxon Mobil, AbbVie, Cboe, Moderna, and AngloGold Ashanti scheduled to announce results before and after the market open. This day marks the final push of the peak earnings reporting window, a period when thousands of com",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Earnings today: Major companies report Q2 2026 results"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "earnings-today-reporting-companies-earnings-compass",
     "type": "news",
     "title": "Earnings Today — Reporting Companies | Earnings Compass",
@@ -185,6 +311,27 @@
     "image": {
       "src": "/images/article_thumb_4.jpg",
       "alt": "Economic Data This Week: CPI, Unemployment Claims, and Industrial Production | Daniel Israel posted on the topic | LinkedIn"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "european-and-asian-stock-markets-rise-eurasia-business-news",
+    "type": "news",
+    "title": "European and Asian Stock Markets Rise – Eurasia Business News",
+    "slug": "european-and-asian-stock-markets-rise-eurasia-business-news",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "European and Asian stock markets rose on August 17, 2026, supported by weaker US retail-sales data that reduced expectations of a Federal Reserve rate increase.",
+    "excerpt": "European and Asian stock markets rose on August 17, 2026, supported by weaker US retail-sales data that reduced expectations of a Federal Reserve rate increase. Technology and resource shares led gains, while higher oil prices and geopolitical uncertainty kept trading cautious. On November 9, 2026, ",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "European and Asian Stock Markets Rise – Eurasia Business News"
     },
     "readingTime": 3
   },
@@ -315,6 +462,27 @@
     "readingTime": 3
   },
   {
+    "id": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
+    "type": "news",
+    "title": "How the FOMC Conducts Monetary Policy | St. Louis Fed",
+    "slug": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Open Market Committee (FOMC) conducts monetary policy by setting the target range for the federal funds rate, which is the interest rate banks charg",
+    "excerpt": "The Federal Open Market Committee (FOMC) conducts monetary policy by setting the target range for the federal funds rate, which is the interest rate banks charge each other. The FOMC usually meets eight times per year to review economic data, discuss policy, and vote on adjustments to the target ran",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "How the FOMC Conducts Monetary Policy | St. Louis Fed"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "international-stocks-archives-evaluator-funds",
     "type": "news",
     "title": "international stocks Archives - Evaluator Funds",
@@ -420,6 +588,27 @@
     "readingTime": 4
   },
   {
+    "id": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
+    "type": "news",
+    "title": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |",
+    "slug": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that the S&P 500 is currently experiencing a high-risk, choppy, event-driven market with a valuation premium, trading at 21.5 times forward",
+    "excerpt": "The sources indicate that the S&P 500 is currently experiencing a high-risk, choppy, event-driven market with a valuation premium, trading at 21.5 times forward earnings compared to a 5-year historical average of 20 times. Analysts forecast S&P 500 earnings growth of 15% in 2026, which is bullish, b",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "stock-market-heatmap-sector-performance-today",
     "type": "news",
     "title": "Stock Market Heatmap – Sector Performance Today",
@@ -439,6 +628,27 @@
       "alt": "Stock Market Heatmap – Sector Performance Today"
     },
     "readingTime": 4
+  },
+  {
+    "id": "stock-market-today-s-p-500-closes-lower-as-rebound-fades-by-investing-com",
+    "type": "news",
+    "title": "Stock Market Today: S&P 500 closes lower as rebound fades By Investing.com",
+    "slug": "stock-market-today-s-p-500-closes-lower-as-rebound-fades-by-investing-com",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 reversed early-day gains to close lower on Wednesday, as a slump in Super Micro Computer pressured chips stocks, weighing on the broader market. At ",
+    "excerpt": "The S&P 500 reversed early-day gains to close lower on Wednesday, as a slump in Super Micro Computer pressured chips stocks, weighing on the broader market. At 16:00 ET (20:00 GMT), the Dow Jones Industrial Average fell 234 points, or 0.60%, the S&P 500 fell 0.7%, and the NASDAQ Composite fell 1%. T",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Stock Market Today: S&P 500 closes lower as rebound fades By Investing.com"
+    },
+    "readingTime": 3
   },
   {
     "id": "technology-and-healthcare-lead-thursday-sector-performance-as-broader-market-sof",
@@ -462,6 +672,27 @@
     "readingTime": 4
   },
   {
+    "id": "the-best-asset-allocation-strategy-for-2026-what-to-own",
+    "type": "news",
+    "title": "The Best Asset Allocation Strategy for 2026: What to Own",
+    "slug": "the-best-asset-allocation-strategy-for-2026-what-to-own",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Investment Strategies",
+    "tags": [
+      "investment strategies",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "For 2026, the sources suggest a balanced portfolio with 50–60% stocks/ETFs, 15–20% gold, and 20–30% cash/bonds for medium risk investors seeking stable long-ter",
+    "excerpt": "For 2026, the sources suggest a balanced portfolio with 50–60% stocks/ETFs, 15–20% gold, and 20–30% cash/bonds for medium risk investors seeking stable long-term growth and wealth protection. For long-term investors, a higher equity allocation of 70% is recommended, with 15% debt, 10% gold, and 5% c",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "The Best Asset Allocation Strategy for 2026: What to Own"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "ultimate-guide-to-future-proofing-your-portfolio-in-2026-strategic-asset-allocat",
     "type": "news",
     "title": "Ultimate Guide to Future-Proofing Your Portfolio in 2026_ Strategic Asset Allocation, Risk Mitigation, and Megatrend Positioning - Indie Hackers",
@@ -483,6 +714,27 @@
     "readingTime": 3
   },
   {
+    "id": "understanding-the-fomc-report",
+    "type": "news",
+    "title": "Understanding the FOMC Report",
+    "slug": "understanding-the-fomc-report",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Open Market Committee (FOMC) meets eight times a year to discuss monetary policy changes, review economic and financial conditions, and assess price",
+    "excerpt": "The Federal Open Market Committee (FOMC) meets eight times a year to discuss monetary policy changes, review economic and financial conditions, and assess price stability and employment output. These meetings occur every six weeks, with four featuring a Summary of Economic Projections (SEP) followed",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Understanding the FOMC Report"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "upcoming-earnings-reports-major-companies-news-analysis-finovu",
     "type": "news",
     "title": "Upcoming Earnings Reports Major Companies – News & Analysis | Finovu",
@@ -502,6 +754,27 @@
       "alt": "Upcoming Earnings Reports Major Companies – News & Analysis | Finovu"
     },
     "readingTime": 4
+  },
+  {
+    "id": "us-consumer-prices-rise-0-65-in-september-core-inflation-accelerates-to-3-4-pres",
+    "type": "news",
+    "title": "US Consumer Prices Rise 0.65% in September, Core Inflation Accelerates to 3.4% | Preston Caldwell posted on the topic | LinkedIn",
+    "slug": "us-consumer-prices-rise-0-65-in-september-core-inflation-accelerates-to-3-4-pres",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to Preston Caldwell's LinkedIn posts, US consumer prices rose by 0.65% in September, accelerating the year-over-year growth rate to 3.7% from 3.4% pre",
+    "excerpt": "According to Preston Caldwell's LinkedIn posts, US consumer prices rose by 0.65% in September, accelerating the year-over-year growth rate to 3.7% from 3.4% previously. Core inflation, which excludes food and energy, saw a 0.33% month-over-month increase, resulting in a 3.4% annualized three-month g",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "US Consumer Prices Rise 0.65% in September, Core Inflation Accelerates to 3.4% | Preston Caldwell posted on the topic | LinkedIn"
+    },
+    "readingTime": 5
   },
   {
     "id": "us-economic-data-api-cpi-jobs-gdp-pce-from-bls-bea-apify",
@@ -567,6 +840,69 @@
     "readingTime": 4
   },
   {
+    "id": "us-fomc-meeting-begins",
+    "type": "news",
+    "title": "US: FOMC Meeting Begins",
+    "slug": "us-fomc-meeting-begins",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The two-day FOMC meeting begins today. The Fed is widely expected to keep interest rates unchanged and begin in-depth discussions about slowing the pace of its ",
+    "excerpt": "The two-day FOMC meeting begins today. The Fed is widely expected to keep interest rates unchanged and begin in-depth discussions about slowing the pace of its balance sheet runoff that’s currently running at $95 billion/month. While the Fed delivered a hawkish hold in January followed by consistent",
+    "image": {
+      "src": "/images/article_thumb_5.jpg",
+      "alt": "US: FOMC Meeting Begins"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
+    "type": "news",
+    "title": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study",
+    "slug": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "As of today, the latest data show a 3.4% annual headline inflation rate, while core inflation stands at 2.5%. The annual rate eased from 3.5% to 3.4% in the Jul",
+    "excerpt": "As of today, the latest data show a 3.4% annual headline inflation rate, while core inflation stands at 2.5%. The annual rate eased from 3.5% to 3.4% in the July report, continuing a gradual cooling from the 2022 peak. The next CPI report is scheduled for 11 September 2026. Core CPI, which strips ou",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "us-stock-market-analysis-today-december-23rd",
+    "type": "news",
+    "title": "US Stock Market Analysis Today: December 23rd",
+    "slug": "us-stock-market-analysis-today-december-23rd",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The US stock market is showing stability as futures remain flat while the S&P 500 trades close to record highs ahead of key data releases. Recent gains are supp",
+    "excerpt": "The US stock market is showing stability as futures remain flat while the S&P 500 trades close to record highs ahead of key data releases. Recent gains are supported by easing inflation data and expectations that future interest rate cuts remain on track. Dow, S&P 500, and Nasdaq futures are trading",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "US Stock Market Analysis Today: December 23rd"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "us-stock-market-today-wall-street-outlook-for-june-26-vittarthi",
     "type": "news",
     "title": "US Stock Market Today: Wall Street Outlook for June 26 | Vittarthi",
@@ -626,6 +962,27 @@
     "image": {
       "src": "/images/article_thumb_4.jpg",
       "alt": "Wall Street Rises - Strong Earnings - Optimism on Fed Policy"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "what-the-stock-market-performance-look-like-today-the-place-gwinnett-residents-t",
+    "type": "news",
+    "title": "What The Stock Market Performance Look Like Today - The place Gwinnett residents trust to explain what’s happening—and what to do next.",
+    "slug": "what-the-stock-market-performance-look-like-today-the-place-gwinnett-residents-t",
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "category": "Sector Performance",
+    "tags": [
+      "sector performance",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The stock market today shows resilience with the Nasdaq Composite and Dow Jones Industrial Average gaining, driven by tech-sector stability and strong consumer ",
+    "excerpt": "The stock market today shows resilience with the Nasdaq Composite and Dow Jones Industrial Average gaining, driven by tech-sector stability and strong consumer spending reports. For Gwinnett investors, the macro-environment is supportive of growth, highlighted by the performance of local companies l",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "What The Stock Market Performance Look Like Today - The place Gwinnett residents trust to explain what’s happening—and what to do next."
     },
     "readingTime": 4
   },
@@ -693,27 +1050,6 @@
     "readingTime": 4
   },
   {
-    "id": "asian-and-european-stock-markets-show-mixed-performance-today-akashvani-news",
-    "type": "news",
-    "title": "Asian and European Stock Markets Show Mixed Performance Today | Akashvani News",
-    "slug": "asian-and-european-stock-markets-show-mixed-performance-today-akashvani-news",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Key Asian stocks showed mixed performance today. Japan’s Nikkei-225 gained 1.23 percent, Singapore’s Straits Times index jumped 0.32 percent, South Korea’s Kosp",
-    "excerpt": "Key Asian stocks showed mixed performance today. Japan’s Nikkei-225 gained 1.23 percent, Singapore’s Straits Times index jumped 0.32 percent, South Korea’s Kospi rose 0.17 percent, and Hong Kong’s Hang Seng Index soared 0.09 percent. However, China’s Shanghai Composite index fell 0.26 percent. Major",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "Asian and European Stock Markets Show Mixed Performance Today | Akashvani News"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "asian-markets-end-with-mixed-trends-european-markets-trading-up-akashvani-news",
     "type": "news",
     "title": "Asian markets end with mixed trends, European markets trading up | Akashvani News",
@@ -777,27 +1113,6 @@
     "readingTime": 5
   },
   {
-    "id": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
-    "type": "news",
-    "title": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts",
-    "slug": "cpi-inflation-report-today-consumer-prices-rise-by-2-6-snapping-cooling-streak-w",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to the sources, today's CPI inflation report shows consumer prices rising by 2.6%, snapping a cooling streak. Shelter prices were a significant factor",
-    "excerpt": "According to the sources, today's CPI inflation report shows consumer prices rising by 2.6%, snapping a cooling streak. Shelter prices were a significant factor, with a 0.4% month-over-month gain. The overall gains in services prices slowed to 0.3% from 0.4% in September, while goods prices remained",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "CPI Inflation Report Today: Consumer Prices Rise by 2.6%, Snapping Cooling Streak; What It Means for Fed Rate Cuts"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "crypto-market-news-today-bitcoin-ethereum-price-update-paidrebate",
     "type": "news",
     "title": "Crypto Market News Today: Bitcoin & Ethereum Price Update | PaidRebate",
@@ -836,27 +1151,6 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "Crypto News Today: Bitcoin and Ethereum Bounce Back"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "crypto-news-today-bitcoin-price-today-bitcoin-dropped-below-77k-bitcoin-79k-pump",
-    "type": "news",
-    "title": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC",
-    "slug": "crypto-news-today-bitcoin-price-today-bitcoin-dropped-below-77k-bitcoin-79k-pump",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Crypto",
-    "tags": [
-      "crypto",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Bitcoin dropped below $77K after a pump to $79K, indicating traders are selling into strength and $80K remains a significant barrier. The market is caught betwe",
-    "excerpt": "Bitcoin dropped below $77K after a pump to $79K, indicating traders are selling into strength and $80K remains a significant barrier. The market is caught between institutional accumulation and short-term pressure from weak altcoins and liquidations. Bitcoin's price analysis highlights the $76K to $",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "crypto news today, bitcoin price today, bitcoin dropped below 77k, bitcoin 79k pump, btc price analysis, crypto market crash, bitcoin liquidation, $BTC"
     },
     "readingTime": 3
   },
@@ -924,27 +1218,6 @@
     "readingTime": 3
   },
   {
-    "id": "earnings-today-major-companies-report-q2-2026-results",
-    "type": "news",
-    "title": "Earnings today: Major companies report Q2 2026 results",
-    "slug": "earnings-today-major-companies-report-q2-2026-results",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Company News",
-    "tags": [
-      "company news",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Major U.S. corporations report Q2 2026 earnings today, with Enbridge, Chevron, Exxon Mobil, AbbVie, Cboe, Moderna, and AngloGold Ashanti scheduled to announce r",
-    "excerpt": "Major U.S. corporations report Q2 2026 earnings today, with Enbridge, Chevron, Exxon Mobil, AbbVie, Cboe, Moderna, and AngloGold Ashanti scheduled to announce results before and after the market open. This day marks the final push of the peak earnings reporting window, a period when thousands of com",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "Earnings today: Major companies report Q2 2026 results"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "economic-data-for-usd-eur-jpy-and-cad-official-releases",
     "type": "news",
     "title": "Economic Data for USD, EUR, JPY and CAD: Official Releases",
@@ -985,27 +1258,6 @@
       "alt": "Ethereum News Today: Ethereum Surges 1,867% Since 2020 Outpacing Bitcoin and Major Indices"
     },
     "readingTime": 4
-  },
-  {
-    "id": "european-and-asian-stock-markets-rise-eurasia-business-news",
-    "type": "news",
-    "title": "European and Asian Stock Markets Rise – Eurasia Business News",
-    "slug": "european-and-asian-stock-markets-rise-eurasia-business-news",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "European and Asian stock markets experienced gains on different dates according to the sources. On August 13, 2026, European and Asian stock markets advanced du",
-    "excerpt": "European and Asian stock markets experienced gains on different dates according to the sources. On August 13, 2026, European and Asian stock markets advanced due to easing expectations of a US Federal Reserve rate hike and renewed investor enthusiasm for AI-related companies. On August 17, 2026, Eur",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "European and Asian Stock Markets Rise – Eurasia Business News"
-    },
-    "readingTime": 3
   },
   {
     "id": "five-investment-strategies-to-implement-in-the-current-market-scenario-yourstory",
@@ -1260,27 +1512,6 @@
     "readingTime": 4
   },
   {
-    "id": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
-    "type": "news",
-    "title": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |",
-    "slug": "stock-market-crash-coming-s-p-500-analysis-today-feb-2026-this-week-s-market-pre",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Market Analysis",
-    "tags": [
-      "market analysis",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "As of mid-February 2026, the S&P 500 remains slightly positive year-to-date but has declined around 1–2% in recent weeks, qualifying as a minor correction rathe",
-    "excerpt": "As of mid-February 2026, the S&P 500 remains slightly positive year-to-date but has declined around 1–2% in recent weeks, qualifying as a minor correction rather than a structural breakdown. Analysts are forecasting S&P 500 earnings to grow by 15% in 2026, which is bullish, but the market is trading",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "Stock Market CRASH Coming? | S&P 500 Analysis Today (Feb 2026) | This Week’s Market Prediction |"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "stock-market-sector-performance-today-algovestiq-aiq",
     "type": "news",
     "title": "Stock Market Sector Performance Today | AlgovestIQ | AIQ",
@@ -1405,27 +1636,6 @@
       "alt": "The best and worst performing stocks of the week | Money magazine"
     },
     "readingTime": 4
-  },
-  {
-    "id": "the-best-asset-allocation-strategy-for-2026-what-to-own",
-    "type": "news",
-    "title": "The Best Asset Allocation Strategy for 2026: What to Own",
-    "slug": "the-best-asset-allocation-strategy-for-2026-what-to-own",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Investment Strategies",
-    "tags": [
-      "investment strategies",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "For 2026, the best asset allocation strategy involves a balanced portfolio that balances growth and safety, with 50–60% in stocks/ETFs, 15–20% in gold, and 20–3",
-    "excerpt": "For 2026, the best asset allocation strategy involves a balanced portfolio that balances growth and safety, with 50–60% in stocks/ETFs, 15–20% in gold, and 20–30% in cash/bonds, suitable for medium risk investors seeking stable long-term growth and wealth protection. Another option is a conservative",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "The Best Asset Allocation Strategy for 2026: What to Own"
-    },
-    "readingTime": 3
   },
   {
     "id": "the-best-five-sectors-this-week-58",
@@ -1554,27 +1764,6 @@
     "readingTime": 4
   },
   {
-    "id": "us-fomc-meeting-begins",
-    "type": "news",
-    "title": "US: FOMC Meeting Begins",
-    "slug": "us-fomc-meeting-begins",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Federal Open Market Committee (FOMC) meeting begins on June 16–17, 2026, with Kevin Warsh presiding over his first meeting as Chair of the Federal Reserve. ",
-    "excerpt": "The Federal Open Market Committee (FOMC) meeting begins on June 16–17, 2026, with Kevin Warsh presiding over his first meeting as Chair of the Federal Reserve. The FOMC is currently experiencing its highest level of internal division in over 30 years, with some members pushing for cuts while others ",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "US: FOMC Meeting Begins"
-    },
-    "readingTime": 5
-  },
-  {
     "id": "us-inflation-rate-today-live-cpi-tracker-history-us-fiscal-clock",
     "type": "news",
     "title": "US Inflation Rate Today — Live CPI Tracker & History | US Fiscal Clock",
@@ -1634,27 +1823,6 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "After the Bell: No S&P 500 Earnings, Illumina and Evergy Lead After-Hours Gains — WiseView"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "asian-markets-dip-european-indices-trade-higher-taiwan-s-taiex-bucks-the-trend-m",
-    "type": "news",
-    "title": "Asian Markets Dip, European Indices Trade Higher; Taiwan’s Taiex Bucks the Trend - market sustain",
-    "slug": "asian-markets-dip-european-indices-trade-higher-taiwan-s-taiex-bucks-the-trend-m",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Most Asian equity markets closed lower in the latest reported session, with China’s Shanghai Composite Index dropping 0.9%, South Korea’s Kospi plunging 5.3%, a",
-    "excerpt": "Most Asian equity markets closed lower in the latest reported session, with China’s Shanghai Composite Index dropping 0.9%, South Korea’s Kospi plunging 5.3%, and Japan’s Nikkei 225 falling 1.8%. However, Taiwan’s Taiex index climbed 0.6%, bucking the regional trend. In contrast, major European indi",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "Asian Markets Dip, European Indices Trade Higher; Taiwan’s Taiex Bucks the Trend - market sustain"
     },
     "readingTime": 3
   },
@@ -2058,48 +2226,6 @@
     "readingTime": 5
   },
   {
-    "id": "us-consumer-prices-rise-0-65-in-september-core-inflation-accelerates-to-3-4-pres",
-    "type": "news",
-    "title": "US Consumer Prices Rise 0.65% in September, Core Inflation Accelerates to 3.4% | Preston Caldwell posted on the topic | LinkedIn",
-    "slug": "us-consumer-prices-rise-0-65-in-september-core-inflation-accelerates-to-3-4-pres",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to Preston Caldwell's LinkedIn posts, overall consumer prices increased by 0.65% in September, accelerating the year-over-year growth rate to 3.7% fro",
-    "excerpt": "According to Preston Caldwell's LinkedIn posts, overall consumer prices increased by 0.65% in September, accelerating the year-over-year growth rate to 3.7% from 3.4% previously. Core inflation, which excludes food and energy, accelerated to 3.4% annualized, its fastest in a year, driven by a 0.33% ",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "US Consumer Prices Rise 0.65% in September, Core Inflation Accelerates to 3.4% | Preston Caldwell posted on the topic | LinkedIn"
-    },
-    "readingTime": 5
-  },
-  {
-    "id": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
-    "type": "news",
-    "title": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study",
-    "slug": "us-inflation-rate-2026-today-s-latest-cpi-update-and-inflation-data-amtrak-daily",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The latest data show a 3.4% annual headline inflation rate, while core inflation stands at 2.5%. The next CPI report is scheduled for 11 September 2026. The ann",
-    "excerpt": "The latest data show a 3.4% annual headline inflation rate, while core inflation stands at 2.5%. The next CPI report is scheduled for 11 September 2026. The annual rate eased from 3.5% to 3.4% in the July report, continuing a gradual cooling from the 2022 peak. Core CPI, which strips out food and en",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "US Inflation Rate 2026: Today’s Latest CPI Update and Inflation Data - Amtrak Daily Long Distance Service Study"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "us-pce-inflation-data-today-october-2026-report-fed-outlook",
     "type": "news",
     "title": "US PCE Inflation Data Today: October 2026 Report & Fed Outlook",
@@ -2119,27 +2245,6 @@
       "alt": "US PCE Inflation Data Today: October 2026 Report & Fed Outlook"
     },
     "readingTime": 3
-  },
-  {
-    "id": "us-stock-market-analysis-today-december-23rd",
-    "type": "news",
-    "title": "US Stock Market Analysis Today: December 23rd",
-    "slug": "us-stock-market-analysis-today-december-23rd",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Market Analysis",
-    "tags": [
-      "market analysis",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The US stock market is showing stability as futures remain flat while the S&P 500 trades close to record highs ahead of key data releases. The S&P 500 is tradin",
-    "excerpt": "The US stock market is showing stability as futures remain flat while the S&P 500 trades close to record highs ahead of key data releases. The S&P 500 is trading near record highs after a recent rebound, supported by easing inflation data and expectations that future interest rate cuts remain on tra",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "US Stock Market Analysis Today: December 23rd"
-    },
-    "readingTime": 4
   },
   {
     "id": "when-is-the-next-us-cpi-data-released-equals-money",
@@ -2749,27 +2854,6 @@
       "alt": "Global Stock Market Today: Major Indices Rally as Investors React to U.S. Inflation and Tech Earnings | Trader"
     },
     "readingTime": 3
-  },
-  {
-    "id": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
-    "type": "news",
-    "title": "How the FOMC Conducts Monetary Policy | St. Louis Fed",
-    "slug": "how-the-fomc-conducts-monetary-policy-st-louis-fed",
-    "date": "2026-12-03",
-    "displayDate": "December 3, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Federal Open Market Committee (FOMC) conducts monetary policy by setting the target range for the federal funds rate, which is the interest rate banks charg",
-    "excerpt": "The Federal Open Market Committee (FOMC) conducts monetary policy by setting the target range for the federal funds rate, which is the interest rate banks charge each other. The FOMC usually meets eight times per year to review economic data, discuss policy, and vote on the setting of monetary polic",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "How the FOMC Conducts Monetary Policy | St. Louis Fed"
-    },
-    "readingTime": 4
   },
   {
     "id": "is-now-a-good-time-to-invest-in-the-market-a-comprehensive-analysis-guide-for-in",
@@ -9259,27 +9343,6 @@
       "alt": "The Most Anticipated Earnings Releases for the Week of August 3, 2026"
     },
     "readingTime": 4
-  },
-  {
-    "id": "what-the-stock-market-performance-look-like-today-the-place-gwinnett-residents-t",
-    "type": "news",
-    "title": "What The Stock Market Performance Look Like Today - The place Gwinnett residents trust to explain what’s happening—and what to do next.",
-    "slug": "what-the-stock-market-performance-look-like-today-the-place-gwinnett-residents-t",
-    "date": "2026-10-02",
-    "displayDate": "October 2, 2026",
-    "category": "Sector Performance",
-    "tags": [
-      "sector performance",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "On February 9, 2026, the Dow Jones Industrial Average rose 52.27 points, or 0.10%, closing at a record 50,188.14, while the Nasdaq Composite slipped 0.59% to 23",
-    "excerpt": "On February 9, 2026, the Dow Jones Industrial Average rose 52.27 points, or 0.10%, closing at a record 50,188.14, while the Nasdaq Composite slipped 0.59% to 23,102.47 and the broad-based index lost 0.33% to end at 6,941.81. Oppenheimer upgraded Unity Software to outperform, and Raymond James upgrad",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "What The Stock Market Performance Look Like Today - The place Gwinnett residents trust to explain what’s happening—and what to do next."
-    },
-    "readingTime": 3
   },
   {
     "id": "asian-market-headlines-breaking-stock-market-news-reuters",
