@@ -1,31 +1,31 @@
 [
   {
     "maturity": "3M",
-    "yield": 4.32
+    "yield": 4.23
   },
   {
     "maturity": "6M",
-    "yield": 4.84
+    "yield": 4.75
   },
   {
     "maturity": "1Y",
-    "yield": 5.06
+    "yield": 5.22
   },
   {
     "maturity": "2Y",
-    "yield": 5.41
+    "yield": 5.6
   },
   {
     "maturity": "3Y",
-    "yield": 4.32
-  },
-  {
-    "maturity": "5Y",
     "yield": 4.15
   },
   {
+    "maturity": "5Y",
+    "yield": 4.23
+  },
+  {
     "maturity": "7Y",
-    "yield": 4.1
+    "yield": 4.44
   },
   {
     "maturity": "10Y",
