@@ -3,8 +3,8 @@
   "type": "news",
   "title": "Stock Market Heatmap – Sector Performance Today",
   "slug": "stock-market-heatmap-sector-performance-today",
-  "date": "2026-12-07",
-  "displayDate": "December 7, 2026",
+  "date": "2026-12-08",
+  "displayDate": "December 8, 2026",
   "author": "Sigma Capital",
   "category": "Sector Performance",
   "tags": [
@@ -12,41 +12,41 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "Today's stock market heatmap shows the Technology sector leading with a +1.65% gain, followed by Industrials at +0.92%, and Financials at +0.54%. Utilities, Ene",
-  "excerpt": "Today's stock market heatmap shows the Technology sector leading with a +1.65% gain, followed by Industrials at +0.92%, and Financials at +0.54%. Utilities, Energy, and Basic Materials also saw positive returns at +0.33%, +0.27%, and +0.17% respectively. Consumer Cyclical, Healthcare, Consumer Defen",
+  "metaDescription": "Today's stock market showed mixed performance across sectors. Technology was the worst performer with a 3.65% decline, led by a significant drop in COHR by 9.53",
+  "excerpt": "Today's stock market showed mixed performance across sectors. Technology was the worst performer with a 3.65% decline, led by a significant drop in COHR by 9.53%. Communication Services and Consumer Discretionary also saw declines, with GOOGL down 3.84% and AMZN down 2.09%, respectively. On the posi",
   "content": {
-    "introduction": "Today's stock market heatmap shows the Technology sector leading with a +1.65% gain, followed by Industrials at +0.92%, and Financials at +0.54%. Utilities, Energy, and Basic Materials also saw positive returns at +0.33%, +0.27%, and +0.17% respectively. Consumer Cyclical, Healthcare, Consumer Defensive, Real Estate, and Communication Services experienced declines ranging from -0.04% to -1.11%. The sources do not provide specific details on individual stocks or their performance beyond these sector-level figures.",
+    "introduction": "Today's stock market showed mixed performance across sectors. Technology was the worst performer with a 3.65% decline, led by a significant drop in COHR by 9.53%. Communication Services and Consumer Discretionary also saw declines, with GOOGL down 3.84% and AMZN down 2.09%, respectively. On the positive side, Healthcare led with a 1.57% gain, driven by COO which rose 5.68%. Financial Services had a slight decline of 0.59%. The overall market was down 1.57% weighted by market cap, with 5 out of 11 sectors higher.",
     "body": [
-      "# Market Sectors\n\nWhere money is rotating today. Sector performance is measured against each group's benchmark ETF.\n\nTECHNOLOGY +1.65%   INDUSTRIALS +0.92%   FINANCIALS +0.54%   UTILITIES +0.33%   ENERGY +0.27%   BASIC MATERIALS +0.17%   CONSUMER CYCLICAL +0.04%   HEALTHCARE -0.51%   CONSUMER DEFENSIVE -0.71%   REAL ESTATE -0.77%   COMMUNICATION SERVICES -1.11%\n\n## All sectors [...] | Sector | Benchmark | Today | Stocks covered |\n ---  --- |\n| Technology Software, semiconductors, hardware and IT services. | XLK | +1.65% | 345 | View |\n| Industrials Aerospace, machinery, transport and construction. | XLI | +0.92% | 268 | View |\n| Financials Banks, insurers, asset managers and payment networks. | XLF | +0.54% | 15 | View |\n| Utilities Electric, gas and water utilities. | XLU | +0.33% | 71 | View |",
-      "- Interactive Sector Heatmap: Colour-coded visual grid updated every 2 minutes. Deep green = strongly gaining sector. Deep red = strongly declining sector. Tile size reflects market-cap weight. Click any sector tile to drill into its constituent stocks instantly. [...] - IT Sector: Includes TCS, Infosys, Wipro, HCL Tech. Benefits from global tech spending and rupee depreciation.\n- Banking Sector: Contains HDFC Bank, ICICI Bank, SBI, Kotak Bank. Sensitive to interest rates and economic growth.\n- Pharma Sector: Features Sun Pharma, Dr. Reddy's, Cipla. Defensive sector with export focus and healthcare demand.\n- Auto Sector: Includes Maruti, Tata Motors, M&M, Bajaj Auto. Cyclical sector tied to consumer sentiment and economy. [...] - FMCG Sector: Contains HUL, ITC, Nestle, Britannia. Defensive sector with stable demand across economic cycles.\n- Energy Sector: Features Reliance, ONGC, BPCL. Influenced by crude oil prices and government policies.\n- Metal Sector: Includes Tata Steel, JSW Steel, Hindalco. Cyclical sector dependent on global commodity prices.\n- Realty Sector: Contains DLF, Godrej Properties, Oberoi. Sensitive to interest rates and economic growth.",
-      "| Market heatmap — constituents |  |  |  |  |  |\n---------|\n| Symbol | Name | Sector | Signal | Return % | Last price |\n| AAPL | Apple Inc. | Technology | S3 | -0.28 | 345.87 |\n| AMGN | Amgen Inc. | Healthcare | L1 | 1.64 | 485.35 |\n| AMZN | Amazon.com, Inc. | Consumer Cyclical | S1 | -1.65 | 254.52 |\n| AXP | American Express Company | Financial Services | S1 | -1.28 | 309.04 |\n| BA | Boeing Company (The) | Industrials | N | -2.35 | 169.49 | [...] | CAT | Caterpillar, Inc. | Industrials | L3 | -1.62 | 586.44 |\n| CRM | Salesforce, Inc. | Technology | S1 | -1.45 | 180.23 |\n| CSCO | Cisco Systems, Inc. | Technology | L1 | 0.37 | 109.46 |\n| CVX | Chevron Corporation | Energy | S3 | -0.01 | 212.31 |\n| DIS | Walt Disney Company (The) | Communication Services | L1 | 0.06 | 130.03 |\n| GS | Goldman Sachs Group, Inc. (The) | Financial Services | S1 | -2.74 | 819.5 |\n| HD | Home Depot, Inc. (The) | Consumer Cyclical | L1 | 0.54 | 356.79 | [...] | HON | Honeywell International Inc. | Industrials | L1 | -1.93 | 232.74 |\n| IBM | International Business Machines | Technology | L1 | -1.48 | 270.61 |\n| JNJ | Johnson & Johnson | Healthcare | N | 1.48 | 268.29 |\n| JPM | JP Morgan Chase & Co. | Financial Services | S1 | -0.95 | 317.85 |\n| KO | Coca-Cola Company (The) | Consumer Defensive | L1 | 0.92 | 95.72 |\n| MCD | McDonald's Corporation | Consumer Cyclical | L1 | 1.3 | 284.64 |\n| MMM | 3M Company | Industrials | L1 | 0.56 | 192.04 |"
+      "mega-cap tech and growth names, while some semiconductors and individual stocks posted gains. Breadth appears mixed rather than broadly risk-on or risk-off. NOT FINANCIAL ADVICE. DYOR. Heatmaps like this help visualize where capital is flowing (or leaving) on a given day. Mega-cap underperformance can weigh on major indices even if other areas hold up. Watch for any continuation or reversal in the coming sessions, especially in the big tech names that saw larger declines. Which sectors or [...] Stock Market Heatmap Snapshot – Mixed Trading Day Here’s a quick look at today’s sector and stock performance: Technology: NVDA flat (-0.02%) AVGO -1.50% AMD +1.01%, MU +0.87% MSFT -0.44%, ORCL -3.69% AAPL -1.09% Communication Services: GOOGL -3.84% META +0.71% NFLX -1.97% Consumer Discretionary: AMZN -2.09% TSLA +0.58% Financials: JPM +0.63% BRK.B -2.46% V +0.42%, MA slightly lower Healthcare: LLY -1.37% ABBV +0.85% Overall Tone: The session showed selective weakness in several mega-cap tech [...] Which sectors or stocks are you watching most closely right now? Share your thoughts below #StockMarket #Heatmap #Tech #Markets",
+      "| Sector | Today | 1 week | Up / down | Best | Worst |\n---------|\n| Healthcare | +1.57% | +0.88% | 55 / 5 | COO +5.68% | ILMN -3.19% |\n| Real Estate | +0.88% | +0.69% | 23 / 7 | SBAC +4.58% | EQR -3.50% |\n| Consumer Defensive | +0.78% | -1.09% | 27 / 7 | HRL +4.05% | CAG -1.89% |\n| Basic Materials | +0.45% | +1.66% | 16 / 9 | NUE +4.28% | JCI -2.27% |\n| Energy | +0.16% | +2.03% | 12 / 10 | TRGP +2.97% | EQT -2.34% |\n| Financial Services | -0.59% | -1.38% | 29 / 42 | FDS +2.43% | COIN -6.22% | [...] # US Stock Market Heatmap\n\nA live heatmap of S&P 500 stocks, grouped by sector, sized by market cap and colored by today's % change. Updated Dec 6, 2026, 11:10 AM ET.\n\n## Today's stock market by sector\n\nAcross the 516 stocks on the heatmap, the market was down 1.57% weighted by market cap in the latest session, with 284 stocks up and 231 down. 5 of 11 sectors were higher. Healthcare led (+1.57%, best performer COO +5.68%) and Technology lagged (-3.65%, weakest COHR -9.53%).",
+      "- Nifty Bank — the largest banks; the most heavily traded sectoral index.\n- Nifty Financial Services — banks plus NBFCs, insurers and other financials.\n- Nifty IT — the largest software-services exporters.\n- Nifty Auto — carmakers, two-wheelers, commercial vehicles and ancillaries.\n- Nifty FMCG — fast-moving consumer goods companies.\n- Nifty Pharma and Nifty Healthcare — drugmakers and the broader healthcare basket.\n- Nifty Metal — ferrous and non-ferrous metal and mining producers. [...] Look first at the overall colour balance for the market's risk appetite, then at which type of sector is leading. Cyclical sectors such as Metal and Auto turning green together points to a growth-on, risk-seeking market; defensive sectors such as FMCG and Pharma leading while cyclicals lag usually signals caution. Divergence between sectors is often a more useful signal than the headline Nifty level itself.\n\n## What Are NSE Sectoral Indices?"
     ],
     "keyTakeaways": [
-      "Today's stock market heatmap shows the Technology sector leading with a +1.65% gain, followed by Industrials at +0",
-      "# Market Sectors\n\nWhere money is rotating today. Sector performance is measured against each group's benchmark ETF",
-      "- Interactive Sector Heatmap: Colour-coded visual grid updated every 2 minutes. Deep green = strongly gaining sector"
+      "Today's stock market showed mixed performance across sectors. Technology was the worst performer with a 3",
+      "mega-cap tech and growth names, while some semiconductors and individual stocks posted gains. Breadth appears mixed rath",
+      "| Sector | Today | 1 week | Up / down | Best | Worst |\n---------|\n| Healthcare | +1.57% | +0"
     ],
     "source": "odin500.com",
     "sourceUrl": "https://www.odin500.com/heatmap"
   },
   "readingTime": 4,
-  "updatedAt": "2026-12-07T07:05:35.305Z",
+  "updatedAt": "2026-12-08T10:21:21.131Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_3.jpg",
+      "src": "/images/article_thumb_4.jpg",
       "alt": "Stock Market Heatmap – Sector Performance Today"
     },
     "hero": {
-      "src": "/images/article_thumb_5.jpg",
+      "src": "/images/article_thumb_1.jpg",
       "alt": "Stock Market Heatmap – Sector Performance Today"
     },
     "mid": {
-      "src": "/images/article_thumb_6.jpg",
+      "src": "/images/article_thumb_4.jpg",
       "alt": "Stock Market Heatmap – Sector Performance Today"
     }
   },
   "image": {
-    "src": "/images/article_thumb_4.jpg",
+    "src": "/images/article_thumb_2.jpg",
     "alt": "Stock Market Heatmap – Sector Performance Today"
   }
 }

@@ -1,0 +1,52 @@
+{
+  "id": "us-consumer-inflation-explained-and-why-it-matters",
+  "type": "news",
+  "title": "Us Consumer Inflation Explained and Why It Matters",
+  "slug": "us-consumer-inflation-explained-and-why-it-matters",
+  "date": "2026-12-08",
+  "displayDate": "December 8, 2026",
+  "author": "Sigma Capital",
+  "category": "Economic Data",
+  "tags": [
+    "economic data",
+    "financial news",
+    "market update"
+  ],
+  "metaDescription": "US consumer inflation is explained by the decrease in the purchasing power of money, making dollars stretch less far than before. It affects prices of everyday ",
+  "excerpt": "US consumer inflation is explained by the decrease in the purchasing power of money, making dollars stretch less far than before. It affects prices of everyday items like food, housing, cars, and electronics. The recent surge in inflation has been driven by supply chain issues, a housing crisis, and",
+  "content": {
+    "introduction": "US consumer inflation is explained by the decrease in the purchasing power of money, making dollars stretch less far than before. It affects prices of everyday items like food, housing, cars, and electronics. The recent surge in inflation has been driven by supply chain issues, a housing crisis, and pent-up consumer demand. The Consumer Price Index (CPI-U) measures price changes for eight major categories, including food, housing, apparel, transportation, medical care, recreation, education, and communication, representing the spending habits of urban and metropolitan area households. The CPI-U is calculated by the US Bureau of Labor Statistics (BLS) and is a key indicator of inflation for the general population. Core CPI, calculated by the BLS, excludes food and energy, helping to reveal underlying inflation trends. Both measures matter, with Headline CPI showing overall price changes and Core CPI focusing on lasting inflation trends.",
+    "body": [
+      "As a result, the purchasing power of money decreases, making our dollars stretch less far than they used to. Inflation affects the prices of everything around us, from food and housing to cars and electronics.\n\nThe recent surge in inflation has been driven by supply chain issues, a housing crisis, and pent-up consumer demand. These factors have led to higher prices for many everyday items.\n\nInflation can be a challenge for consumers, making it harder to afford the things we need and want. [...] The CPI-U measures price changes for eight major categories of items, including food and beverages, housing, apparel, transportation, medical care, recreation, education and communication, and other goods and services. These categories are designed to represent the spending habits of urban and metropolitan area households. [...] The CPI-U is designed to represent the consumption patterns of residents in urban and metropolitan areas, making it a key indicator of inflation for the general population. The index is calculated by the US Bureau of Labor Statistics (BLS).",
+      "The BLS calculates Core CPI in two stages. First, it tracks price changes for a sample of goods and services across the US, from rent in different cities to medical services in specific regions.\n\nNext, it combines these price changes into a single index, excluding food and energy. Each category is weighted by its share of consumer spending, so price changes in categories where Americans spend more have a greater impact on the final number. [...] Headline CPI includes every category in the consumer basket, with food and energy accounting for roughly one-fifth of the CPI basket, while Core CPI excludes food and energy. As a result, a jump in oil or gas prices can push Headline CPI above Core CPI. When energy prices fall, the opposite can happen.\n\nBoth measures matter, but while Headline CPI shows how prices are changing overall, Core CPI helps reveal underlying inflation trends.\n\n## How does Core CPI differ from Core PCE? [...] The idea took shape in the 1970s, when food and energy shocks sent prices soaring. In 1975, economist Robert Gordon argued that it was important to separate lasting inflation from temporary price spikes caused by external shocks.\n\nIn 1978, the US Bureau of Labor Statistics (BLS) introduced a CPI measure excluding food and energy, known as \"All Items Excluding Food and Energy.\"\n\n## How is Core CPI calculated?",
+      "Why it matters:\n\n- CPI reflects the cost of living for households.\n- Used to adjust Social Security benefits and tax brackets for inflation.\n\nKey traits:\n\n- Heavily weighted toward housing costs.\n- Based on a fixed basket of goods, which may not fully adapt to changing consumer preferences over time.\n\n### 2. Personal Consumption Expenditures (PCE): The Federal Reserve’s Preferred Metric [...] Why it matters:\n\n- PCE is the Fed’s preferred inflation gauge because it better reflects changing consumer behavior. For example, if beef prices rise, PCE adjusts for a shift to chicken, whereas CPI does not.\n- It has broader coverage, incorporating data from business surveys and supply chains.\n\nKey traits:"
+    ],
+    "keyTakeaways": [
+      "US consumer inflation is explained by the decrease in the purchasing power of money, making dollars stretch less far tha",
+      "As a result, the purchasing power of money decreases, making our dollars stretch less far than they used to. Inflation a",
+      "The BLS calculates Core CPI in two stages. First, it tracks price changes for a sample of goods and services across the "
+    ],
+    "source": "cgaa.org",
+    "sourceUrl": "https://www.cgaa.org/article/us-consumer-inflation"
+  },
+  "readingTime": 4,
+  "updatedAt": "2026-12-08T10:21:21.131Z",
+  "images": {
+    "thumbnail": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Us Consumer Inflation Explained and Why It Matters"
+    },
+    "hero": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Us Consumer Inflation Explained and Why It Matters"
+    },
+    "mid": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Us Consumer Inflation Explained and Why It Matters"
+    }
+  },
+  "image": {
+    "src": "/images/article_thumb_3.jpg",
+    "alt": "Us Consumer Inflation Explained and Why It Matters"
+  }
+}
