@@ -1,5 +1,26 @@
 [
   {
+    "id": "a-big-tech-earnings-week",
+    "type": "news",
+    "title": "📈 A Big Tech Earnings Week",
+    "slug": "a-big-tech-earnings-week",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week is crucial for Big Tech, with Alphabet, Microsoft, Amazon, Meta, Apple, and Twitter scheduled to report their third-quarter earnings. The combined mar",
+    "excerpt": "This week is crucial for Big Tech, with Alphabet, Microsoft, Amazon, Meta, Apple, and Twitter scheduled to report their third-quarter earnings. The combined market capitalization of these companies is nearly US$16 trillion, representing a quarter of the S&P 500 Index’s market capitalisation. The ear",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "📈 A Big Tech Earnings Week"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "best-performing-sectors-this-week-cancer-stocks-home-furnishing-aircraft-leasing",
     "type": "news",
     "title": "Best Performing Sectors This Week: Cancer Stocks, Home Furnishing, Aircraft Leasing - 24/7 Wall St.",
@@ -17,6 +38,27 @@
     "image": {
       "src": "/images/article_thumb_3.jpg",
       "alt": "Best Performing Sectors This Week: Cancer Stocks, Home Furnishing, Aircraft Leasing - 24/7 Wall St."
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "big-tech-earnings-this-week-meta-tesla-and-spacex-face-critical-ai-test",
+    "type": "news",
+    "title": "Big Tech Earnings This Week: Meta, Tesla and SpaceX Face Critical AI Test",
+    "slug": "big-tech-earnings-this-week-meta-tesla-and-spacex-face-critical-ai-test",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Company News",
+    "tags": [
+      "company news",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week's earnings reports from Meta, Tesla, and SpaceX will be critical in determining if their significant investments in AI are yielding sustainable revenu",
+    "excerpt": "This week's earnings reports from Meta, Tesla, and SpaceX will be critical in determining if their significant investments in AI are yielding sustainable revenue and profits. Analysts describe this as a \"Validation Moment for AI,\" with each company facing unique challenges: Meta must show AI can gen",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Big Tech Earnings This Week: Meta, Tesla and SpaceX Face Critical AI Test"
     },
     "readingTime": 4
   },
@@ -40,6 +82,111 @@
       "alt": "Big Tech Earnings To Watch This Week | October 24 – 28 | NAGA Blog"
     },
     "readingTime": 4
+  },
+  {
+    "id": "bitcoin-price-analysis-today-key-resistance-at-113-6k-looms",
+    "type": "news",
+    "title": "Bitcoin Price Analysis Today: Key Resistance at $113.6K Looms",
+    "slug": "bitcoin-price-analysis-today-key-resistance-at-113-6k-looms",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to the sources, Bitcoin's current price is $113,170 as of August 28, 2025, with a 24-hour change of +1.62% and a weekly recovery of +4.1% from $108.8K",
+    "excerpt": "According to the sources, Bitcoin's current price is $113,170 as of August 28, 2025, with a 24-hour change of +1.62% and a weekly recovery of +4.1% from $108.8K lows. The cryptocurrency has recovered approximately 4% from Tuesday's lows but remains more than 9% below its August all-time high of $124",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Bitcoin Price Analysis Today: Key Resistance at $113.6K Looms"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "bitcoin-price-today-analysis-bulls-hold-above-81-000-amid-momentum-warning",
+    "type": "news",
+    "title": "Bitcoin Price Today Analysis: Bulls Hold Above $81,000 Amid Momentum Warning",
+    "slug": "bitcoin-price-today-analysis-bulls-hold-above-81-000-amid-momentum-warning",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Bitcoin trades at $81,137, above the EMA20 ($75,840), EMA50 ($71,138), and EMA200 ($72,377) on the daily chart, according to BitcoinEthereumNews. The daily RSI ",
+    "excerpt": "Bitcoin trades at $81,137, above the EMA20 ($75,840), EMA50 ($71,138), and EMA200 ($72,377) on the daily chart, according to BitcoinEthereumNews. The daily RSI has reached 72.4, signaling momentum edging into overbought territory without yet reversing. The 1H MACD histogram sits at -143.58, a bearis",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Bitcoin Price Today Analysis: Bulls Hold Above $81,000 Amid Momentum Warning"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "bitcoin-price-today-btc-at-71-343-morning-crypto-market-update-2026-03-25",
+    "type": "news",
+    "title": "Bitcoin Price Today: BTC at $71,343 — Morning Crypto Market Update (2026-03-25)",
+    "slug": "bitcoin-price-today-btc-at-71-343-morning-crypto-market-update-2026-03-25",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Crypto",
+    "tags": [
+      "crypto",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to The Crypto Brief, Bitcoin's price on March 25, 2026, was $71,343, marking a 1.4% increase. However, the article from Stonksmaster suggests a differ",
+    "excerpt": "According to The Crypto Brief, Bitcoin's price on March 25, 2026, was $71,343, marking a 1.4% increase. However, the article from Stonksmaster suggests a different outlook, forecasting Bitcoin's price to range between $67,400.56 and $73,242.19 on the same day, with a technical analysis indicating a ",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Bitcoin Price Today: BTC at $71,343 — Morning Crypto Market Update (2026-03-25)"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "cfi-group-english-on-x-this-week-s-earnings-report-february-2026-this-week-bring",
+    "type": "news",
+    "title": "CFI Group English on X: \"📊 This Week’s Earnings Report | February 2026 This week brings a packed earnings calendar, with major global companies set to report quarterly results that could drive market moves and shape stock performance. 🔹 Monday, Feb 02: Palantir (PLTR) Disney (DIS) 🔹 Tuesday,… / X",
+    "slug": "cfi-group-english-on-x-this-week-s-earnings-report-february-2026-this-week-bring",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that this week's earnings calendar in February 2026 features major global companies reporting quarterly results. On Monday, Feb 02, Palanti",
+    "excerpt": "The sources indicate that this week's earnings calendar in February 2026 features major global companies reporting quarterly results. On Monday, Feb 02, Palantir (PLTR) and Disney (DIS) are set to report. On Tuesday, Feb 03, PepsiCo (PEP), Pfizer (PFE), AMD (AMD), and PayPal (PYPL) will report. On W",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "CFI Group English on X: \"📊 This Week’s Earnings Report | February 2026 This week brings a packed earnings calendar, with major global companies set to report quarterly results that could drive market moves and shape stock performance. 🔹 Monday, Feb 02: Palantir (PLTR) Disney (DIS) 🔹 Tuesday,… / X"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "cpi-home-u-s-bureau-of-labor-statistics",
+    "type": "news",
+    "title": "CPI Home : U.S. Bureau of Labor Statistics",
+    "slug": "cpi-home-u-s-bureau-of-labor-statistics",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Consumer Price Index (CPI) for September 2026 showed a 12-month percentage change of 3.7% for all items, with specific categories such as energy commodities",
+    "excerpt": "The Consumer Price Index (CPI) for September 2026 showed a 12-month percentage change of 3.7% for all items, with specific categories such as energy commodities at 35.3%, fuel oil at 74.2%, gasoline at 34.2%, and energy services at 4.6%. The CPI increased by 0.4% in October 2026, and other economic ",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "CPI Home : U.S. Bureau of Labor Statistics"
+    },
+    "readingTime": 3
   },
   {
     "id": "crypto-news-today-bitcoin-and-ethereum-bounce-back",
@@ -147,6 +294,48 @@
     "readingTime": 3
   },
   {
+    "id": "federal-reserve-interest-rate-decision-september-26",
+    "type": "news",
+    "title": "Federal Reserve interest rate decision, September 26",
+    "slug": "federal-reserve-interest-rate-decision-september-26",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "On September 26, the Federal Reserve raised interest rates by 25 basis points to a target range of 2%-2.25%, marking the third hike this year. The decision was ",
+    "excerpt": "On September 26, the Federal Reserve raised interest rates by 25 basis points to a target range of 2%-2.25%, marking the third hike this year. The decision was supported by all nine voting members of the Federal Open Market Committee (FOMC). The Fed also signaled another rate increase in December. N",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Federal Reserve interest rate decision, September 26"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "federal-reserve-reveals-latest-interest-rate-decision-investmentnews",
+    "type": "news",
+    "title": "Federal Reserve reveals latest interest-rate decision - InvestmentNews",
+    "slug": "federal-reserve-reveals-latest-interest-rate-decision-investmentnews",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Reserve has lowered its policy rate by 25 basis points, delivering its third reduction of the year and confirming what markets had largely anticipat",
+    "excerpt": "The Federal Reserve has lowered its policy rate by 25 basis points, delivering its third reduction of the year and confirming what markets had largely anticipated for weeks. The cut takes the federal funds target range down to the 3.50%-3.75% range. However, there is a split among members, with some",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Federal Reserve reveals latest interest-rate decision - InvestmentNews"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "five-investment-strategies-to-implement-in-the-current-market-scenario-yourstory",
     "type": "news",
     "title": "Five investment strategies to implement in the current market scenario | YourStory",
@@ -206,6 +395,90 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "FOMC Meetings 2025 and 2026 | Casaplorer.com"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
+    "type": "news",
+    "title": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub",
+    "slug": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators, including GDP, CPI inflation, unemploymen",
+    "excerpt": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators, including GDP, CPI inflation, unemployment rate, and nonfarm payroll, sourced from the Bureau of Labor Statistics (BLS) and the World Bank. The API includes endpoints for each of th",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "global-central-banks-economic-data-this-week-pce-inflation-big-tech-earnings",
+    "type": "news",
+    "title": "Global Central Banks & Economic Data This Week: PCE Inflation & Big Tech Earnings",
+    "slug": "global-central-banks-economic-data-this-week-pce-inflation-big-tech-earnings",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week, investors will be closely monitoring the Jackson Hole symposium for insights into the Fed's policy outlook, particularly whether policymakers are lea",
+    "excerpt": "This week, investors will be closely monitoring the Jackson Hole symposium for insights into the Fed's policy outlook, particularly whether policymakers are leaning toward holding rates steady or considering further hikes. On Wednesday, the PCE inflation data will provide an important update on unde",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Global Central Banks & Economic Data This Week: PCE Inflation & Big Tech Earnings"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
+    "type": "news",
+    "title": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News",
+    "slug": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Global markets experienced a downturn today as equities in the US and Europe slipped, driven by escalating turmoil in the Middle East. The Dow Jones Industrial ",
+    "excerpt": "Global markets experienced a downturn today as equities in the US and Europe slipped, driven by escalating turmoil in the Middle East. The Dow Jones Industrial Average fell 217.4 points, or 0.64%, the S&P 500 lost 44 points, or 1.01%, and the Nasdaq Composite dropped 169.70 points, or 1.25%. Europea",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "global-markets-today-world-indices-gainers-losers-stockpil",
+    "type": "news",
+    "title": "Global Markets Today: World Indices, Gainers & Losers | StockPil",
+    "slug": "global-markets-today-world-indices-gainers-losers-stockpil",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Global Markets",
+    "tags": [
+      "global markets",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "As of today, the S&P 500 is at 7,257.08 with a gain of +0.48%, and the Nasdaq is at 24,026.10 with a gain of +0.84%. The FTSE 100 is at 10,998.87 with a gain of",
+    "excerpt": "As of today, the S&P 500 is at 7,257.08 with a gain of +0.48%, and the Nasdaq is at 24,026.10 with a gain of +0.84%. The FTSE 100 is at 10,998.87 with a gain of +0.43%, and the CAC 40 is at 8,352.93 with a gain of +0.51%. Among top gainers, Microsoft is up +3.99% to 476.88, and among top losers, Toy",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "Global Markets Today: World Indices, Gainers & Losers | StockPil"
     },
     "readingTime": 4
   },
@@ -294,6 +567,48 @@
     "readingTime": 4
   },
   {
+    "id": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
+    "type": "news",
+    "title": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates",
+    "slug": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate that economic data releases and decisions are scheduled for the week of July 20–26, 2026, including rate decisions from the Bank of Canada,",
+    "excerpt": "The sources indicate that economic data releases and decisions are scheduled for the week of July 20–26, 2026, including rate decisions from the Bank of Canada, the Fed, and the Bank of Japan, and preliminary Q2 GDP data from Germany, the Eurozone, and the U.S. Key U.S. indicators include the Jul IS",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "key-u-s-economic-data-releases-scheduled-for-this-week",
+    "type": "news",
+    "title": "Key U.S. Economic Data Releases Scheduled for This Week",
+    "slug": "key-u-s-economic-data-releases-scheduled-for-this-week",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Economic Indicators",
+    "tags": [
+      "economic indicators",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "This week, several significant macroeconomic data releases are expected in the United States. On Monday, the ISM Manufacturing PMI for January will be announced",
+    "excerpt": "This week, several significant macroeconomic data releases are expected in the United States. On Monday, the ISM Manufacturing PMI for January will be announced. Tuesday will see the release of the JOLTS Job Openings and Job Quits data for December. On Wednesday, the ADP Employment Change for Januar",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "Key U.S. Economic Data Releases Scheduled for This Week"
+    },
+    "readingTime": 3
+  },
+  {
     "id": "latest-global-market-overview-today-s-stock-news",
     "type": "news",
     "title": "Latest Global Market Overview: Today's Stock News",
@@ -315,6 +630,27 @@
     "readingTime": 3
   },
   {
+    "id": "latest-news-the-federal-reserve-issues-statement-after-interest-rate-decision-ht",
+    "type": "news",
+    "title": "LATEST NEWS: The Federal Reserve Issues Statement After Interest Rate Decision! | Інсайти HTX",
+    "slug": "latest-news-the-federal-reserve-issues-statement-after-interest-rate-decision-ht",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Fed Policy",
+    "tags": [
+      "fed policy",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The Federal Reserve announced a 25 basis point increase in the benchmark interest rate to a range of 3.75-4.00 percent, a unanimous decision by the Federal Open",
+    "excerpt": "The Federal Reserve announced a 25 basis point increase in the benchmark interest rate to a range of 3.75-4.00 percent, a unanimous decision by the Federal Open Market Committee (FOMC). The Fed's statement highlighted solid economic expansion but noted elevated uncertainty due to \"geopolitical event",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "LATEST NEWS: The Federal Reserve Issues Statement After Interest Rate Decision! | Інсайти HTX"
+    },
+    "readingTime": 4
+  },
+  {
     "id": "medium",
     "type": "news",
     "title": "Medium",
@@ -332,6 +668,132 @@
     "image": {
       "src": "/images/article_thumb_5.jpg",
       "alt": "Medium"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "more-than-250-companies-from-vedanta-suzlon-to-tata-steel-will-report-their-quar",
+    "type": "news",
+    "title": "More than 250 companies from Vedanta, Suzlon to Tata Steel will report their quarterly results this week.",
+    "slug": "more-than-250-companies-from-vedanta-suzlon-to-tata-steel-will-report-their-quar",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "More than 250 companies from Vedanta, Suzlon to Tata Steel will report their quarterly results this week. The companies are set to announce their September quar",
+    "excerpt": "More than 250 companies from Vedanta, Suzlon to Tata Steel will report their quarterly results this week. The companies are set to announce their September quarter results throughout the week, with major companies like L&T, Maruti Suzuki, Asian Paints, Trent, Bajaj Auto, Vedanta, Tata Steel, Coal In",
+    "image": {
+      "src": "/images/article_thumb_1.jpg",
+      "alt": "More than 250 companies from Vedanta, Suzlon to Tata Steel will report their quarterly results this week."
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
+    "type": "news",
+    "title": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts",
+    "slug": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Economic Data",
+    "tags": [
+      "economic data",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "According to OpenEcon, the U.S. CPI inflation rate was 3.4% in August 2026, the unemployment rate was 4.2% in September 2026, nonfarm payrolls increased to 159,",
+    "excerpt": "According to OpenEcon, the U.S. CPI inflation rate was 3.4% in August 2026, the unemployment rate was 4.2% in September 2026, nonfarm payrolls increased to 159,044K in September 2026, the Fed funds rate was 3.75% in September 2026, and the 10-year Treasury yield was 5.00% in October 2026. OpenEcon s",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
+    },
+    "readingTime": 3
+  },
+  {
+    "id": "q2-results-fy-2024-25-this-week-hcl-tech-ril-tcs-infosys-among-144-companies-to-",
+    "type": "news",
+    "title": "Q2 Results FY 2024-25 This Week: HCL Tech, RIL, TCS, Infosys among 144 companies to declare quarterly earnings - Markets | ET Now",
+    "slug": "q2-results-fy-2024-25-this-week-hcl-tech-ril-tcs-infosys-among-144-companies-to-",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Earnings",
+    "tags": [
+      "earnings",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "Around 144 companies are scheduled to announce their quarterly earnings this week, from Monday, October 14 to Saturday, October 19, 2024. Major companies in foc",
+    "excerpt": "Around 144 companies are scheduled to announce their quarterly earnings this week, from Monday, October 14 to Saturday, October 19, 2024. Major companies in focus include HCL Technologies, Reliance Industries Ltd (RIL), TCS, Infosys, Axis Bank, HDFC Bank, Bajaj Auto Ltd, Tata Chemicals Ltd, Tata Com",
+    "image": {
+      "src": "/images/article_thumb_2.jpg",
+      "alt": "Q2 Results FY 2024-25 This Week: HCL Tech, RIL, TCS, Infosys among 144 companies to declare quarterly earnings - Markets | ET Now"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "s-p-500-index-spx-index-technical-analysis-trading-signals-today-meyka",
+    "type": "news",
+    "title": "S&P 500 Index (^SPX) Index: Technical Analysis & Trading Signals Today | Meyka",
+    "slug": "s-p-500-index-spx-index-technical-analysis-trading-signals-today-meyka",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The sources indicate mixed signals for the S&P 500 Index (^SPX). One source suggests steady upward momentum with improving signals, bullish trend momentum, and ",
+    "excerpt": "The sources indicate mixed signals for the S&P 500 Index (^SPX). One source suggests steady upward momentum with improving signals, bullish trend momentum, and rising volatility, but also bearish money flow and sellers dominating volume and vigor. Another source describes neutral momentum with mixed",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "S&P 500 Index (^SPX) Index: Technical Analysis & Trading Signals Today | Meyka"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "s-p-500-nasdaq-dow-jones-today-analysis-s-p-500-extends-losing-streak-nasdaq-sli",
+    "type": "news",
+    "title": "S&P 500​ Nasdaq Dow Jones today analysis: S&P 500 extends losing streak, Nasdaq slides, Dow Jones posts modest gains as oil prices rattle Wall Street – here's how US stock market performed today - The Economic Times",
+    "slug": "s-p-500-nasdaq-dow-jones-today-analysis-s-p-500-extends-losing-streak-nasdaq-sli",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 extended its losing streak, slipping 0.39% to close at 6,343.72, marking its third straight day of losses and leaving the index more than 9% below i",
+    "excerpt": "The S&P 500 extended its losing streak, slipping 0.39% to close at 6,343.72, marking its third straight day of losses and leaving the index more than 9% below its recent closing high. The Nasdaq Composite also moved lower, falling 0.73% to end at 20,794.64, while the Dow Jones Industrial Average man",
+    "image": {
+      "src": "/images/article_thumb_6.jpg",
+      "alt": "S&P 500​ Nasdaq Dow Jones today analysis: S&P 500 extends losing streak, Nasdaq slides, Dow Jones posts modest gains as oil prices rattle Wall Street – here's how US stock market performed today - The Economic Times"
+    },
+    "readingTime": 4
+  },
+  {
+    "id": "s-p-500-today-live-s-p-500-index-slightly-up-amid-macro-headwinds-sector-split-c",
+    "type": "news",
+    "title": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More",
+    "slug": "s-p-500-today-live-s-p-500-index-slightly-up-amid-macro-headwinds-sector-split-c",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Market Analysis",
+    "tags": [
+      "market analysis",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The S&P 500 index is slightly up today, sitting at 7,814.65, just below its all-time 52-week high of 7,844.52 from October 6, 2026. Despite macro headwinds like",
+    "excerpt": "The S&P 500 index is slightly up today, sitting at 7,814.65, just below its all-time 52-week high of 7,844.52 from October 6, 2026. Despite macro headwinds like high bond yields and elevated energy costs, the energy sector is buoyed by rising crude oil prices. The index's performance is heavily reli",
+    "image": {
+      "src": "/images/article_thumb_4.jpg",
+      "alt": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More"
     },
     "readingTime": 4
   },
@@ -418,6 +880,27 @@
       "alt": "Stock Markets Today: S&P 500 at 7,406, DAX at 25,978 - Bayanalysis"
     },
     "readingTime": 5
+  },
+  {
+    "id": "the-best-and-worst-performing-shares-of-the-week-money-magazine",
+    "type": "news",
+    "title": "The best and worst performing shares of the week | Money magazine",
+    "slug": "the-best-and-worst-performing-shares-of-the-week-money-magazine",
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "category": "Sector Performance",
+    "tags": [
+      "sector performance",
+      "financial news",
+      "market update"
+    ],
+    "metaDescription": "The best-performing sectors this week include Utilities, up more than 2%, followed by Financials, up just under 2%, and Consumer Discretionary, up more than 1%.",
+    "excerpt": "The best-performing sectors this week include Utilities, up more than 2%, followed by Financials, up just under 2%, and Consumer Discretionary, up more than 1%. The worst-performing sectors include Information Technology and Materials, both down more than 1%, followed by Energy, down just under half",
+    "image": {
+      "src": "/images/article_thumb_3.jpg",
+      "alt": "The best and worst performing shares of the week | Money magazine"
+    },
+    "readingTime": 4
   },
   {
     "id": "the-best-and-worst-performing-shares-this-week-money-magazine",
@@ -1176,69 +1659,6 @@
     "readingTime": 3
   },
   {
-    "id": "federal-reserve-interest-rate-decision-september-26",
-    "type": "news",
-    "title": "Federal Reserve interest rate decision, September 26",
-    "slug": "federal-reserve-interest-rate-decision-september-26",
-    "date": "2026-12-08",
-    "displayDate": "December 8, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "On September 26, 2018, the Federal Reserve raised interest rates by 25 basis points to a target range of 2%-2.25%, marking the third hike that year. The decisio",
-    "excerpt": "On September 26, 2018, the Federal Reserve raised interest rates by 25 basis points to a target range of 2%-2.25%, marking the third hike that year. The decision was supported by all nine voting members of the Federal Open Market Committee (FOMC). The Fed's statement noted a strong economy with a st",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "Federal Reserve interest rate decision, September 26"
-    },
-    "readingTime": 4
-  },
-  {
-    "id": "federal-reserve-reveals-latest-interest-rate-decision-investmentnews",
-    "type": "news",
-    "title": "Federal Reserve reveals latest interest-rate decision - InvestmentNews",
-    "slug": "federal-reserve-reveals-latest-interest-rate-decision-investmentnews",
-    "date": "2026-12-08",
-    "displayDate": "December 8, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Federal Reserve has raised interest rates yet again, marking the 11th hike out of the past 12 meetings, raising the benchmark overnight rate 0.25% to the 5.",
-    "excerpt": "The Federal Reserve has raised interest rates yet again, marking the 11th hike out of the past 12 meetings, raising the benchmark overnight rate 0.25% to the 5.25%-5.50% range — its highest level in 22 years. Despite a pause last time out, the central bank continues its efforts to rein in inflation,",
-    "image": {
-      "src": "/images/article_thumb_5.jpg",
-      "alt": "Federal Reserve reveals latest interest-rate decision - InvestmentNews"
-    },
-    "readingTime": 4
-  },
-  {
-    "id": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
-    "type": "news",
-    "title": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub",
-    "slug": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
-    "date": "2026-12-08",
-    "displayDate": "December 8, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators including GDP, CPI inflation, unemployment",
-    "excerpt": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators including GDP, CPI inflation, unemployment rate, and nonfarm payroll, sourced from the Bureau of Labor Statistics (BLS) and the World Bank. The API includes endpoints for each of the",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "here-are-the-major-company-earnings-reports-coming-out-this-week",
     "type": "news",
     "title": "Here Are the Major Company Earnings Reports Coming Out This Week",
@@ -1298,69 +1718,6 @@
     "image": {
       "src": "/images/article_thumb_5.jpg",
       "alt": "Investment Strategy 2026 Portfolio Moves for a Changing Market"
-    },
-    "readingTime": 4
-  },
-  {
-    "id": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
-    "type": "news",
-    "title": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates",
-    "slug": "key-economic-data-releases-and-decisions-this-week-gdp-inflation-pmi-and-interes",
-    "date": "2026-12-08",
-    "displayDate": "December 8, 2026",
-    "category": "Economic Indicators",
-    "tags": [
-      "economic indicators",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "This week's key economic data releases and decisions include the Fed’s interest rate decision and press conference, the initial jobless claims report, the July ",
-    "excerpt": "This week's key economic data releases and decisions include the Fed’s interest rate decision and press conference, the initial jobless claims report, the July final S&P Global manufacturing PMI, and the July ISM manufacturing PMI in the U.S. Japan will see the release of the June monthly industrial",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "Key economic data releases and decisions this week: GDP, inflation, PMI, and interest rates"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "key-u-s-economic-data-releases-scheduled-for-this-week",
-    "type": "news",
-    "title": "Key U.S. Economic Data Releases Scheduled for This Week",
-    "slug": "key-u-s-economic-data-releases-scheduled-for-this-week",
-    "date": "2026-12-08",
-    "displayDate": "December 8, 2026",
-    "category": "Economic Indicators",
-    "tags": [
-      "economic indicators",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "This week's key U.S. economic data releases include the ISM Manufacturing PMI for January on Monday, the JOLTS Job Openings and Job Quits data for December on T",
-    "excerpt": "This week's key U.S. economic data releases include the ISM Manufacturing PMI for January on Monday, the JOLTS Job Openings and Job Quits data for December on Tuesday, and the ADP Employment Change, S&P Global Composite PMI Final, and ISM Services PMI for January on Wednesday. Thursday will see the ",
-    "image": {
-      "src": "/images/article_thumb_4.jpg",
-      "alt": "Key U.S. Economic Data Releases Scheduled for This Week"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "latest-news-the-federal-reserve-issues-statement-after-interest-rate-decision-ht",
-    "type": "news",
-    "title": "LATEST NEWS: The Federal Reserve Issues Statement After Interest Rate Decision! | Інсайти HTX",
-    "slug": "latest-news-the-federal-reserve-issues-statement-after-interest-rate-decision-ht",
-    "date": "2026-12-08",
-    "displayDate": "December 8, 2026",
-    "category": "Fed Policy",
-    "tags": [
-      "fed policy",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Federal Reserve has announced its long-awaited interest rate decision for September. The Federal Open Market Committee (FOMC) raised the benchmark interest ",
-    "excerpt": "The Federal Reserve has announced its long-awaited interest rate decision for September. The Federal Open Market Committee (FOMC) raised the benchmark interest rate by 25 basis points to a range of 3.75-4.00 percent. The decision was unanimous, with all 12 Committee members voting in favor and 0 aga",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "LATEST NEWS: The Federal Reserve Issues Statement After Interest Rate Decision! | Інсайти HTX"
     },
     "readingTime": 4
   },
@@ -2079,27 +2436,6 @@
     "readingTime": 3
   },
   {
-    "id": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
-    "type": "news",
-    "title": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News",
-    "slug": "global-markets-today-equities-in-us-europe-slip-oil-prices-rally-on-uncertainty-",
-    "date": "2026-12-07",
-    "displayDate": "December 7, 2026",
-    "category": "Global Markets",
-    "tags": [
-      "global markets",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "Global markets experienced declines in equities in the US and Europe, with the Dow Jones Industrial Average falling 217.4 points, the S&P 500 losing 44 points, ",
-    "excerpt": "Global markets experienced declines in equities in the US and Europe, with the Dow Jones Industrial Average falling 217.4 points, the S&P 500 losing 44 points, and the Nasdaq Composite dropping 169.70 points. European shares also fell, with the pan-European STOXX 600 index down 1.1%, Britain’s FTSE ",
-    "image": {
-      "src": "/images/article_thumb_2.jpg",
-      "alt": "Global markets today: Equities in US, Europe slip; oil prices rally on uncertainty over Middle East war | Stock Market News"
-    },
-    "readingTime": 3
-  },
-  {
     "id": "healthcare-and-technology-lead-tuesday-sector-performance-as-xlv-and-xlk-advance",
     "type": "news",
     "title": "Healthcare and Technology Lead Tuesday Sector Performance as XLV and XLK Advance",
@@ -2499,27 +2835,6 @@
     "readingTime": 5
   },
   {
-    "id": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
-    "type": "news",
-    "title": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts",
-    "slug": "openecon-u-s-inflation-jobs-rates-and-housing-charts",
-    "date": "2026-12-06",
-    "displayDate": "December 6, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "According to OpenEcon, the U.S. inflation rate (CPI) in September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds r",
-    "excerpt": "According to OpenEcon, the U.S. inflation rate (CPI) in September 2026 was 3.4%, the unemployment rate was 4.2%, nonfarm payrolls were 159,044K, the Fed funds rate was 3.75%, the 10-year Treasury yield was 5.00%, and real GDP growth was 2.2%. The sources also mention that OpenEcon retrieves its data",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "OpenEcon — U.S. Inflation, Jobs, Rates and Housing Charts"
-    },
-    "readingTime": 4
-  },
-  {
     "id": "s-p-500-today-is-the-us-stock-market-rally-still-intact",
     "type": "news",
     "title": "S&P 500 Today: Is the US Stock Market Rally Still Intact?",
@@ -2663,27 +2978,6 @@
     "image": {
       "src": "/images/article_thumb_1.jpg",
       "alt": "After the Bell: No S&P 500 Earnings, Illumina and Evergy Lead After-Hours Gains — WiseView"
-    },
-    "readingTime": 3
-  },
-  {
-    "id": "bitcoin-price-analysis-today-key-resistance-at-113-6k-looms",
-    "type": "news",
-    "title": "Bitcoin Price Analysis Today: Key Resistance at $113.6K Looms",
-    "slug": "bitcoin-price-analysis-today-key-resistance-at-113-6k-looms",
-    "date": "2026-12-05",
-    "displayDate": "December 5, 2026",
-    "category": "Crypto",
-    "tags": [
-      "crypto",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "As of August 28, 2025, Bitcoin's current price is $113,170, marking a 1.62% increase over the past 24 hours and a weekly recovery of 4.1% from the $108.8K lows.",
-    "excerpt": "As of August 28, 2025, Bitcoin's current price is $113,170, marking a 1.62% increase over the past 24 hours and a weekly recovery of 4.1% from the $108.8K lows. The cryptocurrency remains 9% below its August all-time high of $124,533. Technical analysis indicates immediate resistance at $113.6K, sec",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "Bitcoin Price Analysis Today: Key Resistance at $113.6K Looms"
     },
     "readingTime": 3
   },
@@ -3043,27 +3337,6 @@
       "alt": "Bitcoin Price Today: BTC Nears $72K as Crypto Market Gains Momentum"
     },
     "readingTime": 3
-  },
-  {
-    "id": "cpi-home-u-s-bureau-of-labor-statistics",
-    "type": "news",
-    "title": "CPI Home : U.S. Bureau of Labor Statistics",
-    "slug": "cpi-home-u-s-bureau-of-labor-statistics",
-    "date": "2026-12-04",
-    "displayDate": "December 4, 2026",
-    "category": "Economic Data",
-    "tags": [
-      "economic data",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The Consumer Price Index (CPI) for all items in September 2026 rose 3.7 percent over the year, not seasonally adjusted. The 12-month percentage change for vario",
-    "excerpt": "The Consumer Price Index (CPI) for all items in September 2026 rose 3.7 percent over the year, not seasonally adjusted. The 12-month percentage change for various categories in September 2026 includes: all items at 3.7%, food at 2.5%, food at home at 1.8%, fruits and vegetables at 3.7%, energy at 20",
-    "image": {
-      "src": "/images/article_thumb_1.jpg",
-      "alt": "CPI Home : U.S. Bureau of Labor Statistics"
-    },
-    "readingTime": 4
   },
   {
     "id": "cryptocurrency-news-today-bitcoin-ethereum-maintaining-bullish-run",
@@ -3568,27 +3841,6 @@
       "alt": "S&P 500 Stock Market Today: S&P 500 Slips as Tech Stocks Decline While Healthcare and Financial Shares Limit Wall Street Losses | Here's What Investors Should Watch"
     },
     "readingTime": 3
-  },
-  {
-    "id": "s-p-500-today-live-s-p-500-index-slightly-up-amid-macro-headwinds-sector-split-c",
-    "type": "news",
-    "title": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More",
-    "slug": "s-p-500-today-live-s-p-500-index-slightly-up-amid-macro-headwinds-sector-split-c",
-    "date": "2026-12-03",
-    "displayDate": "December 3, 2026",
-    "category": "Market Analysis",
-    "tags": [
-      "market analysis",
-      "financial news",
-      "market update"
-    ],
-    "metaDescription": "The S&P 500 today is slightly up, sitting at 7,814.65, just below its all-time 52-week high of 7,844.52 established on October 6, 2026. The index's performance ",
-    "excerpt": "The S&P 500 today is slightly up, sitting at 7,814.65, just below its all-time 52-week high of 7,844.52 established on October 6, 2026. The index's performance is heavily reliant on a small handful of AI heavyweights, with more than 4 in 10 stocks inside the index actually lower. Elevated energy cos",
-    "image": {
-      "src": "/images/article_thumb_3.jpg",
-      "alt": "S&P 500 Today LIVE: S&P 500 Index Slightly Up Amid Macro Headwinds & Sector Split - Check Key Drivers, Market Snapshot, Why S&P Up, What Investors Should Know & More"
-    },
-    "readingTime": 4
   },
   {
     "id": "s-p-500-us-stock-market-surges-today-as-oil-plunge-lifts-sentiment-fxempire",

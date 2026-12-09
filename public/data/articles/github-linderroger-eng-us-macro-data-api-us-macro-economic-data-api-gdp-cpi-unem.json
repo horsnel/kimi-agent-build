@@ -3,8 +3,8 @@
   "type": "news",
   "title": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub",
   "slug": "github-linderroger-eng-us-macro-data-api-us-macro-economic-data-api-gdp-cpi-unem",
-  "date": "2026-12-08",
-  "displayDate": "December 8, 2026",
+  "date": "2026-12-09",
+  "displayDate": "December 9, 2026",
   "author": "Sigma Capital",
   "category": "Economic Data",
   "tags": [
@@ -12,36 +12,36 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators including GDP, CPI inflation, unemployment",
-  "excerpt": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators including GDP, CPI inflation, unemployment rate, and nonfarm payroll, sourced from the Bureau of Labor Statistics (BLS) and the World Bank. The API includes endpoints for each of the",
+  "metaDescription": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators, including GDP, CPI inflation, unemploymen",
+  "excerpt": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators, including GDP, CPI inflation, unemployment rate, and nonfarm payroll, sourced from the Bureau of Labor Statistics (BLS) and the World Bank. The API includes endpoints for each of th",
   "content": {
-    "introduction": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators including GDP, CPI inflation, unemployment rate, and nonfarm payroll, sourced from the Bureau of Labor Statistics (BLS) and the World Bank. The API includes endpoints for each of these data types and a combined snapshot endpoint. It offers four pricing tiers: BASIC ($0/mo for 100 requests), PRO ($9/mo for 1,000 requests), ULTRA ($29/mo for 10,000 requests), and MEGA ($99/mo for 100,000 requests). Data from BLS is in the Public Domain, while GDP data from the World Bank is under CC BY 4.0. No API key is required for the BASIC tier.",
+    "introduction": "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators, including GDP, CPI inflation, unemployment rate, and nonfarm payroll, sourced from the Bureau of Labor Statistics (BLS) and the World Bank. The API includes endpoints for each of these indicators, as well as a combined macro snapshot and interactive documentation. The BLS API mentioned in the mcpmarket.com source also offers access to CPI, unemployment, and payroll data, with a free v2 key allowing 500 requests per day. The sources do not provide specific details on the availability of the linderroger-eng/us-macro-data-api beyond its GitHub repository.",
     "body": [
-      "| Method | Endpoint | Description |\n---\n| GET | `/` | API info + endpoint index |\n| GET | `/health` | Health check `{status, timestamp}` |\n| GET | `/ping` | Lightweight ping `{pong: true}` |\n| GET | `/gdp` | US GDP from World Bank |\n| GET | `/inflation` | US CPI (inflation) from BLS |\n| GET | `/unemployment` | US unemployment rate from BLS |\n| GET | `/jobs` | US nonfarm payroll from BLS |\n| GET | `/indicators` | Combined macro snapshot (all 4 in one call) | [...] Real-time US macroeconomic indicators via a clean REST API. GDP, CPI inflation, unemployment rate, and nonfarm payroll — all in one place, sourced directly from the Bureau of Labor Statistics (BLS) and the World Bank. No API key required.\n\n`# Install dependencies pip install -r requirements.txt # Run locally uvicorn main:app --reload --port 8000 # Try it curl [...] | Tier | Price | Requests / Month | Features |\n------|\n| BASIC | $0 | 100 | All endpoints, public data |\n| PRO | $9/mo | 1,000 | All endpoints + priority support |\n| ULTRA | $29/mo | 10,000 | All endpoints + SLA |\n| MEGA | $99/mo | 100,000 | All endpoints + dedicated support |\n\n| Source | Data | License |\n---\n| Bureau of Labor Statistics (BLS) | CPI, Unemployment, Payroll | Public Domain (US Government) |\n| World Bank Open Data | GDP (NY.GDP.MKTP.CD) | CC BY 4.0 |",
-      "| Method | Endpoint | Description |\n---\n| GET | `/` | API info + endpoint index |\n| GET | `/health` | Health check `{status, timestamp}` |\n| GET | `/ping` | Lightweight ping `{pong: true}` |\n| GET | `/gdp` | US GDP from World Bank |\n| GET | `/inflation` | US CPI (inflation) from BLS |\n| GET | `/unemployment` | US unemployment rate from BLS |\n| GET | `/jobs` | US nonfarm payroll from BLS |\n| GET | `/indicators` | Combined macro snapshot (all 4 in one call) | [...] | Tier | Price | Requests / Month | Features |\n------|\n| BASIC | $0 | 100 | All endpoints, public data |\n| PRO | $9/mo | 1,000 | All endpoints + priority support |\n| ULTRA | $29/mo | 10,000 | All endpoints + SLA |\n| MEGA | $99/mo | 100,000 | All endpoints + dedicated support |\n\n| Source | Data | License |\n---\n| Bureau of Labor Statistics (BLS) | CPI, Unemployment, Payroll | Public Domain (US Government) |\n| World Bank Open Data | GDP (NY.GDP.MKTP.CD) | CC BY 4.0 | [...] Real-time US macroeconomic indicators via a clean REST API. GDP, CPI inflation, unemployment rate, and nonfarm payroll — all in one place, sourced directly from the Bureau of Labor Statistics (BLS) and the World Bank. No API key required.\n\n`# Install dependencies pip install -r requirements.txt # Run locally uvicorn main:app --reload --port 8000 # Try it curl",
-      "Real rows returned by this API on 2026-11-09 for the request shown.\n\n## What it returns\n\nThe headline US macro numbers, straight from the agencies that publish them: the Bureau of Labor Statistics and the Bureau of Economic Analysis. Each value comes with its change from the prior period, its year-over-year change, and the exact time it was released. [...] ### Example\n\n`curl -X POST  \\ -H \"X-API-Key: YOUR_KEY\" \\ -H \"Content-Type: application/json\" \\ -d '{\"indicators\": [\"cpi\", \"cpi_core\", \"payrolls\", \"unemployment_rate\", \"gdp_growth\", \"pce_core_price\"], \"dateFrom\": \"\", \"maxItems\": 20}'`\n\n### Response\n\n`{\"count\": 20, \"truncated\": false, \"seconds\": 1.4, \"items\": [ { ... } ]}`\n\nEach call returns up to 500 items. Records that fail validation or are not found are flagged in the items and not charged.\n\n## Pricing [...] Use it to: - pull the latest CPI, payrolls or core PCE print the moment it is out - build inflation and labor dashboards without stitching agency files together - backtest macro surprises against release timestamps\n\nOne row per indicator per period:"
+      "Real-time US macroeconomic indicators via a clean REST API. GDP, CPI inflation, unemployment rate, and nonfarm payroll — all in one place, sourced directly from the Bureau of Labor Statistics (BLS) and the World Bank. No API key required.\n\n`# Install dependencies pip install -r requirements.txt # Run locally uvicorn main:app --reload --port 8000 # Try it curl http://localhost:8000/indicators` [...] \n| Method | Endpoint | Description |\n|---|---|---|\n| GET | `/` | API info + endpoint index |\n| GET | `/health` | Health check `{status, timestamp}` |\n| GET | `/ping` | Lightweight ping `{pong: true}` |\n| GET | `/gdp` | US GDP from World Bank |\n| GET | `/inflation` | US CPI (inflation) from BLS |\n| GET | `/unemployment` | US unemployment rate from BLS | [...] \n| GET | `/jobs` | US nonfarm payroll from BLS |\n| GET | `/indicators` | Combined macro snapshot (all 4 in one call) |\n| GET | `/country/{code}/gdp` | GDP for any World Bank country code |\n| GET | `/docs` | Interactive Swagger UI |\n| GET | `/redoc` | ReDoc API reference |",
+      "# US Economic Data\n## Key Features\n01Fetch any BLS time series by series ID\n\n02Obtain US non-farm payroll employment by industry\n\n030 GitHub stars\n\n04Access US Consumer Price Index for All Urban Consumers (CPI)\n\n05Retrieve US civilian unemployment rate over time\n\n## Use Cases\n\n01Integrate economic data into financial models and analyses\n\n02Support economic research and policy analysis with BLS data\n\n03Power dashboards and visualizations with current US economic indicators",
+      "| API | Description | Free access | Rate limit | Notes |\n|---|---|---|---|---|\n| BLS (Bureau of Labor Statistics) | CPI, unemployment, payrolls, wages, JOLTS and any other BLS series by ID | All data, with a free v2 key | Published (keyed): 50 requests per 10 s, 500 per day | The daily cap is the binding limit. Multiple series IDs can be batched into one request. |"
     ],
     "keyTakeaways": [
-      "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators in",
-      "| Method | Endpoint | Description |\n---\n| GET | `/` | API info + endpoint index |\n| GET | `/health` | Health check `{sta",
-      "| Method | Endpoint | Description |\n---\n| GET | `/` | API info + endpoint index |\n| GET | `/health` | Health check `{sta"
+      "The GitHub repository linderroger-eng/us-macro-data-api provides a REST API for real-time US macroeconomic indicators, i",
+      "Real-time US macroeconomic indicators via a clean REST API. GDP, CPI inflation, unemployment rate, and nonfarm payroll —",
+      "# US Economic Data\n## Key Features\n01Fetch any BLS time series by series ID\n\n02Obtain US non-farm payroll employment by "
     ],
     "source": "github.com",
     "sourceUrl": "https://github.com/linderroger-eng/us-macro-data-api"
   },
-  "readingTime": 4,
-  "updatedAt": "2026-12-08T06:00:14.354Z",
+  "readingTime": 3,
+  "updatedAt": "2026-12-09T10:25:33.267Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_5.jpg",
+      "src": "/images/article_thumb_6.jpg",
       "alt": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub"
     },
     "hero": {
-      "src": "/images/article_thumb_2.jpg",
+      "src": "/images/article_thumb_5.jpg",
       "alt": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub"
     },
     "mid": {
-      "src": "/images/article_thumb_1.jpg",
+      "src": "/images/article_thumb_4.jpg",
       "alt": "GitHub - linderroger-eng/us-macro-data-api: US Macro Economic Data API — GDP, CPI, unemployment, payroll via BLS + World Bank · GitHub"
     }
   },
