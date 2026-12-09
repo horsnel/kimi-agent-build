@@ -3,8 +3,8 @@
   "type": "news",
   "title": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify",
   "slug": "us-economic-data-api-cpi-jobs-gdp-pce-from-bls-bea-apify",
-  "date": "2026-12-08",
-  "displayDate": "December 8, 2026",
+  "date": "2026-12-09",
+  "displayDate": "December 9, 2026",
   "author": "Sigma Capital",
   "category": "Economic Indicators",
   "tags": [
@@ -12,41 +12,41 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "The sources provide details on the US Economic Data API, including CPI, Jobs, GDP, and PCE from BLS and BEA. The CPI-U less food and energy, SA (cpi_core) had a",
-  "excerpt": "The sources provide details on the US Economic Data API, including CPI, Jobs, GDP, and PCE from BLS and BEA. The CPI-U less food and energy, SA (cpi_core) had a value of 338.896 for September 2026, with a monthly change of 1.131 and a year-over-year change of 3.1%. The API offers pricing at $0.50 pe",
+  "metaDescription": "The sources provide details on the US Economic Data API from Apify, which includes CPI, Jobs, GDP, and PCE data from BLS and BEA. The API offers indicators such",
+  "excerpt": "The sources provide details on the US Economic Data API from Apify, which includes CPI, Jobs, GDP, and PCE data from BLS and BEA. The API offers indicators such as CPI-U all items, SA, CPI-U less food and energy, SA, and Personal consumption expenditures, SAAR, among others. The data includes percen",
   "content": {
-    "introduction": "The sources provide details on the US Economic Data API, including CPI, Jobs, GDP, and PCE from BLS and BEA. The CPI-U less food and energy, SA (cpi_core) had a value of 338.896 for September 2026, with a monthly change of 1.131 and a year-over-year change of 3.1%. The API offers pricing at $0.50 per 1,000 values and is maintained by Pushbuild Data, with no ratings or user activity noted. The sources do not provide a definitive answer to any specific question beyond what is listed.",
+    "introduction": "The sources provide details on the US Economic Data API from Apify, which includes CPI, Jobs, GDP, and PCE data from BLS and BEA. The API offers indicators such as CPI-U all items, SA, CPI-U less food and energy, SA, and Personal consumption expenditures, SAAR, among others. The data includes percent changes, changes from the prior period, year-over-year changes, and exact release timestamps. The pricing for accessing 1,000 values is $0.50. The sources do not provide specific current figures for CPI, Jobs, GDP, or PCE as of today's date.",
     "body": [
-      "| key | indicator | source series | release |\n------|\n| `cpi` | CPI-U all items, SA | BLS `CUSR0000SA0` | CPI |\n| `cpi_core` | CPI-U less food and energy, SA | BLS `CUSR0000SA0L1E` | CPI |\n| `cpi_nsa` | CPI-U all items, NSA | BLS `CUUR0000SA0` | CPI |\n| `cpi_core_nsa` | CPI-U less food and energy, NSA | BLS `CUUR0000SA0L1E` | CPI |\n| `cpi_food` | CPI-U food, SA | BLS `CUSR0000SAF1` | CPI |\n| `cpi_energy` | CPI-U energy, SA | BLS `CUSR0000SA0E` | CPI | [...] | `jolts_hires` | JOLTS hires, total nonfarm, SA | BLS `JTS000000000000000HIL` | JOLTS |\n| `gdp_growth` | Real GDP, % change at annual rate, SA | BEA `A191RL` | GDP |\n| `gdp_real` | Real GDP, chained 2017 dollars, SAAR | BEA `A191RX` | GDP |\n| `pce_price` | PCE price index | BEA `DPCERG` | Personal Income and Outlays |\n| `pce_core_price` | Core PCE price index (ex food and energy) | BEA `DPCCRG` | Personal Income and Outlays | [...] ```\n{\"indicator\": \"cpi_core\", \"label\": \"CPI-U less food and energy, SA\", \"agency\": \"BLS\", \"seriesId\": \"CUSR0000SA0L1E\", \"release\": \"CPI\", \"frequency\": \"monthly\", \"period\": \"2026-09\", \"periodStart\": \"2026-09-01\", \"value\": 338.896, \"units\": \"index 1982-84=100\", \"change\": 1.131, \"pctChange\": 0.335, \"pctChangeYoY\": 3.1, \"releasedAt\": \"2026-10-14T12:30:00Z\", \"sourceUpdatedAt\": \"2026-10-14T12:30:00Z\", \"isLatest\": true}\n```",
-      "US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nPricing\n\n$0.50 / 1,000 values\n\nGo to Apify Store\n\n# US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nLatest official US macro numbers from BLS and BEA: CPI and core CPI with components, nonfarm payrolls, unemployment, wages, PPI, JOLTS, GDP, PCE and core PCE, with month-over-month and year-over-year changes and exact release timestamps.\n\nPricing\n\n$0.50 / 1,000 values\n\nRating\n\n0.0\n\n(0)\n\nDeveloper\n\nPushbuild Data\n\nPushbuild DataMaintained by Community [...] Actor stats\n\n0\n\nBookmarked\n\n2\n\nTotal users\n\n1\n\nMonthly active users\n\na month ago\n\nLast modified\n\nFeatures\n\nShare",
-      "US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nPricing\n\n$0.50 / 1,000 values\n\nGo to Apify Store\n\n# US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nLatest official US macro numbers from BLS and BEA: CPI and core CPI with components, nonfarm payrolls, unemployment, wages, PPI, JOLTS, GDP, PCE and core PCE, with month-over-month and year-over-year changes and exact release timestamps.\n\nPricing\n\n$0.50 / 1,000 values\n\nRating\n\n0.0\n\n(0)\n\nDeveloper\n\nPushbuild Data\n\nPushbuild DataMaintained by Community [...] Actor stats\n\n0\n\nBookmarked\n\n2\n\nTotal users\n\n1\n\nMonthly active users\n\na month ago\n\nLast modified\n\nFeatures\n\nShare"
+      "# US Economic Data Releases: CPI, Jobs, GDP, PCE\n## Indicators\n| key | indicator | source series | release |\n|---|---|---|---|\n| `cpi` | CPI-U all items, SA | BLS `CUSR0000SA0` | CPI |\n| `cpi_core` | CPI-U less food and energy, SA | BLS `CUSR0000SA0L1E` | CPI |\n| `cpi_nsa` | CPI-U all items, NSA | BLS `CUUR0000SA0` | CPI |\n| `cpi_core_nsa` | CPI-U less food and energy, NSA | BLS `CUUR0000SA0L1E` | CPI |\n| `cpi_food` | CPI-U food, SA | BLS `CUSR0000SAF1` | CPI | [...] \n| `pce_core_price` | Core PCE price index (ex food and energy) | BEA `DPCCRG` | Personal Income and Outlays |\n| `personal_income` | Personal income, SAAR | BEA `A065RC` | Personal Income and Outlays |\n| `pce_nominal` | Personal consumption expenditures, SAAR | BEA `DPCERC` | Personal Income and Outlays |\n| `saving_rate` | Personal saving rate | BEA `A072RC` | Personal Income and Outlays | [...] \n## Output\n- pctChange / pctChangeYoY: percent changes for index and dollar series\n- change: change from the prior period (thousands of jobs for payrolls, percentage points for rates)\n- changeYoY: year-over-year change in percentage points for rates\n- releasedAt: when the agency published that period (BLS release calendar; BEA file publication time for the latest period)\nValues are the current published figures, including later revisions. Pair with the US Economic Calendar API for upcoming release dates.",
+      "US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nPricing\n\n$0.50 / 1,000 values\n\nGo to Apify Store\n\n# US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nLatest official US macro numbers from BLS and BEA: CPI and core CPI with components, nonfarm payrolls, unemployment, wages, PPI, JOLTS, GDP, PCE and core PCE, with month-over-month and year-over-year changes and exact release timestamps.\n\nPricing\n\n$0.50 / 1,000 values\n\nRating\n\n0.0\n\n(0)\n\nDeveloper\n\nPushbuild Data [...] \n\nPushbuild DataMaintained by Community\n\nActor stats\n\n0\n\nBookmarked\n\n2\n\nTotal users\n\n1\n\nMonthly active users\n\na month ago\n\nLast modified\n\nFeatures\n\nShare",
+      "US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nPricing\n\n$0.50 / 1,000 values\n\nGo to Apify Store\n\n# US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nLatest official US macro numbers from BLS and BEA: CPI and core CPI with components, nonfarm payrolls, unemployment, wages, PPI, JOLTS, GDP, PCE and core PCE, with month-over-month and year-over-year changes and exact release timestamps.\n\nPricing\n\n$0.50 / 1,000 values\n\nRating\n\n0.0\n\n(0)\n\nDeveloper\n\nPushbuild Data [...] \n\nPushbuild DataMaintained by Community\n\nActor stats\n\n0\n\nBookmarked\n\n2\n\nTotal users\n\n1\n\nMonthly active users\n\na month ago\n\nLast modified\n\nFeatures\n\nShare"
     ],
     "keyTakeaways": [
-      "The sources provide details on the US Economic Data API, including CPI, Jobs, GDP, and PCE from BLS and BEA. The CPI-U l",
-      "| key | indicator | source series | release |\n------|\n| `cpi` | CPI-U all items, SA | BLS `CUSR0000SA0` | CPI |\n| `cpi_c",
+      "The sources provide details on the US Economic Data API from Apify, which includes CPI, Jobs, GDP, and PCE data from BLS",
+      "# US Economic Data Releases: CPI, Jobs, GDP, PCE\n## Indicators\n| key | indicator | source series | release |\n|---|---|--",
       "US Economic Data Releases: CPI, Jobs, GDP, PCE\n\nPricing\n\n$0.50 / 1,000 values\n\nGo to Apify Store\n\n# US Economic Data Rel"
     ],
     "source": "apify.com",
     "sourceUrl": "https://apify.com/pushbuild/us-economic-releases"
   },
   "readingTime": 3,
-  "updatedAt": "2026-12-08T10:21:21.131Z",
+  "updatedAt": "2026-12-09T03:23:52.597Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_3.jpg",
+      "src": "/images/article_thumb_6.jpg",
       "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
     },
     "hero": {
-      "src": "/images/article_thumb_3.jpg",
+      "src": "/images/article_thumb_1.jpg",
       "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
     },
     "mid": {
-      "src": "/images/article_thumb_5.jpg",
+      "src": "/images/article_thumb_1.jpg",
       "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
     }
   },
   "image": {
-    "src": "/images/article_thumb_5.jpg",
+    "src": "/images/article_thumb_2.jpg",
     "alt": "US Economic Data API: CPI, Jobs, GDP, PCE from BLS & BEA · Apify"
   }
 }
