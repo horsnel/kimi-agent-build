@@ -5,29 +5,29 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 1.39,
-        "actual": 2.99
+        "estimate": 1.95,
+        "actual": 1.52
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 2.89,
-        "actual": 1.49
+        "estimate": 1.54,
+        "actual": 1.58
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 1.65,
-        "actual": 2.03
+        "estimate": 2.72,
+        "actual": 2.04
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 1.24,
-        "actual": 1.28
+        "estimate": 2.94,
+        "actual": 2.73
       }
     ],
-    "whisperNumber": 2.3,
-    "consensusEPS": 1.91,
+    "whisperNumber": 3.38,
+    "consensusEPS": 3.71,
     "sentiment": "Bullish",
-    "beatRate": 78
+    "beatRate": 64
   },
   {
     "ticker": "MSFT",
@@ -35,27 +35,27 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 1.06,
-        "actual": 2.84
+        "estimate": 2.4,
+        "actual": 1.42
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 2.15,
-        "actual": 1.32
+        "estimate": 2.72,
+        "actual": 2.73
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 1.21,
-        "actual": 2.09
+        "estimate": 2.42,
+        "actual": 1.69
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 1.66,
-        "actual": 2.71
+        "estimate": 2.88,
+        "actual": 1.38
       }
     ],
-    "whisperNumber": 3.59,
-    "consensusEPS": 4.16,
+    "whisperNumber": 4.08,
+    "consensusEPS": 2.03,
     "sentiment": "Neutral",
     "beatRate": 83
   },
@@ -65,29 +65,29 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 1.56,
-        "actual": 2.7
+        "estimate": 2.23,
+        "actual": 2.41
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 2.35,
-        "actual": 2.64
+        "estimate": 2.7,
+        "actual": 1.12
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 1.44,
-        "actual": 2.76
+        "estimate": 1.16,
+        "actual": 2.92
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 1.45,
-        "actual": 2.79
+        "estimate": 2.94,
+        "actual": 2.21
       }
     ],
-    "whisperNumber": 1.64,
-    "consensusEPS": 1.74,
-    "sentiment": "Bullish",
-    "beatRate": 67
+    "whisperNumber": 2.61,
+    "consensusEPS": 1.84,
+    "sentiment": "Neutral",
+    "beatRate": 69
   },
   {
     "ticker": "AMZN",
@@ -95,29 +95,29 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 2.3,
-        "actual": 2.68
+        "estimate": 1.19,
+        "actual": 2.7
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 2.16,
-        "actual": 1.95
+        "estimate": 2.88,
+        "actual": 1.75
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 1.63,
-        "actual": 1.81
+        "estimate": 1.95,
+        "actual": 2.86
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 2.2,
-        "actual": 1.22
+        "estimate": 2.71,
+        "actual": 1.7
       }
     ],
-    "whisperNumber": 2.75,
-    "consensusEPS": 2.44,
-    "sentiment": "Bullish",
-    "beatRate": 87
+    "whisperNumber": 2.01,
+    "consensusEPS": 4.04,
+    "sentiment": "Neutral",
+    "beatRate": 92
   },
   {
     "ticker": "META",
@@ -125,27 +125,27 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 2.03,
-        "actual": 2.6
+        "estimate": 2.7,
+        "actual": 1.57
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 2.24,
-        "actual": 2.03
+        "estimate": 1.29,
+        "actual": 1.23
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 2.03,
-        "actual": 2.99
+        "estimate": 1.07,
+        "actual": 2.6
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 2.98,
-        "actual": 2.09
+        "estimate": 2.3,
+        "actual": 2.84
       }
     ],
-    "whisperNumber": 3.41,
-    "consensusEPS": 4.16,
+    "whisperNumber": 4.49,
+    "consensusEPS": 2.17,
     "sentiment": "Bullish",
     "beatRate": 83
   },
@@ -155,29 +155,29 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 1.09,
-        "actual": 2.59
+        "estimate": 2.32,
+        "actual": 2
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 1.55,
-        "actual": 1.52
+        "estimate": 2.16,
+        "actual": 1.87
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 1.13,
-        "actual": 2.23
+        "estimate": 1.28,
+        "actual": 1.58
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 1.99,
-        "actual": 2.44
+        "estimate": 1.59,
+        "actual": 2.92
       }
     ],
-    "whisperNumber": 3.95,
-    "consensusEPS": 4.32,
+    "whisperNumber": 1.61,
+    "consensusEPS": 2.83,
     "sentiment": "Bullish",
-    "beatRate": 87
+    "beatRate": 67
   },
   {
     "ticker": "NVDA",
@@ -185,27 +185,27 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 1.34,
-        "actual": 2.16
+        "estimate": 1.2,
+        "actual": 2.48
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 1.3,
-        "actual": 3.09
+        "estimate": 1.98,
+        "actual": 1.96
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 2.14,
-        "actual": 2.75
+        "estimate": 1.6,
+        "actual": 3.07
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 2.32,
-        "actual": 2.76
+        "estimate": 1.87,
+        "actual": 2.71
       }
     ],
-    "whisperNumber": 2.93,
-    "consensusEPS": 1.65,
+    "whisperNumber": 2.98,
+    "consensusEPS": 1.58,
     "sentiment": "Bullish",
     "beatRate": 61
   },
@@ -215,28 +215,28 @@
     "epsHistory": [
       {
         "quarter": "Q1 2025",
-        "estimate": 2.1,
-        "actual": 1.15
+        "estimate": 1.83,
+        "actual": 1.84
       },
       {
         "quarter": "Q2 2025",
-        "estimate": 1.05,
-        "actual": 2.86
+        "estimate": 1.14,
+        "actual": 2.35
       },
       {
         "quarter": "Q3 2025",
-        "estimate": 2.63,
-        "actual": 2.48
+        "estimate": 1.89,
+        "actual": 2.77
       },
       {
         "quarter": "Q4 2025",
-        "estimate": 1.89,
-        "actual": 1.51
+        "estimate": 2.05,
+        "actual": 1.92
       }
     ],
-    "whisperNumber": 2.05,
-    "consensusEPS": 2.63,
-    "sentiment": "Bullish",
-    "beatRate": 73
+    "whisperNumber": 2.73,
+    "consensusEPS": 2.04,
+    "sentiment": "Neutral",
+    "beatRate": 61
   }
 ]
