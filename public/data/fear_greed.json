@@ -1,37 +1,37 @@
 {
   "currentValue": 50,
   "currentLabel": "Neutral",
-  "oneWeekAgo": 50,
-  "oneMonthAgo": 41,
-  "oneYearAgo": 45,
+  "oneWeekAgo": 52,
+  "oneMonthAgo": 51,
+  "oneYearAgo": 52,
   "components": [
     {
       "label": "Stock Price Momentum",
-      "value": 49
+      "value": 59
     },
     {
       "label": "Stock Price Strength",
-      "value": 42
-    },
-    {
-      "label": "Market Volatility",
-      "value": 51
-    },
-    {
-      "label": "Safe Haven Demand",
       "value": 44
     },
     {
+      "label": "Market Volatility",
+      "value": 41
+    },
+    {
+      "label": "Safe Haven Demand",
+      "value": 58
+    },
+    {
       "label": "Junk Bond Demand",
-      "value": 55
+      "value": 49
     },
     {
       "label": "Market Breadth",
-      "value": 50
+      "value": 59
     },
     {
       "label": "Put/Call Ratio",
-      "value": 42
+      "value": 52
     }
   ]
 }
