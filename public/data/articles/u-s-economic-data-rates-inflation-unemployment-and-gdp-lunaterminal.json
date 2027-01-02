@@ -3,8 +3,8 @@
   "type": "news",
   "title": "U.S. economic data: rates, inflation, unemployment and GDP | LunaTerminal",
   "slug": "u-s-economic-data-rates-inflation-unemployment-and-gdp-lunaterminal",
-  "date": "2027-01-01",
-  "displayDate": "January 1, 2027",
+  "date": "2027-01-02",
+  "displayDate": "January 2, 2027",
   "author": "Sigma Capital",
   "category": "Economic Data",
   "tags": [
@@ -12,17 +12,17 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "The sources provide the following U.S. economic data: the effective federal funds rate is 3.88% as of 2026-10-01, the 10-Year Treasury Constant Maturity Rate is",
-  "excerpt": "The sources provide the following U.S. economic data: the effective federal funds rate is 3.88% as of 2026-10-01, the 10-Year Treasury Constant Maturity Rate is 5.13% as of 2026-10-01, inflation measured by the Consumer Price Index for All Urban Consumers is 2.95% as of 2024-01-01, the unemployment ",
+  "metaDescription": "The U.S. economic data from LunaTerminal shows the effective federal funds rate at 3.88% as of 2026-10-01, the 10-year Treasury yield at 5.13% as of 2026-10-01,",
+  "excerpt": "The U.S. economic data from LunaTerminal shows the effective federal funds rate at 3.88% as of 2026-10-01, the 10-year Treasury yield at 5.13% as of 2026-10-01, the inflation rate at 2.95% as of 2024-01-01, the unemployment rate at 4.1% as of 2026-10-01, the Consumer Price Index at 337.48 (index 198",
   "content": {
-    "introduction": "The sources provide the following U.S. economic data: the effective federal funds rate is 3.88% as of 2026-10-01, the 10-Year Treasury Constant Maturity Rate is 5.13% as of 2026-10-01, inflation measured by the Consumer Price Index for All Urban Consumers is 2.95% as of 2024-01-01, the unemployment rate is 4.1% as of 2026-10-01, the Real Gross Domestic Product is 24,665.2 (billions of chained 2017 dollars) as of 2026-07-01. Additionally, the sources indicate that real GDP grew at a 4.3% annual rate in the third quarter of 2026, revised up from 3.4%, and the unemployment rate slipped to 4.0% in November 2026. The PCE inflation was 3.8% over the year to October.",
+    "introduction": "The U.S. economic data from LunaTerminal shows the effective federal funds rate at 3.88% as of 2026-10-01, the 10-year Treasury yield at 5.13% as of 2026-10-01, the inflation rate at 2.95% as of 2024-01-01, the unemployment rate at 4.1% as of 2026-10-01, the Consumer Price Index at 337.48 (index 1982-1984=100) as of 2026-10-01, and the Real Gross Domestic Product at 24,665.2 (billions of chained 2017 dollars) as of 2026-07-01. The sources also indicate that the U.S. economy grew at a 4.3% annual rate in the third quarter of 2026, revised up from 3.4%, while the unemployment rate slipped to 4.0% in November 2026",
     "body": [
       "# U.S. economic data: rates, inflation, unemployment and GDP\nU.S. economic data from FRED: the fed funds rate, the 10-year Treasury yield, inflation, unemployment, CPI and GDP, charted over one to ten years. [...] \n\n## Latest readings\n## Explore markets\n\n- Effective Federal Funds Rate: 3.88%, 2026-10-01\n- 10-Year Treasury Constant Maturity Rate: 5.13%, 2026-10-01\n- Inflation - US Consumer Prices: 2.95%, 2024-01-01\n- Unemployment Rate: 4.1%, 2026-10-01\n- Consumer Price Index for All Urban Consumers: 337.48 (index 1982-1984=100), 2026-10-01\n- Real Gross Domestic Product: 24,665.2 (billions of chained 2017 dollars), 2026-07-01 [...] \nSource: FRED, Federal Reserve Bank of St. Louis.\n\nMarket data can be delayed; check dates before relying on a figure. Answers are research, not financial advice.",
       "# LunaTerminal\n## Tools (22)\nAs the server describes them. The labels are the server's own: it says whether each tool only reads or can change things.\n- get\\_economic\\_seriesA U.S. economic series from FRED: fedfunds (effective fed funds rate), treasury10y, inflation, unemployment, cpi or gdp. Returns the latest value, its date and recent history.Read-only\n- get\\_treasury\\_yield\\_curveThe latest U.S. Treasury daily par yield curve, from 1 month to 30 years.Read-only",
       "# U.S. Economy in 2026: GDP, Inflation, Unemployment and Consumer Spending Right Now\nQuick answer: The U.S. economy is growing fast, but inflation is still running hot and hiring has stalled. Real GDP grew at a 4.3% annual rate in the third quarter of 2026, revised up from 3.4% (BEA, Nov. 25). Employers cut 6,000 jobs in November while the unemployment rate slipped to 4.0% (BLS, Dec. 4). PCE inflation was 3.8% over the year to October, almost double the Fed’s 2% goal. The Fed’s target rate is 3.75%–4.00%, and its final 2026 decision is due Dec. 9. [...] \n\n## Key facts\n- GDP: up 4.3% (annual rate) in Q3 2026, after 2.2% in Q2. Source: BEA second estimate, Nov. 25, 2026.\n- Jobs: payrolls fell 6,000 in November; September and October were revised down a combined 78,000. Unemployment was 4.0%. Source: BLS, Dec. 4, 2026.\n- Inflation: the PCE price index rose 3.8% in the year to October; core PCE rose 3.3%. CPI rose 0.4% in October. Sources: BEA, Nov. 25; BLS, Nov. 10. [...] \n## U.S. economy indicators at a glance\n| Indicator | Latest reading | Period | Source and release date |\n|---|---|---|---|\n| Real GDP growth (annual rate) | 4.3% (revised from 3.4%) | Q3 2026 | BEA, Nov. 25, 2026 |\n| Unemployment rate | 4.0% | November 2026 | BLS, Dec. 4, 2026 |\n| Nonfarm payrolls | −6,000 | November 2026 | BLS, Dec. 4, 2026 |\n| Average hourly earnings | $38.10 (+3.0% over 12 months) | November 2026 | BLS, Dec. 4, 2026 |\n| PCE inflation (year over year) | 3.8% | October 2026 | BEA, Nov. 25, 2026 |"
     ],
     "keyTakeaways": [
-      "The sources provide the following U.S",
+      "The U.S",
       "# U.S",
       "# LunaTerminal\n## Tools (22)\nAs the server describes them. The labels are the server's own: it says whether each tool on"
     ],
@@ -30,14 +30,14 @@
     "sourceUrl": "https://lunaterminal.com/finance/economy"
   },
   "readingTime": 3,
-  "updatedAt": "2027-01-01T19:35:56.418Z",
+  "updatedAt": "2027-01-02T05:26:11.329Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_3.jpg",
+      "src": "/images/article_thumb_6.jpg",
       "alt": "U.S. economic data: rates, inflation, unemployment and GDP | LunaTerminal"
     },
     "hero": {
-      "src": "/images/article_thumb_6.jpg",
+      "src": "/images/article_thumb_1.jpg",
       "alt": "U.S. economic data: rates, inflation, unemployment and GDP | LunaTerminal"
     },
     "mid": {
@@ -46,7 +46,7 @@
     }
   },
   "image": {
-    "src": "/images/article_thumb_3.jpg",
+    "src": "/images/article_thumb_5.jpg",
     "alt": "U.S. economic data: rates, inflation, unemployment and GDP | LunaTerminal"
   }
 }
