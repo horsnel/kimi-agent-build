@@ -3,8 +3,8 @@
   "type": "news",
   "title": "US Economic Indicators & FRED Data | Gov Transparency",
   "slug": "us-economic-indicators-fred-data-gov-transparency",
-  "date": "2027-01-01",
-  "displayDate": "January 1, 2027",
+  "date": "2027-01-02",
+  "displayDate": "January 2, 2027",
   "author": "Sigma Capital",
   "category": "Economic Indicators",
   "tags": [
@@ -12,17 +12,17 @@
     "financial news",
     "market update"
   ],
-  "metaDescription": "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show real GDP growth at 4.3% quarterly, annualized,",
-  "excerpt": "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show real GDP growth at 4.3% quarterly, annualized, and inflation (CPI) at 4.1% year-over-year. The sources also track unemployment rate, labor force participation rate, total nonfarm payroll",
+  "metaDescription": "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show a real GDP growth of 4.3% quarterly, annualize",
+  "excerpt": "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show a real GDP growth of 4.3% quarterly, annualized, and inflation (CPI) at 4.1% year-over-year. The sources also mention the unemployment rate, labor force participation rate, and total non",
   "content": {
-    "introduction": "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show real GDP growth at 4.3% quarterly, annualized, and inflation (CPI) at 4.1% year-over-year. The sources also track unemployment rate, labor force participation rate, total nonfarm payroll employment, effective federal funds rate, and 2-year Treasury constant maturity yield. The methodology for these indicators relies on data from FRED, U.S. Treasury Fiscal Data, Bureau of Labor Statistics, and Bureau of Economic Analysis.",
+    "introduction": "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show a real GDP growth of 4.3% quarterly, annualized, and inflation (CPI) at 4.1% year-over-year. The sources also mention the unemployment rate, labor force participation rate, and total nonfarm payroll employment, but these figures are not provided in the latest snapshot. The effective federal funds rate and the 10-year Treasury yield are tracked to reflect the Federal Reserve's policy stance and the cost of long-term borrowing. The federal deficit and national debt are also monitored to understand the cost of borrowing in the broader economic picture.",
     "body": [
       "# The US Economy, by the Numbers\nWe translate the Federal Reserve's economic data into plain-language accountability journalism — following GDP, prices, jobs, and the cost of borrowing as the official numbers are released.\n\n## Latest economic indicators\n\nThese figures are rendered from a cached snapshot of FRED — the Federal Reserve Bank of St. Louis economic database — so they reflect the most recent automated refresh (2026-12-07).\n- Real GDP growth\n4.3%\n  \n  Quarterly, annualized · 2026-07-01\n- Inflation (CPI) [...] \n## Indicator reference\n| Tracked economic indicators and their FRED series (source: Federal Reserve Bank of St. Louis) |  |  |  |\n|---|---|---|---|\n| Indicator | Latest | FRED series | Source agency |\n| Real GDP growth (QoQ, annualized) | 4.3% | A191RL1Q225SBEA | Bureau of Economic Analysis |\n| Inflation — CPI (year-over-year) | 4.1% | CPIAUCSL | Bureau of Labor Statistics | [...] \n## Explore economic data topics\n- ### Interest rates\nThe effective federal funds rate and the 10-year Treasury yield — the Federal Reserve's policy stance and the cost of long-term borrowing.\n- ### Debt & deficit\nThe federal deficit and national debt in context — how the cost of borrowing connects to the broader economic picture.\n- ### Live data dashboard\nInteractive charts for GDP, CPI versus core CPI, unemployment, and interest rates — refreshed from FRED.",
       "# Data & Methodology\n## FRED series we track\n| U.S. federal economic series tracked by the Gov Transparency Project, with the most recent cached value. |  |  |  |\n|---|---|---|---|\n| `UNRATE` | Unemployment rate, U-3 (percent) | — | — |\n| `CIVPART` | Labor force participation rate (percent) | — | — |\n| `PAYEMS` | Total nonfarm payroll employment (thousands) | — | — |\n| `FEDFUNDS` | Effective federal funds rate (percent) | — | — |\n| `DGS2` | 2-year Treasury constant maturity yield (percent) | — | — | [...] \nSeries identifiers link to their definitions on fred.stlouisfed.org. Treasury yield series (DGS2/DGS10/DGS30) are reported on business days; monthly and quarterly series update on their respective release schedules.\n\n## Methodology charts\n\nTwo representative trends, hydrated client-side from the public FRED cache. Each chart has an equivalent data table for screen-reader and no-JavaScript access.\n- ### Inflation (CPI, year-over-year) [...] \n## Sources\n- FRED — Federal Reserve Bank of St. Louis economic database (the primary source for every series above).\n- U.S. Treasury Fiscal Data — the national debt and fiscal-year deficit figures.\n- Bureau of Labor Statistics — the underlying CPI and labor-market data carried in FRED.\n- Bureau of Economic Analysis — GDP and PCE source data.",
       "This piece examines five federal data series — sourced directly from the Federal Reserve Economic Data (FRED) system — to document the divergence between macro stability indicators and consumer-side stress in early 2026. The data is publicly available and does not require interpretation to identify the gap.\n\nJan 2026 (was 71.7 in Jan 2025)\n\nQ4 2025, Annualized\n\nJan 2026 (was 5.5% in Apr 2025) [...] \n# The Sahm Rule: Below Recession Threshold, But Watching\nMar 25, 2026 — Just Re-Positive\n\n## What Federal Data Can and Cannot Tell Us\n\nThese five FRED data series — Michigan Sentiment, Real GDP growth, Personal Saving Rate, CPI, and the Sahm Rule — are the official metrics that federal policymakers, the Federal Reserve, and Congress use to assess economic health. They are all publicly available, updated on documented schedules, and carry no partisan interpretation. [...] What the data can tell us — unambiguously — is that as of the most recent official releases, American consumers are reporting the most pessimistic outlook in three years, in an economy that grew at less than 1% in Q4 2025, with a saving rate at multi-year lows. These are not contested figures. They are the federal government's own numbers, available to anyone at fred.stlouisfed.org.\n\nAll data in this article is sourced from the Federal Reserve Bank of St. Loui"
     ],
     "keyTakeaways": [
-      "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show real G",
+      "The latest economic indicators from the Federal Reserve Bank of St. Louis's FRED database, as of 2026-12-07, show a real",
       "# The US Economy, by the Numbers\nWe translate the Federal Reserve's economic data into plain-language accountability jou",
       "# Data & Methodology\n## FRED series we track\n| U.S"
     ],
@@ -30,23 +30,23 @@
     "sourceUrl": "https://govtransparencyproject.org/economic-data"
   },
   "readingTime": 4,
-  "updatedAt": "2027-01-01T05:56:25.637Z",
+  "updatedAt": "2027-01-02T12:55:56.468Z",
   "images": {
     "thumbnail": {
-      "src": "/images/article_thumb_4.jpg",
+      "src": "/images/article_thumb_6.jpg",
       "alt": "US Economic Indicators & FRED Data | Gov Transparency"
     },
     "hero": {
-      "src": "/images/article_thumb_2.jpg",
+      "src": "/images/article_thumb_3.jpg",
       "alt": "US Economic Indicators & FRED Data | Gov Transparency"
     },
     "mid": {
-      "src": "/images/article_thumb_2.jpg",
+      "src": "/images/article_thumb_4.jpg",
       "alt": "US Economic Indicators & FRED Data | Gov Transparency"
     }
   },
   "image": {
-    "src": "/images/article_thumb_1.jpg",
+    "src": "/images/article_thumb_3.jpg",
     "alt": "US Economic Indicators & FRED Data | Gov Transparency"
   }
 }
